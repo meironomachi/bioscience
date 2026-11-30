@@ -19,12 +19,13 @@ const WEEKS = [
   ["05", "week05_immunity_allergy", "면역과 알레르기"],
   ["06", "week06_homeostasis_memory_self", "항상성·기억과 자아"],
   ["07", "week07_genome_acquired_change", "유전체 정보의 후천적 변화"],
-  ["08", "week08_mrna_therapeutics", "mRNA 치료제와 전달 시스템"],
-  ["09", "week09_nanoparticles_biomaterials", "나노입자와 생체재료"],
-  ["10", "week10_artificial_organs", "인공장기"],
-  ["11", "week11_pandemic_immunology", "팬데믹 면역학과 첨단 바이오 기술"],
-  ["12", "week12_stem_cells", "줄기세포와 재생의학"],
-  ["13", "week13_plant_biotechnology", "식량위기와 식물 생명공학"],
+  ["09", "week09_mrna_therapeutics", "mRNA 치료제와 전달 시스템"],
+  ["10", "week10_nanoparticles_biomaterials", "나노입자와 생체재료"],
+  ["11", "week11_artificial_organs", "인공장기"],
+  ["12", "week12_pandemic_immunology", "팬데믹 면역학과 첨단 바이오 기술"],
+  ["13", "week13_stem_cells", "줄기세포와 재생의학"],
+  ["14", "week14_plant_biotechnology", "식량위기와 식물 생명공학"],
+  ["15", "week15_microbiome", "휴먼 마이크로바이옴과 마이크로바이옴 치료"],
 ];
 
 // 인쇄용으로 덧붙이는 스타일

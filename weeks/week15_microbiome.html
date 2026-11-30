@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>15주차 내 몸속의 또다른 나 · 휴먼 마이크로바이옴과 마이크로바이옴 치료</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --g900:#123d26; --g800:#14532d; --g700:#166534; --g600:#15803d; --g500:#22a05a;
+  --g200:#bbe5c8; --g100:#dcf3e3; --g50:#f2faf4;
+  --ink:#1c2420; --muted:#56635b; --line:#d6e2da; --bg:#fbfdfb; --card:#ffffff;
+  --sup-bg:#f6f9ec; --sup-line:#9bb35a; --sup-tag:#5b7a1e;
+  --warn:#9a3412; --na:#1d5fbf; --k:#b4232a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Gothic A1",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.72;word-break:keep-all;}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 80px}
+header.hero{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:56px 20px 44px}
+header.hero .wrap{padding-bottom:0}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:3px 12px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+.hero h1{font-size:34px;line-height:1.3;margin:14px 0 8px;font-weight:800}
+.hero p{margin:0;opacity:.9}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.hero .meta span{background:rgba(0,0,0,.18);padding:4px 10px;border-radius:6px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--g600);
+  border-radius:10px;padding:18px 22px;margin:28px 0}
+nav.toc h2{margin:0 0 8px;font-size:17px;color:var(--g800)}
+nav.toc ol{margin:0;padding-left:20px}
+nav.toc li{margin:2px 0}
+nav.toc a{color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--g600);text-decoration:underline}
+nav.toc ol ol{list-style:none;padding-left:14px;font-size:14.5px;color:var(--muted)}
+nav.toc ol ol a{color:var(--muted)}
+.part{margin-top:56px}
+.part-head{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--g600);padding-bottom:8px}
+.part-head .no{background:var(--g700);color:#fff;font-weight:800;border-radius:8px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.part-head h2{margin:0;font-size:25px;color:var(--g900)}
+.part-sub{color:var(--muted);font-size:14px;margin:6px 0 0}
+section.topic{margin-top:38px}
+section.topic h3{font-size:20px;margin:0 0 10px;color:var(--g800);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+section.topic h3 .num{color:var(--g500);font-weight:800;font-size:16px}
+section.topic h3 .en{font-size:13px;color:var(--muted);font-weight:500}
+h4{font-size:16.5px;margin:20px 0 6px;color:var(--g700)}
+ul.pt{margin:6px 0 10px;padding-left:20px}
+ul.pt li{margin:3px 0}
+ul.pt li::marker{color:var(--g600)}
+.eval{display:block;margin:10px 0;padding:8px 12px;background:var(--g50);border-left:3px solid var(--g500);
+  font-size:14.5px;color:#2d3d33}
+.eval::before{content:"정리 ▸ ";font-weight:700;color:var(--g700)}
+b.g, .hl{color:var(--g700);font-weight:700}
+.na{color:var(--na);font-weight:700}.k{color:var(--k);font-weight:700}
+.src{font-size:12.5px;color:var(--muted);margin-top:4px}
+.key{background:var(--card);border:1px solid var(--g200);border-radius:10px;padding:14px 18px;margin:14px 0;
+  box-shadow:0 1px 0 var(--g100)}
+.key .label{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--g600);
+  padding:2px 9px;border-radius:5px;margin-bottom:6px}
+.sup{background:var(--sup-bg);border:1.5px dashed var(--sup-line);border-radius:10px;padding:14px 18px 12px;margin:18px 0;position:relative}
+.sup .tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#fff;
+  background:var(--sup-tag);padding:2px 10px;border-radius:5px}
+.sup .tag::before{content:"+";font-size:14px}
+.sup h5{margin:8px 0 4px;font-size:15.5px;color:#3b4f14}
+.sup p,.sup li{font-size:14.5px}
+.sup ul{padding-left:18px;margin:6px 0}
+.tbl{width:100%;overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--g700);color:#fff;font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:var(--g50)}
+td.c,th.c{text-align:center}
+tr.sep td{border-top:3px solid var(--g600)}
+figure{margin:16px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}
+.flow span{background:var(--g50);border:1px solid var(--g200);border-radius:999px;padding:4px 12px;font-size:14px}
+.flow span.on{background:var(--g600);color:#fff;border-color:var(--g600);font-weight:700}
+.flow i{color:var(--g500);font-style:normal;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.grid2{grid-template-columns:1fr}.hero h1{font-size:27px}}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.mini h4{margin-top:0}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+@media print{
+  header.hero{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sup,.key,figure,table{break-inside:avoid}
+  nav.toc{display:none}
+}
+.tl{position:relative;margin:14px 0 6px;padding-left:22px;border-left:3px solid var(--g200)}
+.tl .ev{position:relative;margin:0 0 12px}
+.tl .ev::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--g600);border:3px solid var(--g100)}
+.tl .yr{font-weight:800;color:var(--g700);margin-right:6px}
+.err{background:#fff6f2;border:1.5px solid #f0b9a5;border-radius:10px;padding:12px 18px;margin:16px 0}
+.err .tag{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--warn);padding:2px 10px;border-radius:5px}
+.err ul{padding-left:18px;margin:8px 0 2px}.err li{font-size:14.5px}
+.warn{color:var(--warn);font-weight:700}
+</style>
+<style>
+.sitebar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);font-size:14px}
+.sitebar .in{max-width:920px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitebar a{color:var(--g700);text-decoration:none;font-weight:700;white-space:nowrap}
+.sitebar a:hover{text-decoration:underline}
+.sitebar .wk{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sitebar a.qz{flex:none;background:var(--g600);color:#fff;border-radius:999px;padding:2px 12px}
+.sitebar a.qz:hover{background:var(--g700);text-decoration:none}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+.pager a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;
+  color:var(--ink);text-decoration:none}
+.pager a:hover{border-color:var(--g500)}
+.pager small{display:block;color:var(--muted);font-size:12.5px}
+.pager .next{text-align:right;grid-column:2}
+@media (max-width:680px){.pager{grid-template-columns:1fr}.pager .next{grid-column:1}}
+@media print{.sitebar,.pager{display:none}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="in"><a href="../index.html">← 전체 교안 목록</a><span class="wk">15주차 · 휴먼 마이크로바이옴</span><a class="qz" href="../quiz/index.html?w=15">문제 풀기 →</a></div></div>
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker">생명과학의 세계 · 15주차</span>
+    <h1>내 몸속의 또다른 나 — 휴먼 마이크로바이옴과 마이크로바이옴 치료</h1>
+    <p>마이크로바이옴의 기초와 손상 · dysbiosis와 만성질환 · 식이·프로바이오틱스 · LBP·FMT와 미래의학</p>
+    <div class="meta">
+      <span>01차시 (1)(2) 휴먼 마이크로바이옴</span><span>02차시 (1)(2) 마이크로바이옴 치료</span><span>dysbiosis · leaky gut · FMT · LBP</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+<nav class="toc">
+  <h2>목차</h2>
+  <ol>
+    <li><a href="#p1">(1) 휴먼 마이크로바이옴의 기초와 손상</a>
+      <ol>
+        <li><a href="#t1-1">1-1 휴먼 마이크로바이옴이란</a></li>
+        <li><a href="#t1-2">1-2 장내 미생물의 서식지 – 대장</a></li>
+        <li><a href="#t1-3">1-3 마이크로바이옴의 역할과 dysbiosis</a></li>
+        <li><a href="#t1-4">1-4 현대 만성질환의 역사</a></li>
+        <li><a href="#t1-5">1-5 손상된 현대인의 gut microbiome</a></li>
+        <li><a href="#t1-6">1-6 손상 요인 ① 항생제·제왕절개</a></li>
+      </ol>
+    </li>
+    <li><a href="#p2">(2) 손상 요인과 관련 질환</a>
+      <ol>
+        <li><a href="#t2-1">2-1 손상 요인 ② 과도한 위생</a></li>
+        <li><a href="#t2-2">2-2 개인 간 세균 공유와 전파</a></li>
+        <li><a href="#t2-3">2-3 손상 요인 ③ 현대식 식단과 leaky gut</a></li>
+        <li><a href="#t2-4">2-4 altered gut·leaky gut과 만성질환</a></li>
+        <li><a href="#t2-5">2-5 아토피피부염과 COVID-19</a></li>
+      </ol>
+    </li>
+    <li><a href="#p3">(3) 마이크로바이옴 치료 ① 식이와 프로바이오틱스</a>
+      <ol>
+        <li><a href="#t3-1">3-1 프리바이오틱스와 SCFA</a></li>
+        <li><a href="#t3-2">3-2 식이섬유 섭취의 이점과 부족 현실</a></li>
+        <li><a href="#t3-3">3-3 고섬유 vs 고발효식품 식단</a></li>
+        <li><a href="#t3-4">3-4 프로바이오틱스와 요거트</a></li>
+      </ol>
+    </li>
+    <li><a href="#p4">(4) 마이크로바이옴 치료 ② LBP·FMT와 미래의학</a>
+      <ol>
+        <li><a href="#t4-1">4-1 프로바이오틱스의 한계</a></li>
+        <li><a href="#t4-2">4-2 차세대 프로바이오틱스와 LBP</a></li>
+        <li><a href="#t4-3">4-3 CDI와 FMT, FDA 승인 치료제</a></li>
+        <li><a href="#t4-4">4-4 미래의학에서의 역할</a></li>
+      </ol>
+    </li>
+    <li><a href="#p5">용어 정리</a></li>
+  </ol>
+</nav>
+
+<!-- PART 1 -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시 (1)</span><h2>휴먼 마이크로바이옴의 기초와 손상</h2></div>
+  <p class="part-sub">학습목표: 휴먼 마이크로바이옴이란 무엇인가 · 그것이 우리 건강에 왜 중요한가 (The Human Microbiome)</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>휴먼 마이크로바이옴이란 <span class="en">The human microbiome</span></h3>
+  <ul class="pt">
+    <li><b>마이크로바이옴(microbiome)</b>은 우리 몸 안팎에 사는 미생물 전체와 그 유전정보를 말함. 특정 미생물들은 오랜 <b>공진화(co-evolution)</b>를 거쳐 우리 몸의 필수 구성요소가 됨</li>
+    <li>그들이 아프면 우리 몸도 성치 못함 — 인간은 미생물과 함께 하나의 생명체처럼 작동하는 <b>홀로바이온트(holobiont)</b>임</li>
+    <li>미생물은 전신에 있지만 대부분은 <b>장(gut)</b>에 모여 삶 → <b>장내 마이크로바이옴(gut microbiome)</b></li>
+  </ul>
+  <div class="key"><span class="label">숫자로 보는 마이크로바이옴</span><br>약 <b>100조(100T)</b> 마리의 미생물이 사람 몸을 집으로 삼고, 약 <b>1,000종</b>이 있음. 세균뿐 아니라 고세균·단세포 진핵생물·원생생물·곰팡이도 포함되며, 대부분이 장에 거주</div>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>장내 미생물의 서식지 – 대장 <span class="en">The large intestine is their best habitat</span></h3>
+  <p>소화관을 따라 미생물 수(bacterial load)는 크게 달라짐. 위는 강한 산성이라 미생물이 적고, 아래로 갈수록 급격히 늘어 <b>대장(large intestine)</b>이 최적 서식지가 됨.</p>
+  <figure>
+    <svg viewBox="0 0 680 190" role="img" aria-label="소화관을 따라 변하는 미생물 수·pH">
+      <style>.g1{font:700 12px Pretendard,sans-serif;fill:#123d26}.g2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+      <defs><linearGradient id="load" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dcf3e3"/><stop offset="1" stop-color="#15803d"/></linearGradient></defs>
+      <rect x="20" y="40" width="640" height="26" rx="13" fill="url(#load)"/>
+      <text x="30" y="32" class="g2">근위부(proximal) · 적음</text><text x="650" y="32" class="g2" text-anchor="end">원위부(distal) · 많음</text>
+      <g text-anchor="middle">
+        <text x="80" y="58" class="g1" fill="#fff">위</text><text x="80" y="88" class="g2">&lt;10⁴/g</text><text x="80" y="104" class="g2">pH 2</text>
+        <text x="230" y="58" class="g1" fill="#123d26">공장</text><text x="230" y="88" class="g2">10³~10⁵/g</text><text x="230" y="104" class="g2">pH 4</text>
+        <text x="380" y="58" class="g1" fill="#fff">회장</text><text x="380" y="88" class="g2">10⁸/g</text><text x="380" y="104" class="g2">pH 5</text>
+        <text x="560" y="58" class="g1" fill="#fff">대장</text><text x="560" y="88" class="g2">10¹¹~10¹²/g</text><text x="560" y="104" class="g2">pH 7</text>
+      </g>
+      <g text-anchor="middle" class="g2">
+        <text x="340" y="140" class="g1">원위부로 갈수록 ↑ 미생물 수 · ↑ pH</text>
+        <text x="340" y="160">↓ 항균물질(antimicrobials) · ↓ 산소(oxygen)</text>
+      </g>
+    </svg>
+    <figcaption>교안 그림(getty images bank)을 단순화해 다시 그림. 산소·항균물질이 적고 pH가 중성인 대장이 혐기성 미생물의 낙원</figcaption>
+  </figure>
+  <ul class="pt">
+    <li>장내 우세 문(dominant gut phyla): <b>Bacteroidetes, Firmicutes, Actinobacteria, Proteobacteria, Verrucomicrobia</b></li>
+    <li>부위마다 우세 세균이 다름 — 소장은 Lactobacillaceae·Enterobacteriaceae, 대장은 Bacteroidaceae·Prevotellaceae·Ruminococcaceae 등</li>
+  </ul>
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>마이크로바이옴의 역할과 dysbiosis <span class="en">Role of microbiome &amp; dysbiosis</span></h3>
+  <div class="tbl"><table>
+    <thead><tr><th>마이크로바이옴의 역할</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td><b>대사·합성</b></td><td>인체 건강에 필수적인 대사·합성 기능 제공</td></tr>
+      <tr><td><b>소화 보조</b></td><td>특히 식이섬유(dietary fiber) 소화를 도움</td></tr>
+      <tr><td><b>병원체 방어</b></td><td>해로운 병원체로부터 보호</td></tr>
+      <tr><td><b>생리·면역</b></td><td>생리 기능과 면역 기능에 영향</td></tr>
+    </tbody>
+  </table></div>
+  <div class="key"><span class="label">디스바이오시스 (dysbiosis)</span><br>이 복잡한 생태계의 <b>불균형·교란</b>으로, <b>미생물 다양성(microbial diversity)의 상실</b>이 특징. 오늘날 여러 <b>만성질환과 장 감염</b>과 연관되어 있음</div>
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>현대 만성질환의 역사 <span class="en">The history of chronic conditions</span></h3>
+  <div class="tl">
+    <div class="ev"><span class="yr">1873</span>건초열(hay fever, 알레르기 비염) 첫 증례 보고</div>
+    <div class="ev"><span class="yr">19세기 말</span>알레르기 비염이 흔해짐 — 1차 알레르기 유행</div>
+    <div class="ev"><span class="yr">1960년대~</span>알레르기 천식·아토피피부염, 자가면역·대사질환(당뇨·비만·류마티스·다발성경화증·셀리악), 신경퇴행·정신질환(파킨슨·알츠하이머·자폐·우울)이 증가</div>
+    <div class="ev"><span class="yr">2000년대~</span>식품 알레르기·호산구성 식도염·약물유발 아나필락시스가 유행 수준으로 급증</div>
+  </div>
+  <span class="eval">산업화 이후 알레르기·자가면역·대사·신경질환 등 현대 만성질환이 꾸준히 늘었고, 그 배경에 손상된 장내 마이크로바이옴이 지목됨</span>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>손상된 현대인의 gut microbiome <span class="en">Modern humans have a damaged gut microbiome</span></h3>
+  <div class="key"><span class="label">사라지는 미생물 이론 (Martin Blaser)</span><br>인류가 <b>정글·사바나 → 농촌 → 도시</b>로 산업화·도시화되면서 <b>장내 미생물 다양성은 감소</b>하고 <b>현대 질환은 증가</b>했다는 이론 — "사라지는 미생물(disappearing microbes)"</div>
+  <figure>
+    <svg viewBox="0 0 680 180" role="img" aria-label="산업화에 따른 미생물 다양성 감소와 현대 질환 증가">
+      <style>.b1{font:700 12px Pretendard,sans-serif;fill:#123d26}.b2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+      <line x1="60" y1="150" x2="650" y2="150" stroke="#56635b"/><line x1="60" y1="150" x2="60" y2="20" stroke="#56635b"/>
+      <text x="355" y="174" class="b2" text-anchor="middle">시간 · 산업화(정글·사바나 → 농촌 → 도시) →</text>
+      <path d="M60,55 L230,55 L230,95 L430,95 L430,130 L650,130" fill="none" stroke="#166534" stroke-width="3"/>
+      <text x="150" y="46" class="b1" fill="#166534">장내 미생물 다양성 ↓ (계단식 감소)</text>
+      <line x1="60" y1="145" x2="650" y2="60" stroke="#b4232a" stroke-width="2.5"/>
+      <text x="470" y="52" class="b1" fill="#b4232a">현대 질환 ↑</text>
+    </svg>
+    <figcaption>교안 그림(SCIENCE, 2018)을 단순화해 다시 그림. 다양성이 줄어드는 만큼 현대 질환이 늘어남</figcaption>
+  </figure>
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>손상 요인 ① 항생제·제왕절개 <span class="en">Factors: antibiotics &amp; C-section</span></h3>
+  <ul class="pt">
+    <li><b>산업화·도시화의 네 가지 요인</b> — 항생제(Antibiotics), 식단(Diet), 위생(Hygiene), 제왕절개(C-section) → <b>마이크로바이옴 변형(altered microbiome)</b> → 현대 만성질환(대사·알레르기·IBD·정신질환)</li>
+  </ul>
+  <div class="flow">
+    <span>항생제</span><span>식단</span><span>위생</span><span>제왕절개</span><i>→</i><span class="on">변형된 마이크로바이옴</span><i>→</i><span>현대 만성질환</span>
+  </div>
+  <div class="tbl"><table>
+    <thead><tr><th>요인</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td><b>항생제</b> (antibiotics)</td><td>항생제 노출은 표적 세균뿐 아니라 마이크로바이옴 전체에 <b>부수적 손상(collateral damage)</b>을 줌</td></tr>
+      <tr><td><b>제왕절개</b> (C-section)</td><td>자연 분만 시 산도·수유·피부 접촉으로 전달되는 모체 미생물이 제왕절개에서는 교란됨 → 초기 미생물 성숙·다양성에 영향, 이후 체중 등에 영향</td></tr>
+    </tbody>
+  </table></div>
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>우리는 함께 진화해 온 미생물과 <b>공생·상호의존</b> 관계임</li>
+      <li>산업화·도시화가 장내 마이크로바이옴을 해쳐 여러 만성질환 증가에 기여함</li>
+      <li>주요 손상 요인: <b>항생제, 제왕절개, 과도한 위생, 현대식 식단</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">01차시 (2)</span><h2>손상 요인과 관련 질환</h2></div>
+  <p class="part-sub">학습목표: 손상된 마이크로바이옴이 어떻게 만성질환·감염으로 이어지는가</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>손상 요인 ② 과도한 위생 <span class="en">Hygiene</span></h3>
+  <ul class="pt">
+    <li><b>과도하게 엄격한 위생(overly stringent hygiene)</b>은 초기 미생물 발달을 교란함 — 이는 <b>면역계 성숙</b>과 밀접하게 연결됨</li>
+  </ul>
+  <div class="sup">
+    <span class="tag">보충</span>
+    <h5>"강아지의 힘(Puppy power)" – 위생 가설</h5>
+    <ul>
+      <li>개와 함께 사는 집의 아기는 그렇지 않은 아기보다 <b>알레르기 성인으로 자랄 확률이 낮음</b>(Nature, 2017)</li>
+      <li>너무 깨끗한 환경은 면역이 다양한 미생물을 '학습'할 기회를 줄여, 오히려 알레르기·자가면역을 늘릴 수 있음</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>개인 간 세균 공유와 전파 <span class="en">Bacterial sharing &amp; transmission</span></h3>
+  <ul class="pt">
+    <li>장내 미생물은 사람 사이에서도 공유됨 — <b>모체 전달</b>이 가장 크고, 함께 사는 사람 사이 전파도 상당함</li>
+  </ul>
+  <div class="tbl"><table>
+    <thead><tr><th>전달 경로</th><th class="c">공유 정도</th></tr></thead>
+    <tbody>
+      <tr><td>모체 → 아기(1세)</td><td class="c"><b>50%</b></td></tr>
+      <tr><td>모체 → 아기(3세)</td><td class="c">34%</td></tr>
+      <tr><td>함께 사는 사람(cohabiting)</td><td class="c">12%</td></tr>
+      <tr><td>따로 산 지 30년 이상</td><td class="c">30% → 10%</td></tr>
+      <tr><td>무관한 집단(populations)</td><td class="c">0%</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="pt">
+    <li><b>세균 포자(bacterial spore)</b>는 개인 간 장내 미생물 전파에 기여함 — 포자 형성균은 환경을 더 잘 견뎌 멀리(동료·낯선 사람까지) 전파될 수 있음</li>
+  </ul>
+  <p class="src">출처: 20개국 9,715개 검체(구강 2,069 + 장 7,646)의 샷건 메타지놈 분석</p>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>손상 요인 ③ 현대식 식단과 leaky gut <span class="en">Diet &amp; leaky gut</span></h3>
+  <ul class="pt">
+    <li><b>식이섬유 섭취 부족</b> → 먹이가 부족해진 장내 미생물이 <b>장 점액층(mucus barrier)을 분해·침식</b>함 → 장벽 기능 저하</li>
+    <li>미생물 군집이 교란되거나 섬유가 부족하면 <b>장 항상성(gut homeostasis)</b>이 무너짐 — 유익균 <i>Faecalibacterium prausnitzii</i>와 <b>부티르산(butyrate)</b> 감소가 핵심</li>
+  </ul>
+  <div class="key"><span class="label">장 누수 (leaky gut)</span><br>장벽이 느슨해져 <b>소화되지 않은 음식·독소·미생물</b>이 혈류로 새어 들어가는 상태. <b>대부분의 현대 질환은 손상된 장벽 기능에서 시작</b>된다고 봄</div>
+  <figure>
+    <svg viewBox="0 0 680 150" role="img" aria-label="식이섬유 부족에서 장누수로 이어지는 과정">
+      <style>.d1{font:700 12px Pretendard,sans-serif;fill:#123d26}.d2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+      <defs><marker id="da" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#b4232a"/></marker></defs>
+      <g text-anchor="middle">
+        <rect x="16" y="50" width="150" height="50" rx="8" fill="#f2faf4" stroke="#bbe5c8"/><text x="91" y="72" class="d1">식이섬유 부족</text><text x="91" y="90" class="d2">+ 미생물 교란</text>
+        <line x1="168" y1="75" x2="198" y2="75" stroke="#b4232a" stroke-width="2.5" marker-end="url(#da)"/>
+        <rect x="200" y="50" width="150" height="50" rx="8" fill="#f2faf4" stroke="#bbe5c8"/><text x="275" y="72" class="d1">부티르산 ↓</text><text x="275" y="90" class="d2">점액층 침식</text>
+        <line x1="352" y1="75" x2="382" y2="75" stroke="#b4232a" stroke-width="2.5" marker-end="url(#da)"/>
+        <rect x="384" y="50" width="150" height="50" rx="8" fill="#fde7ec" stroke="#e8a0ad"/><text x="459" y="72" class="d1">장 누수(leaky gut)</text><text x="459" y="90" class="d2">장벽 기능 저하</text>
+        <line x1="536" y1="75" x2="566" y2="75" stroke="#b4232a" stroke-width="2.5" marker-end="url(#da)"/>
+        <rect x="568" y="50" width="100" height="50" rx="8" fill="#fde7ec" stroke="#e8a0ad"/><text x="618" y="79" class="d1">만성질환</text>
+      </g>
+    </svg>
+    <figcaption>교안 그림(Desai 2016, Bollrath &amp; Powrie 2013)을 단순화해 다시 그림</figcaption>
+  </figure>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>altered gut·leaky gut과 만성질환 <span class="en">Chronic conditions</span></h3>
+  <p>변형된 장내 미생물과 장 누수는 여러 만성질환과 연관됨 — 아토피피부염, 당뇨, 우울증, 식품 알레르기, 염증성 장질환(IBD), 비만 등.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>질환군</th><th>마이크로바이옴과의 연관</th></tr></thead>
+    <tbody>
+      <tr><td><b>IBD</b> (크론병 CD · 궤양성대장염 UC)</td><td><i>Faecalibacterium</i> 감소가 관찰됨</td></tr>
+      <tr><td><b>IBS</b> (과민성대장증후군)</td><td>복부 팽만·장 운동/감각 이상을 겪는 일부 환자에서 장내 미생물 이상</td></tr>
+      <tr><td><b>비만 · 제2형 당뇨(T2D)</b></td><td>미생물 다양성이 낮고 <i>Faecalibacterium</i> 양이 다름</td></tr>
+      <tr><td><b>신경·정신질환</b></td><td>양극성장애·불안·정신증·조현병·파킨슨병·알츠하이머가 <b>장 누수와 전염증성(proinflammatory) 변화</b>와 연관</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>아토피피부염과 COVID-19 <span class="en">Atopic dermatitis &amp; COVID-19</span></h3>
+  <h4>아토피피부염 발병 모델</h4>
+  <ul class="pt">
+    <li>선진국 도시 아동의 <b>약 25%</b>에 영향을 주며 수십 년간 증가 — <b>환경 요인(장내 마이크로바이옴)</b>이 최근 증가의 주원인</li>
+    <li>모델: <i>F. prausnitzii</i>의 아종 수준 dysbiosis → <b>부티르산·프로피온산 생산 감소</b> → 장 점막 손상 → <b>장 누수</b> → 피부에서 강한 <b>Th2형 면역반응</b> → 피부 손상. 손상된 장내 미생물이 아토피를 일으키는 기전을 처음 제시한 연구</li>
+  </ul>
+  <h4>COVID-19 중증도와 장</h4>
+  <ul class="pt">
+    <li>변형된 장내 미생물과 장 누수가 <b>COVID-19 중증도</b>를 좌우할 수 있다는 이론 — 염증성 장 누수(dysbiosis)에서는 SARS-CoV-2의 <b>ACE2 결합이 증가</b>하고 순환계로 누출되어, 고령·기저질환자(고혈압·당뇨·비만)에서 중증으로 진행</li>
+    <li>건강한 장(부티르산 풍부)에서는 결합이 적고 누출이 없어 증상이 가벼움</li>
+  </ul>
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>손상된 장내 미생물·장 누수가 <b>아토피피부염, 그리고 잠재적으로 COVID-19</b>를 비롯한 여러 질환에 영향을 줌</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">02차시 (1)</span><h2>마이크로바이옴 치료 ① 식이와 프로바이오틱스</h2></div>
+  <p class="part-sub">학습목표: 불균형해진 장내 미생물을 어떻게 관리해 질환을 예방·치료할까 (Microbiome Therapeutics)</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>프리바이오틱스와 SCFA <span class="en">Prebiotics &amp; SCFAs</span></h3>
+  <ul class="pt">
+    <li><b>프리바이오틱스(prebiotics)</b>: 특정 식물성 식품에 든 <b>식이섬유</b>로, <b>유익한 장내 세균의 먹이</b>가 됨</li>
+  </ul>
+  <div class="tbl"><table>
+    <thead><tr><th>프리바이오틱의 조건</th></tr></thead>
+    <tbody>
+      <tr><td>① 사람의 소화 효소로 <b>소화되지 않음</b></td></tr>
+      <tr><td>② 장내 미생물이 <b>발효</b>해 <b>단쇄지방산(SCFA: 아세트산·부티르산·프로피온산)</b>을 생성</td></tr>
+      <tr><td>③ <b>유익균의 성장</b>을 촉진</td></tr>
+      <tr><td>④ 건강에 이로움</td></tr>
+    </tbody>
+  </table></div>
+  <figure>
+    <svg viewBox="0 0 680 120" role="img" aria-label="식이섬유에서 단쇄지방산 생성">
+      <style>.s1{font:700 12px Pretendard,sans-serif;fill:#123d26}.s2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+      <defs><marker id="sa" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8z" fill="#15803d"/></marker></defs>
+      <g text-anchor="middle">
+        <rect x="20" y="40" width="170" height="44" rx="8" fill="#f2faf4" stroke="#bbe5c8"/><text x="105" y="66" class="s1">복합 식이섬유 섭취</text>
+        <line x1="192" y1="62" x2="226" y2="62" stroke="#15803d" stroke-width="2.5" marker-end="url(#sa)"/>
+        <rect x="228" y="40" width="190" height="44" rx="8" fill="#dcf3e3" stroke="#22a05a"/><text x="323" y="60" class="s1">장내 미생물이 발효</text><text x="323" y="77" class="s2">미생물 다양성 ↑</text>
+        <line x1="420" y1="62" x2="454" y2="62" stroke="#15803d" stroke-width="2.5" marker-end="url(#sa)"/>
+        <rect x="456" y="40" width="200" height="44" rx="8" fill="#f2faf4" stroke="#bbe5c8"/><text x="556" y="60" class="s1">SCFA 생성</text><text x="556" y="77" class="s2">아세트산·부티르산·프로피온산</text>
+      </g>
+    </svg>
+    <figcaption>교안 그림(Nature, 2016)을 단순화해 다시 그림. 복합 섬유 ↔ 건강한 장내 미생물의 선순환</figcaption>
+  </figure>
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>식이섬유 섭취의 이점과 부족 현실 <span class="en">Benefits &amp; the fiber gap</span></h3>
+  <ul class="pt">
+    <li>섬유 섭취는 <b>소화 증상 완화, 면역 강화</b>(면역의 약 70%가 장에 있음), <b>영양소 흡수 개선, 체중 조절</b>에 도움을 주고, <b>장-뇌 축(gut-brain axis)</b>을 통해 감정에도 긍정적 영향을 줌 (장 건강이 나쁘면 스트레스·불안·우울에 영향)</li>
+    <li>그런데 <b>우리는 섬유를 충분히 먹지 않음</b> — 미국 성인 평균 하루 <b>15g</b>, 권장량은 <b>보충제가 아닌 음식</b>으로 하루 <b>25~30g</b></li>
+  </ul>
+  <div class="tbl"><table>
+    <thead><tr><th>식품</th><th class="c">식이섬유</th><th>식품</th><th class="c">식이섬유</th></tr></thead>
+    <tbody>
+      <tr><td>바나나</td><td class="c">3 g</td><td>현미(익힘)</td><td class="c">3.5 g/컵</td></tr>
+      <tr><td>사과</td><td class="c">4.4 g</td><td>오트밀(익힘)</td><td class="c">4.0 g/컵</td></tr>
+      <tr><td>완두콩</td><td class="c">8.8 g/컵</td><td>브로콜리(데침)</td><td class="c">5.1 g/컵</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>고섬유 vs 고발효식품 식단 <span class="en">High-fiber vs high-fermented-food diet</span></h3>
+  <ul class="pt">
+    <li>36명이 17주간 <b>고섬유 식단</b> 또는 <b>고발효식품 식단</b>을 따른 연구(Cell, 2021)</li>
+    <li>고섬유 식단도 긍정적 효과가 있었지만, <b>고발효식품 식단이 미생물 다양성을 더 크게 높이고 염증을 더 줄임</b></li>
+  </ul>
+  <div class="key"><span class="label">김치는 발효 슈퍼푸드</span><br>김치 같은 발효식품은 미생물 다양성을 높이고 염증을 줄이는 데 특히 효과적임</div>
+  <div class="sup">
+    <span class="tag">보충</span>
+    <h5>프로바이오틱스의 역사 – 메치니코프와 요거트</h5>
+    <ul>
+      <li><b>프로바이오틱스(probiotics)</b>: 그리스어 <b>pro</b>(촉진) + <b>biotic</b>(생명). 20세기 초 <b>엘리 메치니코프(Elie Metchnikoff)</b>가 불가리아 시골 사람들이 가난 속에서도 장수하는 것을 보고, 불가리아 발효유(sour milk)의 세균 덕분이라 추정</li>
+      <li><b>요거트</b>: 우유를 세균 발효해 만든 식품. 유당불내증이 있어도 먹을 수 있고, 단백질(200g당 약 12g)·칼슘(1컵이 하루 필요량의 49%)·비타민 B·미네랄이 풍부. 일부 포화지방은 부티르산 등 SCFA로 염증 완화에 도움</li>
+    </ul>
+  </div>
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>충분한 식이섬유 섭취, 특히 <b>발효식품</b>이 건강한 장내 미생물에 필수</li>
+      <li>마이크로바이옴 치료는 의료 개입·예방 전략을 개선해 의학을 혁신할 잠재력이 있음</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>프로바이오틱스와 요거트 <span class="en">Probiotics &amp; yogurt</span></h3>
+  <div class="tbl"><table>
+    <thead><tr><th>요거트의 영양·건강</th></tr></thead>
+    <tbody>
+      <tr><td>우유의 세균 발효로 만들어 수백 년간 섭취 · 유당불내증도 섭취 가능</td></tr>
+      <tr><td>단백질 풍부(약 12g/200g), 칼슘 풍부(1컵이 하루 필요량의 49%), 비타민 B·미네랄 풍부</td></tr>
+      <tr><td>포화지방이 주이나 최근 재평가 — 약 11%는 SCFA(특히 부티르산)로 소화기 염증 완화에 기여</td></tr>
+    </tbody>
+  </table></div>
+  <span class="eval">식이섬유(프리바이오틱스)와 발효식품·요거트(프로바이오틱스)가 장내 미생물 관리의 기본 — 음식으로 장을 돌보는 것이 마이크로바이옴 치료의 출발점</span>
+</section>
+
+<!-- PART 4 -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">02차시 (2)</span><h2>마이크로바이옴 치료 ② LBP·FMT와 미래의학</h2></div>
+  <p class="part-sub">학습목표: 마이크로바이옴 치료가 미래의학에서 어떤 역할을 할까</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>프로바이오틱스의 한계 <span class="en">Limits of probiotics</span></h3>
+  <ul class="pt">
+    <li>프로바이오틱스를 검증한 두 종합 연구(Cell, 2018): 효과를 내려면 <b>장 정착(gut colonization)</b>이 중요한데, 프로바이오틱 균주는 점막에 <b>일시적으로만 머묾</b> → 보충이 장 점막에 효과적으로 작용하지 못할 수 있음</li>
+    <li>항생제 후에는 프로바이오틱스가 오히려 마이크로바이옴 회복을 <b>지연</b>시킴(자가 분변이식 FMT가 회복을 도움)</li>
+    <li>이 결과로 언론은 프로바이오틱스를 "거의 쓸모없다(quite useless)"고 보도하기도 함(BBC, 2018)</li>
+  </ul>
+  <span class="eval">시판 프로바이오틱스는 기대만큼 장에 정착하지 못할 수 있음 → 특정 기능을 설계한 '치료제급' 접근이 필요</span>
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>차세대 프로바이오틱스와 LBP <span class="en">NGPs &amp; LBPs</span></h3>
+  <ul class="pt">
+    <li>곧 <b>차세대 프로바이오틱스(NGPs)</b>가 등장 — 특정 기능을 가진 세균 균주로 구성됨</li>
+    <li>대부분의 NGP는 <b>약(drug)</b>으로 간주되어 <b>생균치료제(LBP: live biotherapeutic products)</b>로 불림</li>
+  </ul>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>LBP (생균치료제)</th><th>프로바이오틱스</th></tr></thead>
+    <tbody>
+      <tr><td><b>규제 지위</b></td><td>약·치료제</td><td>건강보조식품(임상시험 미기반)</td></tr>
+      <tr><td><b>규제 요건</b></td><td>잘 통제된 임상시험의 안전성·유효성으로 당국 승인, 제약 등급으로 제조</td><td>식품·보조식품처럼 규제</td></tr>
+      <tr><td><b>대상</b></td><td>중증 질환을 앓거나 위험이 있는 환자</td><td>건강한 일반 인구</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>CDI와 FMT, FDA 승인 치료제 <span class="en">CDI, FMT &amp; FDA-approved therapeutics</span></h3>
+  <div class="key"><span class="label"><i>Clostridioides difficile</i> 감염 (CDI)</span><br>대부분 <b>항생제 복용 중이거나 직후</b>에 발생. 환자의 비정상 대변 미생물은 정상 장 미생물과 다름. <b>분변미생물이식(FMT)</b>이 CDI를 치료할 수 있고 회복이 빠르고 가시적이며, 표준 항생제보다 효과가 높음</div>
+  <h4>현재 FDA 승인 마이크로바이옴 치료제 2종</h4>
+  <div class="tbl"><table>
+    <thead><tr><th>치료제</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td><b>Rebyota</b> (Ferring)</td><td>2022년 11월, <b>첫 FDA 승인</b> 마이크로바이옴 기반 치료제(FMT 기반) — 재발성 CDI 치료</td></tr>
+      <tr><td><b>VOWST / SER-109</b> (Seres)</td><td>2023년 4월 26일, 두 번째 FDA 승인. <b>첫 경구 투여 약</b>으로 캡슐 형태, 3일간 복용해 재발성 CDI 예방</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>미래의학에서의 역할 <span class="en">The future of medicine</span></h3>
+  <ul class="pt">
+    <li>dysbiosis 개선을 통한 마이크로바이옴 치료는 의학 혁신의 새 개척지. 현재 가장 잘 이해된 것은 <b>재발성 CDI 예방</b>에서의 역할</li>
+    <li>치료 대상의 확장 — 장 질환(IBD·IBS·셀리악·대장암), 장 밖(알레르기·아토피·천식·대사증후군·심혈관·간질환), <b>장-뇌 축</b>을 통한 신경퇴행질환(알츠하이머·파킨슨)</li>
+  </ul>
+  <div class="tbl"><table>
+    <thead><tr><th>마이크로바이옴 치료가 바꿀 미래의학</th></tr></thead>
+    <tbody>
+      <tr><td>① 더 나은 <b>환자 층화(patient stratification)</b></td></tr>
+      <tr><td>② 더 효과적인 진단을 위한 <b>새로운 바이오마커</b></td></tr>
+      <tr><td>③ <b>치료(treatment)</b> 제공</td></tr>
+      <tr><td>④ <b>예방(preventive) 전략</b> 제공</td></tr>
+    </tbody>
+  </table></div>
+  <div class="sup">
+    <span class="tag">보충</span>
+    <h5>아토피피부염 예시 – 바이오마커의 힘</h5>
+    <ul>
+      <li>개발된 <b><i>F. prausnitzii</i> 바이오마커</b>(아토피 관련 서열)로 아토피피부염을 <b>조기 진단</b>하고 <b>근본 원인</b>을 겨냥한 치료를 안내할 수 있음</li>
+    </ul>
+  </div>
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>충분한 식이섬유(특히 발효식품) 섭취가 건강한 장내 미생물에 필수</li>
+      <li><b>LBP</b>가 마이크로바이옴 dysbiosis를 겨냥해 개발 중</li>
+      <li>마이크로바이옴 치료는 <b>의료 개입과 예방 전략</b>을 개선해 의학을 혁신할 것</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 5: 용어 -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리</h2></div>
+  <p class="part-sub">15주차 두 강의(휴먼 마이크로바이옴 · 마이크로바이옴 치료)에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>microbiome</td><td>마이크로바이옴</td><td>몸 안팎 미생물 전체와 그 유전정보</td></tr>
+      <tr><td>holobiont</td><td>홀로바이온트</td><td>숙주와 공생 미생물을 하나로 본 생명체</td></tr>
+      <tr><td>gut microbiome</td><td>장내 마이크로바이옴</td><td>대부분의 미생물이 모여 사는 장의 미생물 생태계</td></tr>
+      <tr><td>dysbiosis</td><td>디스바이오시스</td><td>미생물 다양성 상실 등 불균형 — 만성질환과 연관</td></tr>
+      <tr><td>Faecalibacterium prausnitzii</td><td>-</td><td>부티르산을 만드는 대표 유익균, 감소 시 질환과 연관</td></tr>
+      <tr><td>SCFA</td><td>단쇄지방산</td><td>섬유 발효 산물(아세트산·부티르산·프로피온산)</td></tr>
+      <tr><td>butyrate</td><td>부티르산</td><td>장벽을 지키고 염증을 줄이는 핵심 SCFA</td></tr>
+      <tr><td>leaky gut</td><td>장 누수</td><td>장벽이 느슨해져 독소·미생물이 혈류로 새는 상태</td></tr>
+      <tr><td>hygiene hypothesis</td><td>위생 가설</td><td>지나친 위생이 면역 성숙을 방해해 알레르기를 늘림</td></tr>
+      <tr><td>prebiotics</td><td>프리바이오틱스</td><td>유익균의 먹이가 되는 식이섬유</td></tr>
+      <tr><td>probiotics</td><td>프로바이오틱스</td><td>건강에 이로운 살아있는 미생물(요거트 등)</td></tr>
+      <tr><td>LBP</td><td>생균치료제</td><td>임상·제약 기준으로 만든 '약'급 생균 치료제</td></tr>
+      <tr><td>NGPs</td><td>차세대 프로바이오틱스</td><td>특정 기능을 설계한 균주, 대부분 LBP로 분류</td></tr>
+      <tr><td>FMT</td><td>분변미생물이식</td><td>건강한 장 미생물을 이식 — CDI 치료에 효과적</td></tr>
+      <tr><td>CDI</td><td>C. difficile 감염</td><td>항생제 후 흔한 장 감염, FMT·승인 치료제의 표적</td></tr>
+      <tr><td>Rebyota / VOWST</td><td>-</td><td>FDA 승인 마이크로바이옴 치료제(재발성 CDI)</td></tr>
+      <tr><td>gut-brain axis</td><td>장-뇌 축</td><td>장과 뇌가 서로 영향을 주고받는 연결</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="err"><span class="tag">교안 표기 확인</span>
+    <ul>
+      <li>교안 본문 슬라이드는 대부분 영어임. 위 용어의 국문은 통용 표기를 따랐고, 수치·명칭은 교안을 기준으로 함</li>
+      <li>'보충' 상자의 내용은 교안 흐름을 보완한 참고 내용으로, 시험 범위 여부는 강의 기준을 따를 것</li>
+    </ul>
+  </div>
+</section>
+
+<nav class="pager"><a class="prev" href="week14_plant_biotechnology.html"><small>← 이전 주차</small>14주차 · 식량위기와 식물 생명공학</a><a class="next" href="../index.html"><small>전체 목록 →</small>전체 교안 목록으로</a></nav>
+
+<footer>
+  <p>자료 기준: 「생명과학의 세계」(고려대학교) 15주차 01차시(1)(2) 내 몸속의 또다른 나: 휴먼 마이크로바이옴 · 02차시(1)(2) 마이크로바이옴 치료는 미래의학의 핵심요소 교안.<br>
+  교안 그림 출처(Nature, Cell, Science, Nature Reviews Microbiology 등)는 각 차시 교안의 "출처 및 참고문헌"을 따름. 이 문서의 그림은 교안 그림을 단순화해 새로 그린 것임.<br>
+  '보충' 상자의 내용은 교안에 없는 참고 내용으로, 시험 범위 여부는 강의 기준을 따를 것.</p>
+</footer>
+
+</div>
+</body>
+</html>
