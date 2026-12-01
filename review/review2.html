@@ -1,0 +1,3824 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생명과학의 세계 · 기말 2차 압축 (시험 직전 속성 복습)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --g900:#123d26; --g800:#14532d; --g700:#166534; --g600:#15803d; --g500:#22a05a;
+  --g200:#bbe5c8; --g100:#dcf3e3; --g50:#f2faf4;
+  --ink:#1c2420; --muted:#56635b; --line:#d6e2da; --bg:#fbfdfb; --card:#ffffff;
+  --sup-bg:#f6f9ec; --sup-line:#9bb35a; --sup-tag:#5b7a1e;
+  --warn:#9a3412; --na:#1d5fbf; --k:#b4232a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Gothic A1",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.72;word-break:keep-all;}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 80px}
+header.hero{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:56px 20px 44px}
+header.hero .wrap{padding-bottom:0}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:3px 12px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+.hero h1{font-size:34px;line-height:1.3;margin:14px 0 8px;font-weight:800}
+.hero p{margin:0;opacity:.9}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.hero .meta span{background:rgba(0,0,0,.18);padding:4px 10px;border-radius:6px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--g600);
+  border-radius:10px;padding:18px 22px;margin:28px 0}
+nav.toc h2{margin:0 0 8px;font-size:17px;color:var(--g800)}
+nav.toc ol{margin:0;padding-left:20px}
+nav.toc li{margin:2px 0}
+nav.toc a{color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--g600);text-decoration:underline}
+nav.toc ol ol{list-style:none;padding-left:14px;font-size:14.5px;color:var(--muted)}
+nav.toc ol ol a{color:var(--muted)}
+.part{margin-top:56px}
+.part-head{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--g600);padding-bottom:8px}
+.part-head .no{background:var(--g700);color:#fff;font-weight:800;border-radius:8px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.part-head h2{margin:0;font-size:25px;color:var(--g900)}
+.part-sub{color:var(--muted);font-size:14px;margin:6px 0 0}
+section.topic{margin-top:38px}
+section.topic h3{font-size:20px;margin:0 0 10px;color:var(--g800);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+section.topic h3 .num{color:var(--g500);font-weight:800;font-size:16px}
+section.topic h3 .en{font-size:13px;color:var(--muted);font-weight:500}
+h4{font-size:16.5px;margin:20px 0 6px;color:var(--g700)}
+ul.pt{margin:6px 0 10px;padding-left:20px}
+ul.pt li{margin:3px 0}
+ul.pt li::marker{color:var(--g600)}
+.eval{display:block;margin:10px 0;padding:8px 12px;background:var(--g50);border-left:3px solid var(--g500);
+  font-size:14.5px;color:#2d3d33}
+.eval::before{content:"정리 ▸ ";font-weight:700;color:var(--g700)}
+b.g, .hl{color:var(--g700);font-weight:700}
+.na{color:var(--na);font-weight:700}.k{color:var(--k);font-weight:700}
+.src{font-size:12.5px;color:var(--muted);margin-top:4px}
+.key{background:var(--card);border:1px solid var(--g200);border-radius:10px;padding:14px 18px;margin:14px 0;
+  box-shadow:0 1px 0 var(--g100)}
+.key .label{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--g600);
+  padding:2px 9px;border-radius:5px;margin-bottom:6px}
+.sup{background:var(--sup-bg);border:1.5px dashed var(--sup-line);border-radius:10px;padding:14px 18px 12px;margin:18px 0;position:relative}
+.sup .tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#fff;
+  background:var(--sup-tag);padding:2px 10px;border-radius:5px}
+.sup .tag::before{content:"+";font-size:14px}
+.sup h5{margin:8px 0 4px;font-size:15.5px;color:#3b4f14}
+.sup p,.sup li{font-size:14.5px}
+.sup ul{padding-left:18px;margin:6px 0}
+.tbl{width:100%;overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--g700);color:#fff;font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:var(--g50)}
+td.c,th.c{text-align:center}
+tr.sep td{border-top:3px solid var(--g600)}
+figure{margin:16px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}
+.flow span{background:var(--g50);border:1px solid var(--g200);border-radius:999px;padding:4px 12px;font-size:14px}
+.flow span.on{background:var(--g600);color:#fff;border-color:var(--g600);font-weight:700}
+.flow i{color:var(--g500);font-style:normal;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.grid2{grid-template-columns:1fr}.hero h1{font-size:27px}}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.mini h4{margin-top:0}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+@media print{
+  header.hero{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sup,.key,figure,table{break-inside:avoid}
+  nav.toc{display:none}
+}
+.tl{position:relative;margin:14px 0 6px;padding-left:22px;border-left:3px solid var(--g200)}
+.tl .ev{position:relative;margin:0 0 12px}
+.tl .ev::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--g600);border:3px solid var(--g100)}
+.tl .yr{font-weight:800;color:var(--g700);margin-right:6px}
+.err{background:#fff6f2;border:1.5px solid #f0b9a5;border-radius:10px;padding:12px 18px;margin:16px 0}
+.err .tag{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--warn);padding:2px 10px;border-radius:5px}
+.err ul{padding-left:18px;margin:8px 0 2px}.err li{font-size:14.5px}
+.warn{color:var(--warn);font-weight:700}
+</style>
+<style>
+.sitebar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);font-size:14px}
+.sitebar .in{max-width:920px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitebar a{color:var(--g700);text-decoration:none;font-weight:700;white-space:nowrap}
+.sitebar a:hover{text-decoration:underline}
+.sitebar .wk{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sitebar a.qz{flex:none;background:var(--g600);color:#fff;border-radius:999px;padding:2px 12px}
+.sitebar a.qz:hover{background:var(--g700);text-decoration:none}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+.pager a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;
+  color:var(--ink);text-decoration:none}
+.pager a:hover{border-color:var(--g500)}
+.pager small{display:block;color:var(--muted);font-size:12.5px}
+.pager .next{text-align:right;grid-column:2}
+@media (max-width:680px){.pager{grid-template-columns:1fr}.pager .next{grid-column:1}}
+@media print{.sitebar,.pager{display:none}}
+</style>
+<style>.g1{font:700 12px Pretendard,sans-serif;fill:#123d26}.g2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.b1{font:700 12px Pretendard,sans-serif;fill:#123d26}.b2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.d1{font:700 12px Pretendard,sans-serif;fill:#123d26}.d2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.s1{font:700 12px Pretendard,sans-serif;fill:#123d26}.s2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>
+  body{font-size:12.6px;line-height:1.4}
+  .wrap{max-width:none;padding:0 14px 36px}
+  table{font-size:10.8px}th,td{padding:2.5px 6px}
+  .rvtop{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:36px 20px 26px}
+  .rvtop .wrap{padding:0}
+  .rvtop .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:3px 12px;border-radius:999px;font-size:12px}
+  .rvtop h1{font-size:27px;margin:10px 0 6px;font-weight:800}.rvtop p{margin:0;opacity:.92;font-size:13px}
+  .rvwk{margin:26px 0 0;background:var(--g700);color:#fff;border-radius:9px 9px 0 0;padding:9px 16px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;-webkit-print-color-adjust:exact;print-color-adjust:exact;break-after:avoid}
+  .rvwk b{font-size:18px;font-weight:800}.rvwk span.t{font-size:14px;font-weight:700}.rvwk span.sub{font-size:11.5px;opacity:.85}
+  .rvbody{border:1px solid var(--line);border-top:0;border-radius:0 0 9px 9px;padding:8px 16px 14px}
+  .rvbody .part{margin-top:0}
+  .rvbody .ph{font-size:13px;font-weight:800;color:var(--g800);margin:12px 0 4px;border-bottom:2px solid var(--g500);padding-bottom:2px}
+  .rvbody .ph:first-child{margin-top:2px}
+  .eval{margin:5px 0;padding:5px 9px;font-size:12.3px}
+  .key{padding:8px 12px;margin:7px 0}
+  .key .label{margin-bottom:4px}
+  .terms{font-size:11.2px}
+  @media print{.rvwk,table,.key,.eval{break-inside:avoid}.rvtop{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head><body>
+<div class="rvtop"><div class="wrap"><span class="kicker">생명과학의 세계 · 2026-2학기 · 고려대학교</span>
+<h1>기말 2차 압축 · 시험 직전 속성 복습</h1>
+<p>차시별 학습정리 + 핵심 정리 + 핵심 용어만 추렸습니다. 시험 들어가기 직전 훑어보는 용도.</p></div></div>
+<div class="wrap">
+
+<div class="rvwk"><b>2주차</b><span class="t">세포는 어떻게 소통할까</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>세포의 기본 개념</h2></div>
+  <p class="part-sub">학습목표: 세포의 특징 이해 · 체액의 조성 설명 · 체액 항상성 설명</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>생명체의 구성 단계 <span class="en">Cell is the smallest basic unit of organism</span></h3>
+  
+  
+  <span class="eval">인체를 기관계 수준(해부학)에서도 볼 수 있지만, 실험실 수준의 기초 연구는 결국 세포·분자 단위로 내려가 기능을 확인함. 이번 주 강의가 세포에서 출발하는 이유임</span>
+
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>세포의 다양성과 구조 <span class="en">Cell diversity / Cell structure</span></h3>
+  
+  
+
+  
+  
+
+  
+  <div class="tbl"><table>
+    <thead><tr><th>구조 (영문)</th><th>하는 일</th></tr></thead>
+    <tbody>
+      <tr><td>핵 (nucleus) · 핵막 · 핵공 · 인(nucleolus)</td><td>DNA를 담고 세포 활동을 조절. 핵공으로 물질 출입, 인에서 리보솜 재료 생성</td></tr>
+      <tr><td>염색질 (chromatin)</td><td>DNA가 히스톤 단백질을 감은 형태(뉴클레오솜)로 이루어진 복합체. 분열 때 응축해 염색체가 됨</td></tr>
+      <tr><td>리보솜 (ribosome)</td><td>mRNA를 읽어 단백질을 합성</td></tr>
+      <tr><td>거친면 소포체 (rough ER)</td><td>리보솜이 붙어 있음. 단백질 합성·접힘·운반</td></tr>
+      <tr><td>매끈면 소포체 (smooth ER)</td><td>리보솜이 없음. 지질·스테로이드 합성, 당 대사</td></tr>
+      <tr><td>골지체 (Golgi apparatus)</td><td>소포체에서 받은 단백질·지질을 가공·분류해 목적지로 보냄</td></tr>
+      <tr><td>분비소포 (secretory vesicle)</td><td>골지체에서 만든 물질을 세포 밖으로 내보낼 때 담는 주머니</td></tr>
+      <tr><td>리소좀 (lysosome)</td><td>산성(pH 3~5) 내부의 가수분해효소로 이물질·노폐물 분해</td></tr>
+      <tr><td>미토콘드리아 (mitochondrion)</td><td>세포호흡으로 ATP 생산</td></tr>
+      <tr><td>중심립 (centriole)</td><td>미세소관 3개 묶음 × 9개의 원통 구조. 세포분열 시 방추사 형성</td></tr>
+      <tr><td>미세소관 (microtubule)</td><td>튜불린으로 된 속 빈 관. 세포 골격·물질 이동</td></tr>
+      <tr><td>액포 (vacuole)</td><td>물·물질을 저장하는 막 주머니 (식물세포에서 크게 발달)</td></tr>
+      <tr><td>세포질 (cytoplasm)</td><td>핵을 뺀 세포 안의 나머지 전부 (세포기질 + 세포소기관)</td></tr>
+      <tr><td>원형질막 (plasma membrane)</td><td>세포 안팎의 경계. 물질 출입을 선택적으로 조절</td></tr>
+    </tbody>
+  </table></div>
+  <p class="src">교안 그림(Getty Images Bank)의 표지 항목을 기준으로 기능을 정리함. 기능 설명은 용어사전과 일반 교과 내용 기준.</p>
+
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>세포막의 기능 – 방과 문의 비유 <span class="en">Functions of cell membrane</span></h3>
+  <p>강의는 세포를 "방", 세포막의 수송 단백질을 "문", 이동하는 물질을 "사람"으로 놓고 규칙을 하나씩 추가함.</p>
+  
+  <span class="eval">규칙 4의 "덩치 큰 사람"은 교안에 해석이 따로 적혀 있지 않음. 위 해석은 막수송 내용과 이어지도록 붙인 것으로, 강의 설명과 차이가 있으면 강의 쪽을 따를 것</span>
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>생리학과 세포생리학 <span class="en">Physiology</span></h3>
+  
+  
+  <ol>
+    <li><b>체액</b> – 특히 세포내액과 세포외액의 조성 차이</li>
+    <li>세포막 수송 과정에 의한 <b>농도 차이의 형성</b></li>
+    <li>세포막을 사이에 둔 <b>전위차의 기원</b> (신경·근육 같은 흥분성 세포)</li>
+    <li><b>활동전위</b>의 발생과 전파</li>
+    <li>시냅스를 통한 세포 간 정보 <b>전달</b>과 신경전달물질의 역할</li>
+    <li>활동전위를 근육 <b>수축</b>으로 잇는 기전</li>
+  </ol>
+  <div class="key"><span class="label">이번 강의 범위</span><br>체액 구획(Body fluid compartment) → 막수송(Membrane transport) → 특수한 세포 소통(Special cell communications)</div>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>체액의 양과 수분 균형 <span class="en">Volume and composition of body fluids</span></h3>
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>체액 구획과 조성 <span class="en">Body Fluid Compartments</span></h3>
+
+  
+
+  
+  
+
+  
+
+  
+  
+
+  
+  
+  <span class="eval">성분 하나하나는 안팎이 크게 다르지만, 녹아 있는 입자 수의 총합(삼투농도)은 같음. 이 때문에 평소에는 물이 한쪽으로 쏠리지 않음</span>
+
+  <div class="key"><span class="label">외우는 법</span><br>
+    교안의 "K + 고려대 로고" 슬라이드: 세포 안의 대표 이온은 <span class="k">K⁺(칼륨)</span>, 세포 밖은 <span class="na">Na⁺</span>·Cl⁻·Ca²⁺. "세포 안에는 K가 산다"로 기억함
+  </div>
+
+  
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>전기적 중성·항상성·농도차의 형성</h3>
+  
+  
+
+  
+  
+  <p class="src">항상성: homeo(같은) + stasis(머무름). 자율신경계와 내분비계(호르몬)의 협조로 이루어짐 (용어사전, 두산백과)</p>
+
+  
+  
+
+  
+
+  <div class="key"><span class="label">01차시 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>세포는 인체의 기본 구성 단위임</li>
+      <li>세포내액과 세포외액은 조성이 다름</li>
+      <li>세포내액과 세포외액(의 차이)은 유지되어야 함</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>세포 소통</h2></div>
+  <p class="part-sub">학습목표: 세포막의 특성 이해 · 세포막을 통한 물질 이동 원리 이해 · 특수한 세포 간 소통 방식 설명</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>세포막의 구성 – 인지질과 단백질 <span class="en">Characteristics of Cell Membranes</span></h3>
+  
+  
+  
+
+  
+
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>상피와 세포연접 <span class="en">Epithelia – Cell Junctions</span></h3>
+  
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>막수송의 분류 <span class="en">Transport across cell membranes</span></h3>
+  
+  
+
+  
+  
+  <span class="eval">교안 슬라이드 제목은 둘 다 "Passive transports"로 되어 있으나, 오른쪽 펌프 그림은 능동수송과 대비하려는 그림으로 보는 것이 자연스러움</span>
+
+  
+  
+  <p class="src">* 하나 이상의 용질은 오르막으로 이동하고, Na⁺는 내리막으로 이동함</p>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>수동수송 – 단순확산·촉진확산 <span class="en">Passive transports</span></h3>
+  
+
+  
+  
+
+  
+  
+  
+
+  
+
+  
+  
+
+  
+
+  
+  
+
+  
+
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>세포는 세포막을 통해 여러 물질을 수송함</li>
+      <li>일부 세포는 특수한 물질 전달 방식으로 다른 세포와 소통함</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>능동수송 – 1차·2차 <span class="en">Primary / Secondary active transport</span></h3>
+
+  
+  
+
+  
+
+  
+  
+
+  
+
+  
+  
+  
+  <p class="src">Na⁺는 늘 자기 농도 기울기를 따라 세포 안으로 들어가고(내리막), 함께 옮겨지는 용질 X는 늘 오르막으로 이동함 (교안 Figure 4.14)</p>
+
+  
+  
+
+  
+  
+
+  
+
+  
+
+  
+  
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>막수송 종합 비교 <span class="en">Movement of molecules across cell membranes</span></h3>
+  
+  <span class="eval">교안 표의 "Naˡ, Kᴸ, Ca²ˡ, Hˡ"는 원본 파일의 글꼴이 깨진 것으로, Na⁺, K⁺, Ca²⁺, H⁺로 읽으면 됨</span>
+
+  
+  
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>상피 수송 <span class="en">Epithelial Transport – Transcellular pathway</span></h3>
+  
+  <span class="eval">상피세포는 꼭대기 막과 혈액 쪽 막에 서로 다른 수송 단백질을 배치하고, 밀착연접이 두 막을 구분해 줌. 그 결과 물질을 한 방향(내강 → 혈액)으로 옮길 수 있음</span>
+</section>
+
+<section class="topic" id="t2-8">
+  <h3><span class="num">2-8</span>세포내 섭취·세포외 배출·엑소좀 <span class="en">Endocytosis / Exocytosis / Exosomes</span></h3>
+  
+  
+
+  
+  
+  <span class="eval">엑소좀은 세포가 단백질·RNA를 "소포에 담아 택배로 보내는" 세포 간 소통 수단임. 이번 주 제목인 '세포 소통'과 직접 이어지는 내용</span>
+
+  
+</section>
+
+<section class="topic" id="t2-9">
+  <h3><span class="num">2-9</span>특수한 세포 소통 <span class="en">Special cell communications</span></h3>
+  
+  
+
+  
+
+  
+  
+
+  
+
+  
+  
+
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>세포는 세포막을 통해 여러 물질을 수송함</li>
+      <li>일부 세포는 특수한 물질 전달 방식(신경전달물질, 호르몬, 엑소좀)으로 다른 세포와 소통함</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 용어사전 정정</h2></div>
+  <p class="part-sub">「생명과학의 세계」 2주차 용어사전 수록 용어를 이번 주 내용 기준으로 짧게 정리</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>action potential</td><td>활동전위</td><td>흥분성 세포가 활동할 때 막 안이 음전위에서 양전위로 잠깐 뒤집히는 전위 변화</td></tr>
+      <tr><td>active transport</td><td>능동수송</td><td>에너지를 써서 농도 기울기를 거슬러 옮김. 1차(ATP), 2차(이온 기울기)</td></tr>
+      <tr><td>body fluid</td><td>체액</td><td>체중의 약 60%. 세포내액 40%, 간질액 15%, 혈장 5%</td></tr>
+      <tr><td>capillary</td><td>모세혈관</td><td>지름 5~10 µm의 가장 가는 혈관. 조직과 물질 교환이 일어나는 곳</td></tr>
+      <tr><td>cell junction</td><td>세포연접</td><td>세포끼리, 세포와 세포외 기질을 잇는 구조. 폐쇄·부착·간극연접</td></tr>
+      <tr><td>cell / plasma membrane</td><td>세포막 / 원형질막</td><td>세포질을 둘러싼 선택적 투과막. 인지질 이중층 + 단백질</td></tr>
+      <tr><td>centriole</td><td>중심립</td><td>미세소관 3개 × 9묶음의 원통. 세포분열, 섬모·편모의 기원</td></tr>
+      <tr><td>chromatin</td><td>염색질</td><td>DNA + 히스톤 단백질 복합체. 기본 단위는 뉴클레오솜</td></tr>
+      <tr><td>cilia</td><td>섬모</td><td>세포 표면의 움직이는 털 모양 돌기. 미세소관 9+2 구조</td></tr>
+      <tr><td>columnar epithelium</td><td>원주상피</td><td>폭보다 키가 큰 기둥 모양 상피. 위·장에서 흡수 담당</td></tr>
+      <tr><td>concentration</td><td>농도</td><td>용액 속 성분의 양과 비율. 몰농도(mol/L) 등으로 표시</td></tr>
+      <tr><td>cotransport</td><td>공동수송</td><td>두 물질을 함께 옮김. 넓게는 symport·antiport를 모두 포함</td></tr>
+      <tr><td>cytoplasm</td><td>세포질</td><td>핵을 뺀 세포의 내용물 전체</td></tr>
+      <tr><td>electrical potential</td><td>전위</td><td>전기장 안에서 단위 전하가 갖는 위치에너지. 두 점의 차이가 전압</td></tr>
+      <tr><td>electrolyte</td><td>전해질</td><td>물에 녹아 이온으로 나뉘며 전기를 통하는 물질</td></tr>
+      <tr><td>electroneutrality</td><td>전기적 중성</td><td>양전하와 음전하의 양이 같아 전체가 중성인 상태</td></tr>
+      <tr><td>endoplasmic reticulum</td><td>소포체</td><td>거친면(리보솜 부착, 단백질) / 매끈면(지질·스테로이드 합성)</td></tr>
+      <tr><td>epithelium</td><td>상피</td><td>몸의 안팎 표면을 덮는 세포층</td></tr>
+      <tr><td>extracellular fluid</td><td>세포외액</td><td>세포 밖 체액. 간질액 + 혈장. 세포의 "내부 환경"</td></tr>
+      <tr><td>facilitated diffusion</td><td>촉진확산</td><td>운반체를 거치는 내리막 이동. 에너지 불필요, 포화·경쟁 있음</td></tr>
+      <tr><td>goblet cell</td><td>배상세포</td><td>술잔 모양의 점액 분비 세포. 호흡기·장 상피에 있음</td></tr>
+      <tr><td>golgi apparatus</td><td>골지체</td><td>단백질·지질을 가공·분류해 보냄</td></tr>
+      <tr><td>homeostasis</td><td>항상성</td><td>바깥이 변해도 몸 안 환경을 일정하게 유지하는 성질</td></tr>
+      <tr><td>intracellular fluid</td><td>세포내액</td><td>세포 안 체액. K⁺와 단백질이 많음</td></tr>
+      <tr><td>liposome</td><td>리포솜</td><td>인지질 이중층으로 된 속 빈 주머니. 약물 전달에 쓰임</td></tr>
+      <tr><td>lysosome</td><td>리소좀</td><td>산성 가수분해효소로 이물질·노폐물을 분해</td></tr>
+      <tr><td>micelle</td><td>마이셀</td><td>친수성 머리가 바깥, 소수성 꼬리가 안쪽인 한 겹 공</td></tr>
+      <tr><td>microtubule</td><td>미세소관</td><td>튜불린으로 된 속 빈 관. 세포골격의 일부</td></tr>
+      <tr><td>microvilli</td><td>미세융모</td><td>표면적을 넓히는 미세한 돌기. 장·근위세뇨관 상피</td></tr>
+      <tr><td>nucleus</td><td>핵</td><td>유전자(DNA)를 담은 구조. 핵막·염색질·인·핵형질로 구성</td></tr>
+      <tr><td>organ system</td><td>기관계</td><td>특정 생리 기능을 함께 하는 기관의 집단 (소화계, 신경계 등)</td></tr>
+      <tr><td>organism</td><td>유기체</td><td>생물체. 부분들이 기능적으로 연결되어 하나의 개체를 이룬 것</td></tr>
+      <tr><td>passive transport</td><td>수동수송</td><td>에너지 없이 농도 기울기를 따라 이동. 단순확산·촉진확산·삼투</td></tr>
+      <tr><td>phospholipid</td><td>인지질</td><td>글리세롤 + 지방산 2개 + 인산기. 세포막의 주성분</td></tr>
+      <tr><td>physiology</td><td>생리학</td><td>생체와 그 각 부분의 기능, 거기에 관여하는 물리·화학 과정을 다루는 학문</td></tr>
+      <tr><td>proximal tubule</td><td>근위세뇨관</td><td>보먼주머니에 이어지는 세뇨관. 포도당·아미노산·전해질 재흡수, 미세융모 있음</td></tr>
+      <tr><td>ribosome</td><td>리보솜</td><td>mRNA를 번역해 단백질을 만드는 알갱이</td></tr>
+      <tr><td>saturation</td><td>포화</td><td>(수송 문맥) 운반체가 모두 차서 수송 속도가 더 오르지 않는 상태</td></tr>
+      <tr><td>simple diffusion</td><td>단순확산</td><td>단백질 없이 막을 직접 통과하는 내리막 이동</td></tr>
+      <tr><td>stereospecificity</td><td>입체 특이성</td><td>(수송 문맥) 운반체가 특정 입체 구조의 분자만 알아보는 성질</td></tr>
+      <tr><td>stoichiometry</td><td>화학량론</td><td>반응·수송에 참여하는 물질의 수량 비율. 예) Na⁺-K⁺ 펌프 3:2</td></tr>
+      <tr><td>tight junction</td><td>밀착연접</td><td>상피세포 사이 틈을 봉해 물질이 새는 것을 막는 연접</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>3주차</b><span class="t">유전 변이와 유전질환</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>아들의 지능은 엄마가 결정한다?</h2></div>
+  <p class="part-sub">학습목표: 드노보 변이 개념 이해 · 유전 변이 개념 이해 · 다유전자 모델 이해 · 적합도와 대립유전자 빈도의 관계 이해</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>새로 생기는 변이 – 정자와 난자 <span class="en">New mutation from sperm / egg</span></h3>
+  <p>DNA는 세포가 분열할 때마다 복제되고, 복제 때마다 드물게 오류가 생김. 그래서 <b class="g">분열 횟수가 많을수록 새 변이가 생길 기회도 많아짐</b>. 정자와 난자는 만들어지기까지 거치는 분열 횟수가 크게 다름.</p>
+
+  
+
+  
+  <span class="eval">교안 두 그림의 핵심은 "새로 생기는 변이는 대부분 아버지 쪽 생식세포에서 온다"는 점임. 난자는 출생 전에 분열을 거의 마치기 때문</span>
+
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>드노보 변이란 <span class="en">De novo variants</span></h3>
+  
+
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>연골무형성증 – 변이 하나가 만드는 질환 <span class="en">Achondroplasia</span></h3>
+  
+
+  
+  
+  
+  <p class="src">DNA → RNA → 단백질로 이어지는 과정을 <b>중심원리(central dogma)</b>라 함. 변이가 표현형으로 이어지는 경로를 보여 주는 대표 예</p>
+  <span class="eval">"변이 하나 → 질환 하나"가 분명하게 이어지는 드문 경우임. 뒤에 나오는 키·지능 같은 형질은 이와 반대로 수많은 변이가 조금씩 작용함</span>
+
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>변이 = 대립유전자 · 점 돌연변이의 종류 <span class="en">So, variant is "allele"</span></h3>
+  
+  
+
+  
+  
+  
+
+  
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>변이는 해로운가 – 대부분은 중립 <span class="en">Variants/mutations are harmful?</span></h3>
+  
+  
+  
+  
+  <span class="eval">세대마다 새 변이가 더해지고, 대부분이 중립이라 사라지지 않고 쌓임. 이것이 사람마다 유전체가 조금씩 다른 이유임</span>
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>쌓여 온 변이와 다유전자 모델 <span class="en">Out of Africa · Polygenic model</span></h3>
+  
+  
+
+  
+  
+  
+  
+
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>표현형의 차이는 세대마다 새로 생기는 드노보 변이에서 비롯됨</li>
+      <li>일부 변이는 형질·질환에 크게 작용하지만, 대부분은 중립이며 다음 세대로 나뉘어 전달됨</li>
+      <li>DNA 안의 유전 변이를 "대립유전자"라 부름</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>'지능은 엄마에게서' 주장 검토 <span class="en">Scientific misconception of genetics</span></h3>
+  
+  
+
+  
+  
+
+  
+  
+  <span class="eval">X염색체는 사람 염색체 23쌍 중 하나일 뿐이고, 지능과 관련된 변이는 모든 염색체에 흩어져 있음. "엄마가 결정한다"는 말은 50년 전 가설이 근거 확인 없이 기사로 퍼진 경우로 볼 수 있음</span>
+
+  
+</section>
+
+<section class="topic" id="t1-8">
+  <h3><span class="num">1-8</span>멘델·다윈·골턴, 그리고 피셔(1918) <span class="en">Modern Genetics in 20th century</span></h3>
+  
+
+  
+  
+  
+
+  
+  
+
+  
+  
+  
+
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t1-9">
+  <h3><span class="num">1-9</span>키의 다유전자 모델과 적합도 <span class="en">Polygenic model for height · Fitness</span></h3>
+  
+  
+
+  
+  
+  
+  <span class="eval">자손을 남기기 어렵게 만드는 강한 변이는 세대를 거치며 걸러져 드물게 남고(새로 생기는 드노보 변이가 빈자리를 채움), 영향이 약하거나 생식에 지장이 없는 변이는 흔하게 남음</span>
+
+  
+
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>다유전자 모델은 사람의 형질과 질환을 이해하는 기본 틀임</li>
+      <li>여러 변이가 함께 다유전자 모델에 기여함</li>
+      <li>표현형 분산은 여러 요인으로 설명할 수 있음</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>유전질환: 관찰에서 디지털로 전환</h2></div>
+  <p class="part-sub">학습목표: 다윈·멘델의 유전 모델 설명 · 멘델 유전학 이해 · 초기 유전 관찰 이해 · 유전체 기술 종류 이해 · 유전 요인으로서의 대립유전자 이해 · 유전체 연구의 핵심 역량 이해</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>다윈의 자연선택과 혼합 유전 <span class="en">Darwin: natural selection · blending inheritance</span></h3>
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>멘델의 관찰과 유전 법칙 <span class="en">Mendel's observation</span></h3>
+  
+
+  
+  
+
+  
+  
+  
+  <p class="src">교안 왼쪽 목록은 꼬투리 모양을 "smooth vs constricted", 키를 "standard vs dwarf"로 적음. 표(sciencelearn.org.nz)와 표현만 다르고 같은 형질임</p>
+
+  
+  
+  
+
+  
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>멘델의 재발견과 염색체설 <span class="en">Rediscovery of Mendel's Work</span></h3>
+  
+  
+  
+  <span class="eval">멘델의 '유전 인자'는 머릿속 개념이었는데, 서턴 이후 실제로 눈에 보이는 구조(염색체)와 연결되기 시작함</span>
+  <p class="src">같은 시기 독일의 테오도어 보베리도 비슷한 결론을 내서, 흔히 '서턴-보베리 염색체설'이라 부름</p>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>유전 용어가 만들어진 과정 <span class="en">Constructing term for heredity</span></h3>
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>중심원리와 인간 유전체 사업 <span class="en">Central dogma · Human Genome Project</span></h3>
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+
+  
+
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>멘델은 자연 집단에서의 생물학적 유전 법칙을 제안함</li>
+      <li>초기에 "유전자"라 불린 유전 인자는 이제 "대립유전자"로 불림</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>유전체 기술의 발전 <span class="en">Development of genomic technologies</span></h3>
+  
+
+  
+  
+  <p class="src">용어: fluorescence(형광) + in situ(제자리에서, 세포·조직 안 원래 위치 그대로) + hybridization(부합, 상보적인 두 가닥이 붙는 것)</p>
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+
+  
+  
+  <span class="eval">아프리카 집단의 변이가 가장 많은 것은 1-6의 Out of Africa와 맞물림. 인류가 가장 오래 살아온 곳이라 변이가 쌓인 시간이 길고, 다른 대륙 집단은 아프리카를 떠난 일부 집단에서 갈라져 나왔기 때문임</span>
+
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>사례: 자폐와 SCN2A <span class="en">Exome sequencing study of SCN2A for autism</span></h3>
+  
+  
+  
+  
+  
+  <span class="eval">염기 하나(G → T)가 바뀌어 단백질이 중간에 끊기면 뇌의 나트륨 통로가 제대로 만들어지지 않음. NGS가 있어 이런 단일 염기 변화를 찾아낼 수 있게 됨</span>
+
+  
+
+  
+  
+  <span class="eval">"유전자는 오래된 개념"이라는 교안 표현은, 유전자라는 단위가 쓸모없어졌다는 뜻이 아니라 '유전되는 차이의 원인'을 가리킬 때는 유전자보다 변이(대립유전자)로 보는 것이 정확하다는 뜻으로 읽는 편이 맞음</span>
+</section>
+
+<section class="topic" id="t2-8">
+  <h3><span class="num">2-8</span>대부분의 형질은 '가산적' <span class="en">Most human traits are additive</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-9">
+  <h3><span class="num">2-9</span>유전체 연구에 필요한 것 <span class="en">What you need for future genomic research</span></h3>
+  
+  
+  
+
+  
+  
+
+  
+  
+  
+
+  
+  
+
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>차세대 염기서열 분석은 유전 변이를 대규모로 찾아낼 수 있음</li>
+      <li>협업, 프로그래밍, 클라우드 컴퓨팅 역량이 유전체 연구에 필수임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 용어사전 정정</h2></div>
+  <p class="part-sub">「생명과학의 세계」 3주차 용어사전 수록 용어를 이번 주 내용 기준으로 짧게 정리</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>abnormality</td><td>이상성</td><td>정상적인 구조·위치·행동에서 벗어난 상태</td></tr>
+      <tr><td>achondroplasia</td><td>연골무형성증</td><td>FGFR3 변이로 생기는 가장 흔한 짧은 팔다리형 저신장. 상염색체 우성</td></tr>
+      <tr><td>adaptation</td><td>적응</td><td>생물의 형태·기능이 환경에 잘 맞게 되는 것, 또는 그런 형질</td></tr>
+      <tr><td>allele</td><td>대립유전자</td><td>같은 유전자 자리에서 서로 다른 형태. 현대적 의미로는 DNA 서열의 변이</td></tr>
+      <tr><td>autism</td><td>자폐(자폐 스펙트럼)</td><td>사회적 소통의 어려움, 반복 행동·제한된 관심이 특징인 신경발달 상태</td></tr>
+      <tr><td>autosomal dominant inheritance</td><td>상염색체 우성 유전</td><td>상염색체의 대립유전자 하나만 변이여도 형질이 나타나는 유전 방식</td></tr>
+      <tr><td>breeding</td><td>번식 · 품종 개량</td><td>자손을 낳아 개체를 늘림. 교안에서는 품종 개량의 뜻으로도 쓰임</td></tr>
+      <tr><td>chromosome</td><td>염색체</td><td>DNA와 단백질이 응축된 구조. 사람은 23쌍</td></tr>
+      <tr><td>de novo</td><td>드노보 (새로 생긴)</td><td>부모에게 없고 자녀에게서 처음 나타난 변이</td></tr>
+      <tr><td>epigenome</td><td>후성유전체</td><td>DNA 서열은 그대로 두고 유전자 발현을 조절하는 화학적 표지 전체</td></tr>
+      <tr><td>exome</td><td>엑솜 (진유전체)</td><td>유전체 안의 엑손 전체. 유전체의 약 1~2%</td></tr>
+      <tr><td>fertilization</td><td>수정</td><td>정자와 난자가 합쳐져 접합자가 되는 과정</td></tr>
+      <tr><td>fibroblast</td><td>섬유아세포</td><td>결합조직을 만드는 세포. FGFR3의 "F"가 이 세포의 성장인자에서 온 이름</td></tr>
+      <tr><td>fluorescence</td><td>형광</td><td>빛을 받아 다른 빛을 내며, 빛을 끄면 바로 사라지는 발광</td></tr>
+      <tr><td>gamete</td><td>생식세포 (배우자)</td><td>염색체를 절반만 가진 정자·난자</td></tr>
+      <tr><td>genetic diversity</td><td>유전적 다양성</td><td>종 안의 유전 변이가 얼마나 다양한지</td></tr>
+      <tr><td>genome</td><td>유전체 (게놈)</td><td>한 생물이 가진 유전 정보 전체</td></tr>
+      <tr><td>haplotype</td><td>일배체형</td><td>한 염색체에서 함께 유전되는 대립유전자 묶음</td></tr>
+      <tr><td>heredity</td><td>유전</td><td>부모의 형질이 자손에게 전해지는 현상</td></tr>
+      <tr><td>hybridization</td><td>잡종 형성 · 부합</td><td>(교배) 잡종을 만드는 것 / (분자) 상보적인 두 핵산 가닥이 붙는 것</td></tr>
+      <tr><td>in situ</td><td>제자리에서</td><td>세포·조직 안 원래 위치 그대로 관찰하는 것</td></tr>
+      <tr><td>linkage analysis</td><td>연관 분석</td><td>가족 안에서 질환과 함께 전달되는 염색체 구간을 찾는 방법</td></tr>
+      <tr><td>meiosis</td><td>감수분열</td><td>연속 두 번의 분열로 염색체 수가 절반인 생식세포를 만드는 분열</td></tr>
+      <tr><td>microarray</td><td>마이크로어레이 (미세배열)</td><td>서열을 아는 DNA를 칩에 촘촘히 붙여 한꺼번에 검사하는 도구</td></tr>
+      <tr><td>mutation</td><td>돌연변이</td><td>DNA 염기서열의 변화. 요즘은 중립적인 variant(변이)를 더 많이 씀</td></tr>
+      <tr><td>natural selection</td><td>자연선택</td><td>환경에 잘 맞는 변이를 가진 개체가 자손을 더 많이 남기는 과정</td></tr>
+      <tr><td>nucleotide</td><td>뉴클레오티드</td><td>DNA·RNA의 기본 단위. 염기 + 5탄당 + 인산</td></tr>
+      <tr><td>peptide</td><td>펩타이드</td><td>아미노산이 펩타이드 결합으로 이어진 사슬</td></tr>
+      <tr><td>point mutation</td><td>점 돌연변이</td><td>염기 하나가 바뀌는 변이. 침묵·과오·넌센스로 나뉨</td></tr>
+      <tr><td>polygenic</td><td>다유전자성</td><td>여러 유전 변이가 함께 영향을 주는</td></tr>
+      <tr><td>quantitative trait</td><td>양적 형질</td><td>키처럼 연속적인 값으로 나타나는 형질</td></tr>
+      <tr><td>reproductive organ</td><td>생식기관</td><td>생식세포를 만들고 운반하는 기관</td></tr>
+      <tr><td>rhizomelic</td><td>근위지(近位肢)의</td><td>팔다리 중 몸통에 가까운 부분(위팔·넓적다리)에 관한</td></tr>
+      <tr><td>sequencing</td><td>염기서열 분석 (시퀀싱)</td><td>DNA 염기나 단백질 아미노산의 순서를 밝히는 것</td></tr>
+      <tr><td>transcription</td><td>전사</td><td>DNA를 본떠 RNA를 만드는 과정</td></tr>
+      <tr><td>translation</td><td>번역</td><td>mRNA의 서열에 따라 아미노산을 이어 단백질을 만드는 과정</td></tr>
+    </tbody>
+  </table></div>
+
+  
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>4주차</b><span class="t">암과 암세포의 특징</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>암이란 무엇인가 · 암 연구와 치료의 역사</h2></div>
+  <p class="part-sub">학습목표: 암과 종양의 차이 이해 · 악성 종양 이해 · 암의 발생 과정 설명 · 암 원인 발견 사례 · 암 연구의 개념 · 암 치료의 역사</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>암은 한 가지 병이 아님 <span class="en">What is cancer?</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>종양과 암 – 양성과 악성 <span class="en">Cancer vs Tumor</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>침윤과 전이 <span class="en">Invasion &amp; Metastasis</span></h3>
+  <p>악성 종양은 <b>침윤</b>과 <b>전이</b>를 거쳐 주변과 먼 곳으로 퍼짐 (교안 그림: <i>Molecular Biology of the Cell</i> 4판, 그림 23-15).</p>
+  
+  
+  
+  <span class="eval">전이암을 원발암 기준으로 부르는 것은 치료와 직결되기 때문임. 폐로 간 대장암 세포는 여전히 대장암 세포라 대장암 약이 들음</span>
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>암은 어떻게 생기나 – 형질전환 <span class="en">How does cancer develop?</span></h3>
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>암은 침윤·전이할 수 있는 악성 종양을 말함</li>
+      <li>암은 죽어야 할 세포가 살아남거나 필요 없는 세포가 생길 때 발생함</li>
+      <li>형질전환은 정상 세포가 암세포가 되는 여러 단계의 과정임</li>
+      <li>암유전자나 종양억제유전자의 돌연변이가 형질전환을 일으킬 수 있음</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>암의 역사와 원인의 발견 <span class="en">History of cancer · Discovery of the cause</span></h3>
+  
+  
+  
+
+  
+  
+  
+  <span class="eval">흡연과 폐암 사이에 20~30년의 시간차가 있다는 점이 핵심임. 암은 노출 후 오랜 시간에 걸쳐 여러 단계로 생기기 때문(1-4 다단계 형질전환)이고, 그래서 인과관계를 밝히는 데도 오래 걸렸음</span>
+
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>암 연구의 핵심 개념 – 암유전자와 종양억제유전자 <span class="en">Concepts in cancer research</span></h3>
+  
+  
+  
+  <p class="src">9번·22번 염색체가 서로 조각을 바꾼다는 사실(전좌)은 1973년 재닛 롤리가 밝혔고, BCR-ABL 융합 유전자는 1980년대에 확인됨</p>
+
+  
+  
+  
+  
+
+  
+  
+  <span class="eval">암은 세포의 성장·분열을 조절하는 유전자의 변화로 생기는 <b>유전 질환(genetic disease)</b>임. 다만 여기서 '유전'은 부모에게서 물려받는다는 뜻(hereditary)이 아니라 'DNA 변화로 생긴다'는 뜻으로, 대부분의 암은 살면서 몸세포에 생긴 변이에서 옴</span>
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>암 치료의 역사 <span class="en">History of cancer treatment</span></h3>
+  
+
+  
+  
+  
+
+  
+  
+
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>화학적·생물학적 발암 요인이나 부모로부터의 유전이 암의 원인이 될 수 있음</li>
+      <li>암유전자, 원암유전자, 종양억제유전자 개념이 암 연구로 밝혀짐</li>
+      <li>수술, 방사선 치료, 호르몬 요법, 항암화학요법, 표적 치료, 면역 치료가 암 치료에 쓰임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>암세포의 특징 (Hallmarks of cancer)</h2></div>
+  <p class="part-sub">학습목표: 증식 신호를 켜는 방식 · 성장 억제 신호를 끄는 방식 · 텔로미어가 짧아지지 않는 방식 · 혈관 생성 유도 · 침윤과 전이 · 면역 회피 이해</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>암의 10가지 특징 <span class="en">Hallmarks of cancer</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>증식 신호 켜짐 <span class="en">Proliferative signal is ON</span></h3>
+  
+  
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>성장 억제 신호 꺼짐 <span class="en">Anti-growth signal is OFF</span></h3>
+  
+  
+  
+  <p class="src">p53이 '유전체의 수호자'로 불리는 이유: DNA가 손상되면 p53이 세포주기를 멈춰 수리할 시간을 벌고, 고칠 수 없으면 세포를 스스로 죽게(세포자멸사) 함</p>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>텔로미어가 짧아지지 않음 <span class="en">Telomere does not shorten</span></h3>
+  
+  
+  
+  
+
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>암세포는 자가분비 신호, 또는 수용체·신호 전달 분자의 변화로 증식 신호를 계속 켜 둠</li>
+      <li>암세포는 세포주기 검문지점의 고장으로 성장 억제 신호를 꺼 둠</li>
+      <li>암세포는 텔로머레이스로 긴 텔로미어를 유지함</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>암 미세환경 <span class="en">Hallmarks of cancer – Extrinsic</span></h3>
+  
+  
+  <span class="eval">그래서 지금은 암세포의 내재적 특징뿐 아니라 암 미세환경의 <b>환경적(외재적) 특징</b>까지 이해해야 임상에서 더 나은 표적을 찾을 수 있다고 봄</span>
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>혈관 생성 유도 <span class="en">Induce angiogenesis</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>침윤과 전이 – EMT <span class="en">Invasion &amp; metastasis</span></h3>
+  
+  
+  
+  
+  
+  
+  <p class="src">사례 출처: MacKie 외(2003), <i>New England Journal of Medicine</i>. 교안 오른쪽 그림은 신장 이식 환자의 면역억제제 원리(서울아산병원)</p>
+</section>
+
+<section class="topic" id="t2-8">
+  <h3><span class="num">2-8</span>면역 회피와 면역항암제 <span class="en">Evasion of immunity</span></h3>
+  
+  
+  
+  
+
+  
+  
+  
+
+  
+  
+  <span class="eval">암세포 자체(내재적 특징)만이 아니라 암세포를 둘러싼 환경(외재적 특징)까지 연구하면 임상에서 더 나은 치료법으로 이어질 것으로 기대됨</span>
+
+  
+
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>암세포는 혈관 생성을 일으키지만 비정상적인 혈관을 만듦</li>
+      <li>암세포는 EMT(상피-간충직 전이)로 침윤·전이할 수 있음</li>
+      <li>암세포는 작은 변화를 쌓아 면역계에 들키지 않음으로써 면역을 회피함</li>
+      <li>내재적·외재적 특징을 함께 연구하면 더 나은 치료법으로 이어질 것임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 용어사전 정정</h2></div>
+  <p class="part-sub">「생명과학의 세계」 4주차 용어사전 수록 용어를 이번 주 내용 기준으로 짧게 정리</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>aflatoxin</td><td>아플라톡신</td><td>누룩곰팡이(아스페르길루스)가 만드는 독소. 간암을 일으키는 화학적 발암물질</td></tr>
+      <tr><td>angiogenesis</td><td>혈관 생성</td><td>기존 혈관에서 새 혈관이 뻗어 나오는 것</td></tr>
+      <tr><td>arsenic</td><td>비소</td><td>원소기호 As. 화학적 발암물질</td></tr>
+      <tr><td>autocrine</td><td>자가분비</td><td>세포가 스스로 분비한 물질에 자기 수용체가 반응하는 신호 방식</td></tr>
+      <tr><td>benign</td><td>양성</td><td>악성이 아닌, 퍼지지 않는</td></tr>
+      <tr><td>carcinogen</td><td>발암물질</td><td>암을 일으킬 수 있는 물질·요인</td></tr>
+      <tr><td>cell cycle</td><td>세포주기</td><td>G1 → S → G2 → M으로 이어지는 세포의 성장·분열 순환</td></tr>
+      <tr><td>chemotherapy</td><td>항암화학요법</td><td>항암제를 몸 전체에 투여해 암세포를 죽이는 치료</td></tr>
+      <tr><td>chronic myelogenous leukemia</td><td>만성 골수성 백혈병 (CML)</td><td>필라델피아 염색체를 가진 조혈모세포가 비정상적으로 늘어나는 혈액암</td></tr>
+      <tr><td>epithelial cell</td><td>상피세포</td><td>서로 촘촘히 붙어 상피조직을 이루는 세포</td></tr>
+      <tr><td>EMT</td><td>상피-간충직 전이</td><td>상피세포가 이동성 있는 간충직세포로 바뀌는 과정</td></tr>
+      <tr><td>growth factor</td><td>성장인자</td><td>세포 분열·생존을 촉진하는 단백질</td></tr>
+      <tr><td>hallmarks of cancer</td><td>암의 특징</td><td>암세포가 다단계 발생 중 얻는 공통 능력 (2011년판 10가지)</td></tr>
+      <tr><td>homeostasis</td><td>항상성</td><td>몸 안의 환경을 일정하게 유지하는 성질</td></tr>
+      <tr><td>hormonal therapy</td><td>호르몬 요법</td><td>암의 증식을 돕는 호르몬의 작용을 줄이는 치료 (전립선암, 유방암)</td></tr>
+      <tr><td>imatinib</td><td>이매티닙 (글리벡)</td><td>BCR-ABL을 겨냥한 먹는 표적치료제</td></tr>
+      <tr><td>immunosuppression</td><td>면역억제</td><td>면역계의 활성이나 효능을 낮추는 것</td></tr>
+      <tr><td>immunotherapy</td><td>면역 치료</td><td>몸의 면역 능력을 높여 암을 치료하는 방법</td></tr>
+      <tr><td>infectious agent</td><td>감염원</td><td>바이러스·세균·기생충 등 질병을 일으키는 생물학적 원인</td></tr>
+      <tr><td>ipilimumab</td><td>이필리무맙</td><td>T세포의 브레이크 CTLA-4를 막는 면역항암제 (2011)</td></tr>
+      <tr><td>leukemia</td><td>백혈병</td><td>골수의 혈액세포가 비정상적으로 늘어나는 혈액암</td></tr>
+      <tr><td>lymph system</td><td>림프계</td><td>림프관·림프절·흉선·비장 등으로 이루어진 열린 순환계. 전이 경로가 되기도 함</td></tr>
+      <tr><td>malignant</td><td>악성</td><td>침윤과 전이의 성질을 가진</td></tr>
+      <tr><td>melanoma</td><td>흑색종</td><td>멜라닌 색소를 만드는 세포에서 생기는 암</td></tr>
+      <tr><td>mesenchymal cell</td><td>간충직세포 (중간엽세포)</td><td>서로 느슨하게 연결된 별 모양 세포. 결합조직의 바탕</td></tr>
+      <tr><td>metastasis</td><td>전이</td><td>종양이 원래 자리에서 다른 부위로 옮겨 가 자리 잡고 증식하는 것</td></tr>
+      <tr><td>oncogene</td><td>암유전자</td><td>지나치게 켜져서 암을 일으키는 유전자</td></tr>
+      <tr><td>paracrine signaling</td><td>측분비 신호 전달</td><td>분비된 물질이 근처 다른 세포에 작용하는 방식</td></tr>
+      <tr><td>PD-1</td><td>예정 세포사 단백질-1</td><td>T세포 표면의 브레이크 단백질</td></tr>
+      <tr><td>PD-L1</td><td>예정 세포사 리간드-1</td><td>암세포 등의 표면 단백질. PD-1에 붙어 T세포 공격을 멈추게 함</td></tr>
+      <tr><td>proliferation</td><td>증식</td><td>세포가 분열해 수가 늘어나는 것</td></tr>
+      <tr><td>prostate</td><td>전립선</td><td>정액의 일부를 만드는 남성 생식 기관</td></tr>
+      <tr><td>proto-oncogene</td><td>원암유전자</td><td>정상 세포의 성장 조절 유전자. 돌연변이·과발현되면 암유전자가 됨</td></tr>
+      <tr><td>radiation therapy</td><td>방사선 치료</td><td>높은 에너지의 방사선으로 암세포 DNA를 손상시키는 치료</td></tr>
+      <tr><td>radical mastectomy</td><td>근치 유방절제술</td><td>유방 전체와 그 밑 가슴 근육까지 제거하는 수술</td></tr>
+      <tr><td>receptor</td><td>수용체</td><td>신호 분자를 받아들이는 단백질 (이 강의 문맥)</td></tr>
+      <tr><td>retinoblastoma</td><td>망막모세포종</td><td>어린이 눈 망막에 생기는 악성 종양. 약 30~40%가 유전성</td></tr>
+      <tr><td>susceptibility</td><td>감수성 (소인)</td><td>병에 걸리기 쉬운 성질</td></tr>
+      <tr><td>T cell</td><td>T세포</td><td>흉선에서 성숙하며 세포성 면역을 맡는 림프구</td></tr>
+      <tr><td>telomere</td><td>텔로미어 (말단소체)</td><td>염색체 끝의 반복 서열. 분열마다 짧아짐</td></tr>
+      <tr><td>TP53</td><td>TP53 유전자</td><td>p53 단백질을 만드는 대표 종양억제유전자</td></tr>
+      <tr><td>transformation</td><td>형질전환</td><td>(이 강의 문맥) 정상 세포가 암세포로 바뀌는 과정</td></tr>
+      <tr><td>tumor</td><td>종양</td><td>세포가 비정상적으로 늘어나 생긴 덩어리. 양성·악성이 있음</td></tr>
+      <tr><td>tumor microenvironment</td><td>암 미세환경</td><td>암세포를 둘러싼 섬유아세포·혈관·면역세포·세포외기질 등 전체</td></tr>
+      <tr><td>tumor suppressor gene</td><td>종양억제유전자</td><td>세포의 무분별한 분열을 막는 유전자. 기능을 잃으면 종양이 생김</td></tr>
+      <tr><td>vasculature</td><td>혈관 구조</td><td>몸이나 기관 안의 혈관 배열</td></tr>
+    </tbody>
+  </table></div>
+
+  
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>5주차</b><span class="t">면역과 알레르기</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>면역이 우리 몸을 어떻게 지켜낼까?</h2></div>
+  <p class="part-sub">학습목표: 선천면역의 특징 이해 · 선천면역세포가 병원체를 알아보는 방식 이해 · 선천면역세포의 종류 구분</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>면역계가 맞서는 병원체 <span class="en">Various infectious agents</span></h3>
+  
+  
+  <p class="src">교안 사진의 H5N1은 조류 인플루엔자 바이러스. 겉의 단백질 H(헤마글루티닌)와 N(뉴라미니데이스)의 종류로 이름을 붙임</p>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>세 겹의 방어선 <span class="en">Three levels of defense</span></h3>
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>선천면역과 적응면역 <span class="en">Innate vs Adaptive immunity</span></h3>
+  <p class="src">immunity의 어원: 라틴어 <i>immunitas</i> = '~로부터의 자유(면제)'</p>
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>병원체 인식 – PAMP와 PRR <span class="en">Recognition of non-self</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>면역 반응의 조절 <span class="en">Proportional to infectious threat</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>면역세포의 계보 <span class="en">Cells of immune system</span></h3>
+  <p>모든 면역세포는 <b>골수</b>의 <b>다능성 조혈줄기세포</b>에서 시작함.</p>
+  
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>선천면역은 병원체를 알아보고 빠르게 반응해 없앰</li>
+      <li>선천면역세포는 병원체 연관 분자 패턴(PAMPs)을 알아보는 능력이 있음</li>
+      <li>선천면역세포는 식세포작용이나 독성 물질 분비로 병원체를 없앰</li>
+      <li>선천면역세포는 감염 시 사이토카인·케모카인을 내보내 다른 면역세포와 소통하며 병원체를 없앰</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>대식세포·비만세포·호중구 <span class="en">Macrophages, Mast cells, Neutrophils</span></h3>
+  
+  
+  <p class="src">'비만세포'는 살이 찐다는 뜻이 아니라, 과립이 가득해 부풀어 보여서 붙은 이름임 (독일어 Mast = 살찌우기)</p>
+</section>
+
+<section class="topic" id="t1-8">
+  <h3><span class="num">1-8</span>식세포작용 <span class="en">Phagocytosis</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-9">
+  <h3><span class="num">1-9</span>세균 감염에 맞서는 과정 4단계 <span class="en">Host defense against bacterial infection</span></h3>
+  <p>대식세포는 선천면역 반응을 <b>시작하는</b> 데 중요함: 미생물이 들어오면 PRR이 여러 유전자를 켜 ① 미생물을 더 잘 삼키고 죽이게 되고 ② <b>사이토카인·케모카인</b>을 내보냄 → 근처 모세혈관 내피세포에 작용해 <b>혈관 투과성이 높아짐</b> → 호중구가 감염 부위로 들어올 수 있게 됨.</p>
+  
+  <span class="eval">염증의 네 가지 증상(붉어짐, 부기, 열감, 통증)은 1단계의 혈관 확장·투과성 증가에서 나옴. 불편하지만 면역세포가 감염 부위에 닿기 위한 과정임. 4단계의 혈관 생성·섬유아세포는 4주차 암 미세환경에도 나온 세포들임</span>
+
+  
+  
+</section>
+
+<section class="topic" id="t1-10">
+  <h3><span class="num">1-10</span>호중구 자세히 – 과립과 NET <span class="en">Polymorphonuclear neutrophil</span></h3>
+  
+  
+  
+  
+
+  
+  
+  
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>선천면역은 병원체를 알아보고 빠르게 반응해 없앰</li>
+      <li>선천면역세포는 PAMP를 알아봄</li>
+      <li>선천면역세포는 식세포작용이나 독성 물질 분비로 병원체를 없앰</li>
+      <li>사이토카인·케모카인으로 다른 면역세포와 소통함</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>알레르기: 과도한 면역작용, 어떻게 극복할까?</h2></div>
+  <p class="part-sub">학습목표: 알레르기의 정의 · 알레르기를 일으키는 요인 · 알레르기 증상 이해 / 학습내용: 원인 면역세포 · 비만세포와 IgE · 치료법</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>알레르기와 과민반응 <span class="en">Allergy · Hypersensitivity</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>알레르기 유발 물질 <span class="en">Allergens</span></h3>
+  
+  
+  
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>아토피와 알레르기 행진 <span class="en">Atopic allergy · Allergy march</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>피부단자검사 <span class="en">Clinical evaluation of allergen</span></h3>
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>제1형 과민반응의 기전 <span class="en">Mechanism of Type I hypersensitivity</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>비만세포가 내보내는 물질 <span class="en">Mast cell products</span></h3>
+  
+  
+  <span class="eval">이 물질들은 원래 감염에 맞서는 <b>방어적 급성 염증</b>을 일으키기 위한 것임. 그런데 해롭지 않은 알레르겐에 이 반응이 일어나면, 기관지 수축과 혈관 확장 효과가 오히려 몸을 크게 위협하게 됨</span>
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>아나필락시스·천식·꽃가루 알레르기</h3>
+  
+  
+  
+  
+  
+  <p class="src">천식 기도의 조직 변화(Nature Reviews 그림): 기저막 두꺼워짐, 점액샘 증식·점액 마개, 상피 벗겨짐, 평활근 비대, 혈관 확장, 호산구·T세포 침윤</p>
+  
+  
+</section>
+
+<section class="topic" id="t2-8">
+  <h3><span class="num">2-8</span>알레르기의 원인 – 유전과 환경 <span class="en">Etiology of allergy</span></h3>
+  
+  
+  <span class="eval">3주차 다유전자 모델과 연결됨: 일란성 쌍둥이도 64%에 그친다는 것은 유전 영향이 크지만 전부가 아니며, 여러 유전자와 환경이 함께 작용한다는 뜻임</span>
+  
+</section>
+
+<section class="topic" id="t2-9">
+  <h3><span class="num">2-9</span>치료 <span class="en">Treatment</span></h3>
+  
+  
+  
+  
+  
+  <span class="eval">2-5에서 본 기전의 각 단계(IgE 생산 → 비만세포 → 매개 물질 → Th2 사이토카인)가 그대로 약의 표적이 됨. 오말리주맙은 IgE를, 항히스타민제·몬테루카스트는 매개 물질을, 두필루맙은 Th2 사이토카인 신호를 막음</span>
+  
+  <div class="key"><span class="label">02차시 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>알레르기는 해롭지 않은 환경 항원에 몸의 면역세포가 빠르게 반응하는 것임</li>
+      <li>견과류, 갑각류, 꽃가루, 집먼지진드기 등이 알레르기를 일으키며, IgE가 이 물질에 붙어서 생김</li>
+      <li>Fcε 수용체에 붙은 IgE가 알레르겐과 결합하면 비만세포가 활성화되어 알레르기 증상이 생김</li>
+      <li>치료에는 비만세포 매개 물질, IgE, 사이토카인 등을 막는 약이 효과적임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 용어사전 정정</h2></div>
+  <p class="part-sub">「생명과학의 세계」 5주차 용어사전 수록 용어를 이번 주 내용 기준으로 짧게 정리</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>adaptive immune system</td><td>적응면역</td><td>특정 병원체에 맞춘, 기억이 있는 면역 (T·B세포)</td></tr>
+      <tr><td>allergy march</td><td>알레르기 행진</td><td>영아기 위장관·피부 → 천식 → 비염 순으로 이어지는 경과</td></tr>
+      <tr><td>anaphylaxis</td><td>아나필락시스</td><td>항원-항체 반응으로 생기는 급격한 전신 알레르기 반응</td></tr>
+      <tr><td>angiogenesis</td><td>혈관 생성</td><td>기존 혈관에서 새 혈관이 뻗어 나오는 것</td></tr>
+      <tr><td>antibody opsonization</td><td>항체 옵소닌화</td><td>병원체에 항체가 붙어 식세포가 먹기 좋게 표시되는 것</td></tr>
+      <tr><td>asthma</td><td>천식</td><td>기도의 만성 염증으로 호흡곤란이 생기는 질환</td></tr>
+      <tr><td>atopy</td><td>아토피</td><td>해롭지 않은 물질에 IgE를 지나치게 만드는 체질</td></tr>
+      <tr><td>autoimmunity</td><td>자가면역</td><td>면역계가 자기 몸의 성분을 공격하는 것</td></tr>
+      <tr><td>azurophilic granule</td><td>아주르친화 과립 (1차 과립)</td><td>MPO·디펜신 등이 든 호중구의 리소좀형 과립</td></tr>
+      <tr><td>basophil</td><td>호염기구</td><td>히스타민을 내는 과립 백혈구. 백혈구의 1% 미만</td></tr>
+      <tr><td>B cell</td><td>B세포</td><td>항체를 만드는 림프구</td></tr>
+      <tr><td>chemokine</td><td>케모카인</td><td>면역세포를 특정 장소로 불러들이는 사이토카인</td></tr>
+      <tr><td>cilia</td><td>섬모</td><td>기도 등의 세포 표면에서 움직이는 털 모양 돌기</td></tr>
+      <tr><td>cytokine</td><td>사이토카인</td><td>세포끼리 소통하는 작은 분비 단백질</td></tr>
+      <tr><td>dendritic cell</td><td>수지상세포</td><td>항원을 T세포에 제시해 선천면역과 적응면역을 잇는 세포</td></tr>
+      <tr><td>eczema</td><td>습진</td><td>붉어지고 가려우며 진물이 나는 피부 염증</td></tr>
+      <tr><td>eicosanoid</td><td>에이코사노이드</td><td>탄소 20개 지방산(아라키돈산)에서 만들어지는 신호 물질. 프로스타글란딘, 류코트리엔 등</td></tr>
+      <tr><td>eosinophil</td><td>호산구</td><td>알레르기 후기 반응과 기생충 방어에 관여하는 과립구</td></tr>
+      <tr><td>epithelium</td><td>상피</td><td>몸의 표면을 덮는 촘촘한 세포층</td></tr>
+      <tr><td>fibroblast</td><td>섬유아세포</td><td>콜라겐을 만들어 상처를 메우는 결합조직 세포</td></tr>
+      <tr><td>flagella</td><td>편모</td><td>세포가 헤엄치게 하는 채찍 모양 돌기. 세균 편모 단백질은 PAMP</td></tr>
+      <tr><td>gastrointestinal tract</td><td>위장관</td><td>입에서 항문까지 이어지는 소화관</td></tr>
+      <tr><td>hay fever</td><td>꽃가루 알레르기</td><td>꽃가루를 들이마셔 생기는 알레르기 비염·결막염</td></tr>
+      <tr><td>histamine</td><td>히스타민</td><td>비만세포가 내는 물질. 혈관 확장, 기관지 수축</td></tr>
+      <tr><td>innate immune system</td><td>선천면역</td><td>비특이적이고 빠르며 기억이 없는 면역</td></tr>
+      <tr><td>lactoferrin</td><td>락토페린</td><td>호중구 2차 과립 등에 있는 항균 단백질. 철을 붙잡아 세균 성장을 막음</td></tr>
+      <tr><td>leukocyte</td><td>백혈구</td><td>면역을 맡는 혈구. 골수 조혈줄기세포에서 유래</td></tr>
+      <tr><td>leukotriene</td><td>류코트리엔</td><td>비만세포가 새로 합성하는 에이코사노이드. 기관지 수축</td></tr>
+      <tr><td>ligand</td><td>리간드</td><td>(이 강의 문맥) 수용체에 특이적으로 붙는 분자</td></tr>
+      <tr><td>LPS</td><td>지질다당류</td><td>그람음성균 바깥 막의 성분. TLR4가 알아보는 PAMP</td></tr>
+      <tr><td>lipoteichoic acid</td><td>지질테이코산</td><td>그람양성균 세포벽의 성분. PAMP</td></tr>
+      <tr><td>lysozyme</td><td>라이소자임</td><td>세균 세포벽(펩티도글리칸)을 끊는 효소. 눈물에 많음</td></tr>
+      <tr><td>macrophage</td><td>대식세포</td><td>단핵구에서 분화해 조직에서 병원체를 먹고 항원을 제시하는 세포</td></tr>
+      <tr><td>mast cell</td><td>비만세포</td><td>히스타민 과립을 가진 조직의 면역세포. 알레르기의 핵심</td></tr>
+      <tr><td>mannan</td><td>만난</td><td>만노스로 된 다당류. 곰팡이 세포벽의 PAMP</td></tr>
+      <tr><td>megakaryocyte</td><td>거핵세포</td><td>혈소판을 만드는 골수의 큰 세포</td></tr>
+      <tr><td>monocyte</td><td>단핵구</td><td>혈액 속 가장 큰 백혈구. 조직에서 대식세포가 됨</td></tr>
+      <tr><td>myeloperoxidase</td><td>골수세포형 과산화효소 (MPO)</td><td>과산화수소로 강력한 살균 물질을 만드는 호중구 효소</td></tr>
+      <tr><td>neutrophil</td><td>호중구</td><td>가장 많은 백혈구. 감염 부위에 가장 먼저 도착</td></tr>
+      <tr><td>NETs</td><td>호중구 체외 그물</td><td>호중구가 DNA·히스톤·효소를 내보내 만든 세포 밖 덫</td></tr>
+      <tr><td>NK cell</td><td>자연살해세포</td><td>바이러스 감염 세포·종양 세포를 죽이는 선천면역 림프구</td></tr>
+      <tr><td>PAMPs</td><td>병원체 연관 분자 패턴</td><td>미생물에 공통으로 있고 숙주에는 없는 분자 패턴</td></tr>
+      <tr><td>peptidoglycan</td><td>펩티도글리칸</td><td>세균 세포벽의 그물 모양 주성분</td></tr>
+      <tr><td>phagocytosis</td><td>식세포작용</td><td>세포가 큰 입자를 삼켜 세포 안에서 소화하는 것</td></tr>
+      <tr><td>pleiotropic effect</td><td>다면적 효과</td><td>(이 강의 문맥) 사이토카인 하나가 여러 세포에 여러 효과를 내는 것</td></tr>
+      <tr><td>PRRs</td><td>패턴 인식 수용체</td><td>PAMP를 감지하는 수용체 (TLR 등)</td></tr>
+      <tr><td>prostaglandin</td><td>프로스타글란딘</td><td>염증·통증·발열에 관여하는 에이코사노이드</td></tr>
+      <tr><td>ROS</td><td>활성산소</td><td>슈퍼옥사이드·과산화수소처럼 반응성이 큰 산소 화합물</td></tr>
+      <tr><td>serotonin</td><td>세로토닌</td><td>신경전달물질이자 비만세포·혈소판의 염증 매개 물질</td></tr>
+      <tr><td>skin prick test</td><td>피부단자검사</td><td>알레르겐을 피부에 찔러 넣어 반응을 보는 검사</td></tr>
+      <tr><td>TLRs</td><td>톨유사수용체</td><td>가장 중요한 PRR 무리</td></tr>
+      <tr><td>vasoactive amine</td><td>혈관 작용 아민</td><td>혈관 평활근을 수축·이완시키는 아민 (히스타민, 세로토닌 등)</td></tr>
+      <tr><td>vasodilation</td><td>혈관 확장</td><td>혈관이 넓어져 그 부위로 가는 혈류가 늘어나는 것</td></tr>
+    </tbody>
+  </table></div>
+
+  
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>6주차</b><span class="t">항상성·기억과 자아</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>항상성과 자아</h2></div>
+  <p class="part-sub">학습목표: 생물학의 관점에서 생명의 정의에 다가가기 · 항상성 조절이 일상에 미치는 영향 이해 · 자기를 지각하는 데 필요한 신경과학 기초 / 학습내용: 체온 조절 · 신경계의 등장 · 고유감각·내수용감각 · 감정</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>깨어난다는 것, 살아 있다는 것 <span class="en">Waking up · Life</span></h3>
+  <div class="key"><span class="label">인용</span><br>
+    "깨어남은 '있다'와 '지금'이라고 말하는 데서 시작한다. 깨어난 그것은 한동안 누운 채 천장을, 그리고 자기 안을 들여다보다가 '나'를 알아차리고, 거기서 '나는 있다, 나는 지금 있다'를 끌어낸다. 다음은 '여기'다. … 오늘 아침 여기는 그것이 자신을 발견하리라 예상한 곳, 이른바 집이기 때문이다."<br>
+    <span class="src">— 크리스토퍼 이셔우드, 『싱글 맨(A Single Man)』 첫머리 (교안 영문 인용을 우리말로 옮김)</span>
+  </div>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>내부 환경과 항상성 <span class="en">Milieu intérieur · Homeostasis</span></h3>
+  
+  
+  <span class="eval">2주차 체액에서 본 '삼투농도 290 mOsm/L 유지', 5주차의 '면역 반응이 위협에 비례하고 끝나야 한다'는 것도 모두 같은 원리임. '자유롭고 독립적인 삶'이란, 몸 안이 안정되어 있기 때문에 바깥 환경이 바뀌어도 활동할 수 있다는 뜻임</span>
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>체온 조절 <span class="en">Temperature regulation</span></h3>
+  <p>체온 조절 = 바깥 온도 변화에 대한 반응. 동물마다 방식이 다름.</p>
+  
+  
+  
+
+  
+  
+  <p class="src">정상 체온 범위: 약 36~38°C. 벗어나면 되돌리는 방향으로 반응하는 <b>음성 되먹임</b> 구조</p>
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>신경계의 등장 <span class="en">Emergence of nervous system</span></h3>
+  
+  
+  <span class="eval">1-3에서 식물은 추위에 몸 안을 바꾸고 동물은 움직여서 대처했음. 움직이는 동물에게는 움직임과 감각을 실시간으로 맞춰 줄 장치가 필요했고, 그것이 신경계라는 흐름임</span>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>마음의 지도 – 고유감각과 내수용감각 <span class="en">Mental images, Mind, and Feelings</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>항상성과 감정 <span class="en">Homeostasis and emotion</span></h3>
+  
+  
+  
+  
+  
+  <span class="eval">강의의 큰 흐름: 생명은 환경과의 끊임없는 상호작용 → 항상성은 그 안에서 내부 환경을 범위 안에 유지하는 것 → 신경계가 감각과 운동을 이어 상호작용을 매끄럽게 함 → 그 과정에서 마음·감정·느낌이 생겨남 → 이 모두가 생존과 진화를 위한 것</span>
+  
+  <div class="key"><span class="label">01차시 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>생명은 환경과의 끊임없는 상호작용 속에 있음</li>
+      <li>항상성 = 내부 환경을 (일정 범위 안에서) 일정하게 유지하는 것</li>
+      <li>신경계는 감각과 운동을 이어 상호작용을 매끄럽게 함</li>
+      <li>마음, 감정, 느낌이 생겨남</li>
+      <li>생존과 진화</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>기억과 자아</h2></div>
+  <p class="part-sub">학습목표: 자전적 자아 개념 파악 · 기억에 여러 종류가 있음을 이해 · 기억이 부정확함을 인식 · 잠이 왜 필요한지 설명</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>자전적 자아 <span class="en">Who am I – Autobiographical self</span></h3>
+  
+  <span class="eval">두 자서전 모두 '나'를 설명하기 위해 내가 직접 겪지 않은 가족·집안의 이야기부터 꺼냄. 자전적 자아는 개인의 경험 기억만이 아니라, 사회가 제공하는 이야기 틀(족보, 가족사)로도 만들어진다는 것을 보여 주는 예임 → 2-3의 '인생 이야기 도식'과 연결</span>
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>기억의 종류 <span class="en">Memory</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>자기-기억 체계 <span class="en">Self-Memory System</span></h3>
+  
+  
+  
+  
+  
+  
+  <span class="eval">기억은 녹화 장치가 아니라, 지금의 '나'와 맞도록 계속 다시 짜이는 것임. 일치성과 일관성은 서로 당기는 관계라서, 자기 이야기를 지키려다 실제와 어긋나기도 함</span>
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>자전적 자아 · 기억의 종류 · 자기-기억 체계 · 기억 흔적(엔그램) · 기억과 잠 · 망각</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>기억은 믿을 만한가 – 거짓 기억 <span class="en">False memory</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>기억은 어디에 저장되나 <span class="en">Memory storage – engram, Hebb's rule</span></h3>
+  
+  
+  
+  
+  
+  <p class="src">⑤는 일부 단서만으로 전체 기억이 되살아나는 원리(패턴 완성)를 보여 줌. 2-4의 거짓 기억 실험도 이렇게 연결된 기억 세포를 조작한 것임</p>
+  
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>기억과 잠 <span class="en">Memory and sleep</span></h3>
+  
+  
+  
+  
+  
+  <span class="eval">2-4에서 없던 단어 '잠'을 기억해 낸 것과, 잠이 '주제 뽑아내기'를 돕는다는 것은 같은 동전의 양면임. 공통점을 추려 일반화하는 능력이 학습에 도움이 되면서 동시에 거짓 기억을 만들기도 함</span>
+  
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>망각 <span class="en">Forgetting</span></h3>
+  
+  
+  
+  
+  
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>자전적 자아 · 기억의 종류 · 자기-기억 체계 · 기억 흔적(엔그램) · 기억과 잠 · 망각</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 용어사전 정정</h2></div>
+  <p class="part-sub">「생명과학의 세계」 6주차 용어사전 수록 용어를 이번 주 내용 기준으로 짧게 정리</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>blood vessel</td><td>혈관</td><td>혈액을 온몸으로 순환시키는 통로</td></tr>
+      <tr><td>capillary</td><td>모세혈관</td><td>지름 5~10 µm의 가장 가는 혈관. 피부 모세혈관이 체온 조절에 관여</td></tr>
+      <tr><td>conditioning</td><td>조건 형성 (조건화)</td><td>관계없던 자극과 반응이 연결되도록 학습되는 것</td></tr>
+      <tr><td>consciousness</td><td>의식</td><td>몸 안팎의 존재를 알아차리는 것</td></tr>
+      <tr><td>consolidation</td><td>공고화</td><td>단기 기억을 안정된 장기 기억으로 바꾸는 과정</td></tr>
+      <tr><td>correspondence</td><td>일치성</td><td>(이 강의 문맥) 기억이 실제 경험과 맞는 정도</td></tr>
+      <tr><td>engram</td><td>엔그램 (기억 흔적)</td><td>뇌 안에서 기억을 이루는 물리적 변화</td></tr>
+      <tr><td>episodic memory</td><td>일화 기억</td><td>언제 어디서 무엇을 겪었는지에 대한 기억</td></tr>
+      <tr><td>fatty acid</td><td>지방산</td><td>긴 탄화수소 사슬을 가진 카복실산. 식물은 추위에 막 지방산을 불포화로 바꿈</td></tr>
+      <tr><td>gene</td><td>유전자</td><td>유전의 단위 / DNA에서 기능성 RNA로 전사되는 서열 (3주차 참고)</td></tr>
+      <tr><td>hippocampus</td><td>해마</td><td>측두엽 안쪽의 구조. 새 서술 기억을 만드는 데 필수</td></tr>
+      <tr><td>homeostasis</td><td>항상성</td><td>내부 환경을 좁은 범위 안에서 유지하는 것</td></tr>
+      <tr><td>homeotherm</td><td>항온동물</td><td>바깥 온도와 상관없이 체온을 일정하게 유지하는 동물</td></tr>
+      <tr><td>hyperthymesia</td><td>과잉기억증후군 (HSAM)</td><td>살면서 겪은 일을 비정상적으로 많이·생생하게 기억하는 상태</td></tr>
+      <tr><td>hypothalamus</td><td>시상하부</td><td>간뇌 아래쪽 부위. 체온 조절기, 자율신경계·뇌하수체 조절</td></tr>
+      <tr><td>interoception</td><td>내수용감각</td><td>몸 안쪽 상태(심박, 체온, 혈당, 장기 신호)를 느끼는 감각</td></tr>
+      <tr><td>joint</td><td>관절</td><td>뼈와 뼈가 만나 움직일 수 있게 이어진 곳</td></tr>
+      <tr><td>long-term memory</td><td>장기 기억</td><td>되뇌지 않아도 비교적 오래 유지되는 기억</td></tr>
+      <tr><td>nerve cord</td><td>신경삭</td><td>몸을 따라 길게 뻗은 신경 다발 (곤충은 배 쪽, 척추동물은 등 쪽)</td></tr>
+      <tr><td>nerve net</td><td>신경망</td><td>히드라 같은 자포동물의 그물 모양 신경계. 가장 단순한 신경계</td></tr>
+      <tr><td>osmotic pressure</td><td>삼투압</td><td>반투과성 막을 사이에 두고 물이 이동하려는 힘을 막는 데 필요한 압력</td></tr>
+      <tr><td>poikilotherm</td><td>변온동물</td><td>바깥 온도에 따라 체온이 바뀌는 동물</td></tr>
+      <tr><td>PTSD</td><td>외상 후 스트레스 장애</td><td>극심한 위협을 겪은 뒤 그 기억이 반복해 침투하는 상태</td></tr>
+      <tr><td>procedural memory</td><td>절차 기억</td><td>의식하지 않고 기술·습관을 수행하게 하는 비서술 기억</td></tr>
+      <tr><td>proprioception</td><td>고유감각</td><td>몸의 위치·자세·움직임을 느끼는 감각</td></tr>
+      <tr><td>semantic memory</td><td>의미 기억</td><td>살면서 쌓은 일반적인 지식에 대한 기억</td></tr>
+      <tr><td>short-term memory</td><td>단기 기억</td><td>장기 기억으로 공고화되기 전 잠시 보존되는 기억</td></tr>
+      <tr><td>sweat gland</td><td>땀샘</td><td>땀을 내 체온을 낮추는 외분비샘</td></tr>
+      <tr><td>tendon</td><td>힘줄 (건)</td><td>근육을 뼈에 붙이는 섬유성 결합조직. 골지 힘줄 기관이 장력을 감지</td></tr>
+      <tr><td>thermostat</td><td>온도 조절기</td><td>온도를 감지해 설정값 근처로 유지하는 장치. 몸에서는 시상하부</td></tr>
+    </tbody>
+  </table></div>
+
+  
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>7주차</b><span class="t">유전체 정보의 후천적 변화</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">강의 (1)</span><h2>RNA에 의한 표현형 변화</h2></div>
+  <p class="part-sub">학습목표: RNA가 일으키는 표현형(phenotype) 변화를 이해함</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>연구의 틀 – in vivo · in vitro · in silico <span class="en">Molecular &amp; Computational Genomics Lab</span></h3>
+  
+  
+  <span class="eval">이번 주 네 강의는 모두 이 순환 구조로 읽으면 됨. 시퀀싱으로 데이터를 얻고(3강), 컴퓨터로 분석하고(4강), 실험으로 RNA의 기능을 확인(1·2강)함</span>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>DNA 유전체의 구조 <span class="en">DNA genome structure</span></h3>
+  
+  
+  
+  
+
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>인간 유전체와 서열 분석의 발전 <span class="en">Human genome · NGS</span></h3>
+  
+  
+  <span class="eval">같은 30억 염기를 읽는 데 13년·30억 달러 → 2일·100달러. 이 비용 하락이 개인 유전체·빅데이터 연구(3·4강)의 출발점임</span>
+
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>중심이론과 선천적·후천적 형질 <span class="en">Central dogma · Nature vs. nurture</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>유전체의 80%가 RNA를 만든다 <span class="en">Noncoding RNA</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>마이크로RNA의 유전자 조절 <span class="en">RNA-mediated regulation: microRNA</span></h3>
+  
+  
+  
+  
+
+  
+  
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>AGO CLIP-Seq과 뇌의 마이크로RNA 표적지도 <span class="en">Ago HITS-CLIP</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-8">
+  <h3><span class="num">1-8</span>마이크로RNA로 바뀌는 세포와 뇌 <span class="en">miRNA changes cell identity</span></h3>
+  
+  
+  
+  
+  <span class="eval">DNA 몇 글자가 아니라 작은 RNA 하나가 들어오는 것만으로 세포 모양·뇌 구성이 바뀔 수 있음 = "RNA에 의한 표현형 변화"</span>
+</section>
+
+<section class="topic" id="t1-9">
+  <h3><span class="num">1-9</span>RNA의 복잡성과 종간 차이 <span class="en">RNA complexity</span></h3>
+  
+  
+  <div class="key"><span class="label">강의 (1) 학습정리</span><br>
+    논코딩 RNA는 유전체의 발현을 조절하여 표현형을 바꿀 수 있음 (Noncoding RNAs can regulate the expression of genome thereby changing the phenotypes)
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">강의 (2)</span><h2>후성 유전체-전사체 변형에 의한 표현형 변화</h2></div>
+  <p class="part-sub">학습목표: 후성유전(epigenetic)·후성전사(epitranscriptional) 변화가 표현형을 바꾸는 방식을 이해함</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>후천적 변화의 세 갈래</h3>
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>후성유전체 – 히스톤 변형과 DNA 메틸화 <span class="en">Epigenome: same DNA, different modification, different trait</span></h3>
+  
+  
+  
+  <span class="eval">"같은 DNA, 다른 변형, 다른 형질". 같은 책이라도 어느 쪽에 클립을 끼워 두느냐에 따라 펼쳐 읽는 페이지가 달라지는 것과 같음. 일란성 쌍둥이의 차이, 세포마다 다른 모양을 설명하는 틀임</span>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>후성전사체 – RNA 염기 변형 <span class="en">Epitranscriptome</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>산화된 마이크로RNA와 심비대증 <span class="en">Position-specific oxidation of miR-1</span></h3>
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  <div class="key"><span class="label">강의 (2) 학습정리</span><br>
+    후성유전·후성전사 변형은 유전체 정보를 바꾸어 표현형을 바꿀 수 있음 (Epigenetic and epitranscriptional modification can change information in the genome thereby changing the phenotypes)
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">강의 (3)</span><h2>차세대 서열 분석을 통한 연구</h2></div>
+  <p class="part-sub">학습목표: 차세대 서열 분석(NGS)과 그 응용을 이해함</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>인간 유전체 프로젝트에서 NGS까지 <span class="en">HGP → NGS</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>초소형·이동형 서열 분석 <span class="en">Portable, real-time sequencing</span></h3>
+  
+  <p class="src">미래의 유전체학 10가지 예측(2030): 미국 국립인간유전체연구소(NHGRI) 영상 – 교안은 제목만 제시함</p>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>개인 유전자 분석과 질병 변이 탐색 <span class="en">Personal genome service · SNP</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>고인류 유전체와 단일세포 유전체학 <span class="en">Ancient genomes · Single-cell genomics</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-5">
+  <h3><span class="num">3-5</span>유전형에서 표현형으로 – 금발 유전자 예 <span class="en">Genotype → Phenotype</span></h3>
+  
+  
+  <div class="key"><span class="label">강의 (3) 학습정리</span><br>
+    차세대 서열 분석(NGS)이 개인 유전체학의 새 시대를 엶 (Next-generation sequencing opens new era of personal genomics)
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">강의 (4)</span><h2>빅데이터 AI 시대의 유전체 연구</h2></div>
+  <p class="part-sub">학습목표(교안 표기): NGS와 그 응용 – 이번 강의는 NGS가 만든 빅데이터를 해석하는 RNA 생물학·AI·시스템 생물학으로 확장</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>RNA 세계와 RNA의 복잡성 <span class="en">RNA World</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>RNA 결합 단백질(RBP)과 질병 <span class="en">RNA-binding protein</span></h3>
+  
+  
+  
+  
+  
+  
+  <p class="src">교안 그림 오른쪽: James Darnell, 『RNA: Life's Indispensable Molecule』</p>
+  
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>AlphaFold와 시스템 생물학 <span class="en">AI · Systems biology</span></h3>
+  
+  
+  
+  
+  
+  
+  
+  <p>여러 층의 -omics 데이터를 쌓아 하나의 유전 요소가 어떻게 형질까지 이어지는지 통합적으로 분석함.</p>
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>개인 유전체 맞춤 의학과 빅데이터 <span class="en">Big data in personalized medicine</span></h3>
+  
+  <div class="key"><span class="label">강의 (4) 학습정리</span><br>
+    NGS가 가져온 빅데이터가 유전체학의 풀리지 않은 문제를 밝혀낼 것임 (Big data brought by NGS will elucidate unsolved problems in genomics)
+  </div>
+</section>
+
+<!-- ===================== PART 5 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 정정</h2></div>
+  <p class="part-sub">7주차 네 강의에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>genome / gene / chromosome</td><td>유전체 / 유전자 / 염색체</td><td>DNA 전체 / 기능 단위 구간 / DNA가 포장된 구조</td></tr>
+      <tr><td>nucleosome · histone</td><td>뉴클레오솜 · 히스톤</td><td>DNA가 히스톤 8량체를 감은 기본 포장 단위</td></tr>
+      <tr><td>karyotype</td><td>핵형</td><td>중기 염색체를 크기·모양 순으로 나열한 그림 (김사 염색 G band)</td></tr>
+      <tr><td>central dogma</td><td>중심이론</td><td>DNA → (전사) → RNA → (번역) → 단백질</td></tr>
+      <tr><td>genomics · transcriptomics · proteomics</td><td>유전체학 · 전사체학 · 단백질체학</td><td>각 층을 통째로 측정·분석하는 학문</td></tr>
+      <tr><td>noncoding RNA</td><td>논코딩 RNA</td><td>단백질을 만들지 않고 RNA 자체로 기능하는 RNA</td></tr>
+      <tr><td>microRNA (miRNA)</td><td>마이크로RNA</td><td>약 21 nt, seed(2~8번)로 표적 mRNA 3′ UTR에 붙어 발현 억제</td></tr>
+      <tr><td>Argonaute (Ago) · RISC</td><td>아고너트 · RNA 유도 침묵 복합체</td><td>miRNA를 싣고 표적을 찾아가는 단백질과 그 복합체</td></tr>
+      <tr><td>RNAi</td><td>RNA 간섭</td><td>짧은 RNA가 상보적 mRNA의 발현을 끄는 현상</td></tr>
+      <tr><td>CLIP-Seq (HITS-CLIP)</td><td>교차결합 면역침강 시퀀싱</td><td>자외선으로 RNA–단백질을 고정해 실제 결합 RNA를 NGS로 읽음</td></tr>
+      <tr><td>alternative splicing</td><td>선택적 스플라이싱</td><td>엑손 조합을 바꿔 한 유전자에서 여러 mRNA 생성</td></tr>
+      <tr><td>alternative polyadenylation</td><td>선택적 폴리아데닐화</td><td>poly(A) 붙는 위치를 바꿔 3′ UTR 길이를 달리함</td></tr>
+      <tr><td>epigenome</td><td>후성유전체</td><td>서열 변화 없이 DNA·히스톤에 붙은 화학 표지 전체</td></tr>
+      <tr><td>epitranscriptome</td><td>후성전사체</td><td>서열 변화 없이 RNA 염기에 생긴 화학 변형 전체</td></tr>
+      <tr><td>H3K4me3 / H3K27me3</td><td>–</td><td>히스톤 H3 4번/27번 라이신 트라이메틸화 = 활성/억제 표지</td></tr>
+      <tr><td>8-oxoguanine (o⁸G)</td><td>8-옥소구아닌</td><td>산화된 G. C 대신 A와 짝지음</td></tr>
+      <tr><td>cardiac hypertrophy</td><td>심비대증</td><td>심근세포가 커져 심장이 비대해지는 상태</td></tr>
+      <tr><td>NGS</td><td>차세대 서열 분석</td><td>수십억 DNA 조각을 병렬로 읽는 초고속·대용량 기술</td></tr>
+      <tr><td>SNP</td><td>단일염기다형성</td><td>사람마다 한 염기가 다른 위치. 질병 관련성 탐색에 씀</td></tr>
+      <tr><td>single-cell RNA-Seq</td><td>단일세포 RNA 분석</td><td>세포 하나하나의 RNA를 따로 읽어 세포 지도를 만듦</td></tr>
+      <tr><td>genotype / phenotype</td><td>유전형 / 표현형</td><td>가진 유전 정보 / 겉으로 드러난 형질</td></tr>
+      <tr><td>ribozyme · RNA world</td><td>리보자임 · RNA 세계</td><td>효소 기능 RNA · RNA가 정보와 기능을 모두 맡던 태고 가설</td></tr>
+      <tr><td>RNA-binding protein (RBP)</td><td>RNA 결합 단백질</td><td>RNA와 복합체를 이뤄 스플라이싱·안정성·번역을 조절</td></tr>
+      <tr><td>PND</td><td>부종양성 신경 질환</td><td>암 항원(신경 RBP)에 대한 면역이 신경세포를 공격하는 병</td></tr>
+      <tr><td>AlphaFold</td><td>–</td><td>아미노산 서열에서 단백질 3차원 구조를 예측하는 AI</td></tr>
+      <tr><td>systems biology</td><td>시스템 생물학</td><td>분자들의 네트워크 전체를 통합적으로 분석</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+<!-- ===================== PART 6 ===================== -->
+<div class="part" id="p6">
+  <div class="part-head"><span class="no">문제</span><h2>4지선다 예상문제 10</h2></div>
+  <p class="part-sub">정답은 각 문제 아래를 눌러 확인</p>
+</div>
+
+
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>9주차</b><span class="t">mRNA 치료제와 전달 시스템</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">강의 (1)</span><h2>RNA 치료제의 기본 개념과 종류</h2></div>
+  <p class="part-sub">학습목표: RNA 치료제의 기본 개념 이해 · RNA 기반 치료제의 종류 구분 · 실제 사례 살펴보기</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>바이오의약품과 제약 산업의 흐름 <span class="en">BioPharmaceuticals</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>RNA 치료제의 두 목표 – 켜기와 끄기 <span class="en">Gene "ON" / Gene "OFF"</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>RNA 치료제 4종의 작동 방식 <span class="en">RNA Therapeutics</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>RNA를 세포 안으로 – 전달 경로 <span class="en">RNA Delivery</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>실제 RNA 치료제 사례 <span class="en">Real-world examples</span></h3>
+  
+  
+  
+  
+  
+  <div class="key"><span class="label">강의 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>제약 산업은 전통적 화학의약품에서 첨단 바이오의약품으로 옮겨가고 있으며, RNA가 중심 역할을 함</li>
+      <li>RNA 약은 유전자 발현을 "켜거나"(mRNA) 해로운 유전자를 "꺼서"(ASO, siRNA, miRNA) 병을 치료함</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">강의 (2)</span><h2>mRNA 백신과 면역</h2></div>
+  <p class="part-sub">학습목표: mRNA 백신이 면역계를 "가르치는" 원리 설명 · 면역의 기본 개념 이해 · mRNA를 이용한 암 치료의 미래 탐색</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>siRNA와 mRNA의 구조 <span class="en">siRNA for inhibition / mRNA for expression</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>mRNA의 응용 – 단백질 대체와 백신 <span class="en">Applications of mRNA</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>코로나19 mRNA 백신의 작동 과정 <span class="en">mRNA Vaccine for COVID-19</span></h3>
+  
+  <span class="eval">mRNA는 바이러스 전체가 아니라 "스파이크 단백질 설계도"만 줌. 세포가 직접 만든 스파이크를 보고 면역계가 미리 연습하는 원리임</span>
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>면역의 기초와 암 면역치료 <span class="en">Basic immunity · Cancer immunotherapy</span></h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>면역관문 억제제 – CTLA-4, PD-1 <span class="en">Immune checkpoint inhibitors</span></h3>
+  <p>암은 T세포의 "브레이크(면역관문)"를 밟아 공격을 피함 → 브레이크를 항체로 막아 T세포를 다시 움직이게 하는 것이 면역관문 억제제임.</p>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>mRNA 암 백신 <span class="en">mRNAs for Cancer Vaccine</span></h3>
+  
+  
+  <span class="eval">②번의 "정상 vs 종양 서열 비교"는 7주차 NGS, ③번 예측은 7주차 빅데이터·AI임. 개인 맞춤 암 백신은 두 주차 내용이 합쳐진 결과물임</span>
+  
+  
+  <div class="key"><span class="label">강의 (2) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>mRNA는 특정 바이러스 단백질을 만들게 하여 면역세포가 바이러스를 알아보고 싸우도록 가르치는 "설계도" 역할을 함</li>
+      <li>몸은 면역세포가 침입자를 알아보고 T세포 반응을 활성화하는 "항원 제시"를 통해 면역을 얻음</li>
+      <li>mRNA 기술은 면역계가 종양 세포를 정확히 찾아 파괴하도록 도와 암 치료의 미래를 엶</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">강의 (3)</span><h2>mRNA 생산과 최적화</h2></div>
+  <p class="part-sub">학습목표: mRNA 생산 과정 이해 · mRNA 안정성과 단백질 번역 효율을 높이는 핵심 최적화 기법 파악</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>시험관 내 전사(IVT)로 mRNA 만들기 <span class="en">Preparation of mRNA · In Vitro Transcription</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>mRNA 부위별 최적화 <span class="en">IVT mRNA Modification</span></h3>
+  
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>변형 우리딘 – 면역은 낮추고 번역은 높이고 <span class="en">Unmodified vs. Modified</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>최적화 실험 결과 읽기 <span class="en">Optimization of mRNA</span></h3>
+  
+  
+  <div class="key"><span class="label">강의 (3) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>mRNA는 시험관 내 전사(IVT)로 생산함</li>
+      <li>비변형 우리딘을 화학적으로 변형된 우리딘으로 바꾸면 원치 않는 면역 활성이 크게 줄고 단백질 번역은 늘어남</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">강의 (4)</span><h2>유전자 전달 시스템과 지질나노입자(LNP)</h2></div>
+  <p class="part-sub">학습목표: 여러 유전자 전달 시스템의 종류 이해 · 지질나노입자(LNP)의 작동 원리 설명</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>유전자 전달 시스템의 분류 <span class="en">Gene delivery systems</span></h3>
+  
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>LNP의 제조와 세포 전달 <span class="en">Lipid Nanoparticles for RNA Delivery</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>LNP의 4가지 구성 성분 <span class="en">Lipid Nanoparticles Technology</span></h3>
+  
+  <p class="src">몰비 50 : 10 : 38.5 : 1.5는 Onpattro·모더나·큐어백 제형 기준. 화이자-바이오엔텍은 46.3 : 9.4 : 42.7 : 1.6 (4-5 표 참고)</p>
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>이온화 지질 – pH에 따라 바뀌는 전하 <span class="en">Function of Ionizable Lipid</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-5">
+  <h3><span class="num">4-5</span>상용 이온화 지질과 백신 비교 <span class="en">Commercialized Ionizable Lipids</span></h3>
+  
+  
+
+  
+  
+  <p class="src">교안 표 기준(초기 긴급사용 시기 정보). 이후 보관 조건 등은 제형 변경으로 달라짐. 수크로스는 얼릴 때 입자를 보호하는 동결보호제 역할</p>
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-6">
+  <h3><span class="num">4-6</span>mRNA에 맞춘 LNP 최적화 <span class="en">Optimization of LNPs for mRNA</span></h3>
+  
+  
+  
+  
+  <span class="eval">"안정해서 잘 싸는 것"과 "세포 안에서 잘 푸는 것"은 서로 반대 방향일 수 있음. 전달체 설계는 이 균형을 맞추는 일임</span>
+
+  
+  
+
+  
+  
+  <div class="key"><span class="label">강의 (4) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>유전자 전달은 바이러스성과 비바이러스성 방법으로 나뉨</li>
+      <li>표준 LNP는 네 가지 주성분, 즉 이온화 지질, 콜레스테롤, 구조 지질(DSPC/DOPE), PEG-지질로 이루어짐</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 5 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 정정</h2></div>
+  <p class="part-sub">9주차 네 강의에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>biopharmaceuticals</td><td>바이오의약품</td><td>단백질·유전자·세포를 이용한 의약품</td></tr>
+      <tr><td>pDNA</td><td>플라스미드 DNA</td><td>원형 DNA. 핵에 들어가야 발현됨</td></tr>
+      <tr><td>ASO</td><td>안티센스 올리고뉴클레오타이드</td><td>단일가닥, mRNA에 결합해 스플라이싱 조절·분해 유도</td></tr>
+      <tr><td>siRNA</td><td>작은 간섭 RNA</td><td>약 21 bp 이중가닥, RISC로 표적 mRNA 절단</td></tr>
+      <tr><td>aptamer</td><td>앱타머</td><td>입체 구조로 단백질에 결합해 기능을 막는 RNA</td></tr>
+      <tr><td>5′ cap / UTR / ORF / poly(A)</td><td>캡 / 비번역 부위 / 번역틀 / 아데닌 꼬리</td><td>mRNA를 이루는 다섯 부위</td></tr>
+      <tr><td>prophylactic / therapeutic vaccine</td><td>예방 백신 / 치료 백신</td><td>감염 전 대비 / 이미 생긴 병(암) 치료</td></tr>
+      <tr><td>antigen presentation · MHC</td><td>항원 제시 · 주조직적합복합체</td><td>항원 조각을 MHC에 실어 T세포에 보여 주는 과정</td></tr>
+      <tr><td>adjuvant</td><td>보조제</td><td>선천면역 수용체를 자극해 면역반응을 키우는 물질</td></tr>
+      <tr><td>TLR</td><td>톨유사수용체</td><td>병원체 패턴 인식 수용체. TLR3(dsRNA), TLR7/8(ssRNA)</td></tr>
+      <tr><td>immune surveillance</td><td>면역감시</td><td>면역계가 늘 몸을 살피며 악성 세포를 제거</td></tr>
+      <tr><td>immunoediting (3E)</td><td>면역편집</td><td>제거 → 평형 → 회피</td></tr>
+      <tr><td>immune checkpoint</td><td>면역관문</td><td>T세포 활성의 브레이크. CTLA-4, PD-1</td></tr>
+      <tr><td>neoantigen</td><td>신항원</td><td>암세포 돌연변이로 새로 생긴, 환자 고유 항원</td></tr>
+      <tr><td>IVT</td><td>시험관 내 전사</td><td>T7 RNA 중합효소로 DNA 주형에서 mRNA 합성</td></tr>
+      <tr><td>codon optimization</td><td>코돈 최적화</td><td>아미노산은 그대로 두고 잘 번역되는 코돈으로 교체</td></tr>
+      <tr><td>pseudouridine (Ψ) · m1Ψ</td><td>슈도유리딘 · N1-메틸슈도유리딘</td><td>U 대신 넣는 변형 염기. 면역 ↓ 번역 ↑</td></tr>
+      <tr><td>ARCA</td><td>역방향 방지 캡 유사체</td><td>IVT에서 캡을 올바른 방향으로 붙이게 하는 유사체</td></tr>
+      <tr><td>LNP</td><td>지질나노입자</td><td>이온화 지질·구조 지질·콜레스테롤·PEG-지질로 된 RNA 운반체</td></tr>
+      <tr><td>ionizable lipid · pKa</td><td>이온화 지질 · 산해리상수</td><td>pKa(약 6~7)보다 산성일 때만 양전하를 띠는 지질</td></tr>
+      <tr><td>endosomal escape</td><td>엔도솜 탈출</td><td>엔도솜에 갇힌 RNA가 세포질로 빠져나오는 단계</td></tr>
+      <tr><td>N/P ratio</td><td>N/P 비</td><td>지질 질소 수 ÷ RNA 인산 수 (siRNA 3, mRNA 6)</td></tr>
+      <tr><td>lamellar / hexagonal H<sub>Ⅱ</sub></td><td>층판상 / 역육각상</td><td>DSPC(안정, 봉입 ↑) / DOPE(불안정, 방출 ↑)</td></tr>
+      <tr><td>encapsulation efficiency</td><td>봉입 효율</td><td>넣은 RNA 중 입자 안에 담긴 비율</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+<!-- ===================== PART 6 ===================== -->
+<div class="part" id="p6">
+  <div class="part-head"><span class="no">문제</span><h2>4지선다 예상문제 10</h2></div>
+  <p class="part-sub">정답은 각 문제 아래를 눌러 확인</p>
+</div>
+
+
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>10주차</b><span class="t">나노입자와 생체재료</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시</span><h2>나노입자는 어떻게 약물을 전달할까?</h2></div>
+  <p class="part-sub">학습목표: 나노입자의 기본 개념과 의의 이해 · 약물이 몸 안에서 운반·분포·작용하는 방식 이해 · 나노입자가 표적 부위에 약물을 전달하는 원리 · 임상에서 쓰이는 나노입자 사례 · 나노기술이 이끄는 의학의 미래</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>우리가 먹는 약은 어떻게 작용할까 <span class="en">Pharmacokinetics</span></h3>
+  <p>교안 그림(NurseKey)은 먹는 캡슐 하나가 몸을 지나는 길을 따라감. 단계마다 약의 일부가 사라지고, <b>남은 일부만</b> 목표에 닿음.</p>
+  
+
+  
+  
+  
+  
+  <span class="eval">먹은 약이 그대로 목표에 다 닿지 않음. 흡수·분포·대사·배설을 거치며 줄어드는 양까지 계산해야 약효를 낼 수 있음 → 이 문제를 다루는 기술이 약물전달시스템(1-2)</span>
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>약물전달시스템과 투여 경로 <span class="en">Drug Delivery System, DDS</span></h3>
+  <div class="key"><span class="label">정의</span><br>약물전달시스템(DDS) = <b>필요한 양의 약물</b>이 우리 몸의 <b>목표 부위</b>에 <b>효율적으로</b> 전달될 수 있도록 <b>약물 제형을 설계하는 기술</b></div>
+  
+  <p class="src">환자 순응도(compliance) = 환자가 처방대로 약을 꾸준히 쓰는 정도. 아프거나 번거로운 투여법일수록 낮아짐</p>
+  <p>교안 영상: "몸속 여행 – 흡수부터 배설까지" (DRUG METABOLISM and Excretion Animation, Vivek Sharma)</p>
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>약물 방출 방식에 따른 혈중 농도 <span class="en">Conventional vs Controlled release</span></h3>
+  
+  
+  <span class="eval">약물 농도가 치료 범위 안에서 오래 유지될수록 약효는 충분하면서 부작용 위험은 낮아짐 → 약물전달시스템이 '방출 속도'까지 설계하는 이유</span>
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>코로나 mRNA 백신의 지질나노입자 <span class="en">RNA lipid nanoparticle</span></h3>
+  <p>RNA 지질나노입자 = 여러 성분이 서로 다른 역할을 수행하도록 <b>정교하게 설계된 전달체</b>. mRNA와 지질을 섞으면 약 <b>100 nm</b> 크기의 입자가 됨.</p>
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>약은 약동학 과정에 따라 위장관, 간, 전신 순환을 지나며 흡수·대사·배설됨</li>
+      <li>약물전달시스템(DDS)은 적절한 양의 약물을 특정 목표 부위에 효율적으로 전달하도록 약물 제형을 설계하는 기술임</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>'나노'란 무엇인가 <span class="en">What does "Nano" mean?</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>나노기술의 응용과 나노의약품 <span class="en">Nanotechnology · Nanomedicine</span></h3>
+  <p>교안 그림(한승엽, BRIC 2022)은 가운데 '나노공학'을 세 영역이 둘러싼 원으로 정리함.</p>
+  
+  
+  <div class="key"><span class="label">정의</span><br>여러 나노 기술 기반의 전달 기술로 체내에 전달되는, <b>진단 기능과 치료 기능이 함께 포함된 약물</b>. 제제는 <b>질병 세포 특이적인 표적(바이오마커)</b>을 인식해 질병 세포에만 특이적으로 결합함</div>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>나노의약품의 특징 – 표적화와 반응성 <span class="en">Key characteristics of nanomedicines</span></h3>
+  <p>교안 그림(Springer)은 나노입자를 설계할 때 조절하는 성질을 네 갈래로 나눔.</p>
+  
+  
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-8">
+  <h3><span class="num">1-8</span>나노의약품의 종류 <span class="en">Types of nanomedicines</span></h3>
+  <p>교안 원형 그림(ScienceDirect)은 금속 나노입자, 지질 나노입자, 고분자 나노입자, 엑소좀·세포외소포 등 여러 무리를 특성(생체적합성, 표면 개질, 표적성, 약물 탑재량, 조절 방출 등)과 함께 보여 줌.</p>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-9">
+  <h3><span class="num">1-9</span>실제 적용 사례 <span class="en">Clinical and real-world applications</span></h3>
+  
+  
+
+  
+
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-10">
+  <h3><span class="num">1-10</span>나노의약품의 미래 <span class="en">Future perspectives</span></h3>
+  
+  
+  <p class="src">출처: KISTI(2009) 보고서. 2010·2020년 값은 작성 당시의 전망치임. 인공 장기·조직의 비중은 줄고 약물전달시스템·나노머신의 비중이 커지는 흐름이 핵심</p>
+  
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>'나노'는 10⁻⁹ 규모를 뜻하며, '난쟁이'를 뜻하는 그리스어 nanos에서 유래함</li>
+      <li>나노의약품은 질병 특이적 바이오마커를 인식해 표적 약물 전달을 가능하게 하고 치료 효과를 높임</li>
+      <li>Doxil®, Abraxane®, Genexol-PM 같은 나노의약품이 이미 임상에서 쓰이고 있음</li>
+      <li>나노기술은 약물 전달, 의료용 나노로봇, 인공 장기의 발전을 이끌 것으로 기대됨</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">02차시</span><h2>생체재료는 어떻게 의료를 바꾸고 있을까?</h2></div>
+  <p class="part-sub">학습목표: 생체재료의 기본 개념과 의의 이해 · 생체재료가 몸의 생물학적 시스템과 상호작용하는 방식 · 조직공학·재생의학에서 생체재료의 역할과 응용 · 생체적합성과 물리·화학적 성질이 생체재료 성능에 주는 영향</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>손상된 조직·장기를 되살릴 수 있을까 <span class="en">Can damaged tissues and organs be regenerated?</span></h3>
+  
+
+  
+  
+  <p class="src">자료: 질병관리본부·한국장기조직기증원(조선일보 2019.7.15), 보건복지부 국립장기조직혈액원(연합뉴스 2023.11.26)</p>
+  <span class="eval">기다리는 사람은 해마다 늘어 5만 명을 넘었는데 기증자는 제자리 → 기증만으로는 수요를 채울 수 없음</span>
+
+  
+  
+  <p class="src">자료: 동아사이언스(2016.7.2), 정선주 진주보건대 간호학과 교수</p>
+
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>조직공학과 재생의학 <span class="en">Tissue engineering · Regenerative medicine</span></h3>
+  
+  
+  <p>의학, 공학, 생명과학 등의 <b>다학제 간 협동</b>이 필요한 학문. 교안 그림(조직공학의 고전적 순서)에 학문들이 붙어 있음.</p>
+  
+  
+  <p class="src">교안 그림에는 번호만 있고 단계 설명이 없음. 위 단계 이름은 조직공학의 일반적 순서를 붙인 것임</p>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>조직공학의 3요소 – 세포와 생체 활성 신호 <span class="en">Cells · Bioactive signals</span></h3>
+  
+  
+  
+  
+  
+  <span class="eval">4주차 2-2에서 암세포의 '자가분비 증식 신호'로 본 개념이 그대로 쓰임. 조직공학에서는 이 신호들(성장인자 등)을 지지체에 담아 세포의 성장·분화를 원하는 방향으로 이끎</span>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>조직공학의 3요소 – 지지체와 생체재료 <span class="en">Scaffold or Biomaterial</span></h3>
+  <p>교안 전자현미경 사진: 결합조직(connective tissue) · 고분자 지지체(polymer scaffold) · 세포를 심은 고분자 지지체(cell-seeded) · 만들어진 조직(engineered tissue). 고분자 지지체는 실제 결합조직의 섬유 그물과 닮게 만듦.</p>
+  
+  
+  
+  
+  
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>고전적인 외과 치료는 손상된 조직을 수술로 제거하거나 건강한 세포로 대체하는 데 집중해 왔음. 장기이식도 하지만 긴 대기 명단과 기증자의 신체·정신적 부담 같은 큰 한계가 있음</li>
+      <li>재생의학은 사람의 세포·조직·장기를 대체하거나 재생시켜 원래 기능을 복원하려는 분야임. 조직공학은 의학·공학·생명과학이 협력해 생체재료로 손상된 조직을 재건하는 응용 학문임</li>
+      <li>조직공학의 3요소: 조직의 기본 단위인 <b>세포</b>, 세포의 성장과 분화를 돕는 <b>생체 활성 신호</b>, 조직 형성에 구조적 틀과 물리적 지지를 주는 <b>지지체</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>생체재료의 역사와 쓰이는 곳 <span class="en">Biomaterials in use</span></h3>
+  <p>교안 그림(Ratner, 2019): 콘택트렌즈, 교정 장치·치과 임플란트, 보청기, 카테터·스텐트, 손가락 관절 임플란트, 무릎 인공관절, 고관절 인공관절, 심장판막.</p>
+  
+  
+  <span class="eval">'몸이 반응하지 않는 재료'(불활성) → '몸과 반응하고 녹아 없어지는 재료'(활성·흡수성) → '몸의 조직을 흉내 내는 재료'(모방)로 목표가 바뀌어 옴</span>
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>실제 적용 사례 – 피부 <span class="en">Artificial skin</span></h3>
+  
+  <p class="src">교안 그림(서울대 김병수 교수 강의자료). 피부의 표피(epidermis)·진피(dermis)·피하조직 구조를 두 층의 막으로 재현함</p>
+  
+  
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>실제 적용 사례 – 뼈 · 고정 장치 · 렌즈 · 심장판막</h3>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  <span class="eval">세 요소가 한 제품에 모두 들어간 예: 세포(CPCs, MSCs) + 생체 활성 신호(혈관 성장인자) + 지지체(hdECM 바이오잉크)</span>
+  
+</section>
+
+<section class="topic" id="t2-8">
+  <h3><span class="num">2-8</span>생체재료의 미래 <span class="en">The future of biomaterials</span></h3>
+  
+  
+  
+  
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>유전자 변형 돼지를 이용한 이종이식, 기기형 인공심장, 착용형 인공췌장 기술 등이 그 예임</li>
+      <li>조직공학은 생체재료 지지체 위에서 세포를 길러 인공 피부·뼈 같은 생체 조직을 직접 재건함으로써, 미래 재생의학의 핵심 전략으로 떠오름</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 확인</h2></div>
+  <p class="part-sub">10주차 네 강의에 나온 핵심 용어 (이번 주는 용어사전이 따로 없어 교안 기준으로 정리)</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>pharmacokinetics</td><td>약동학</td><td>몸이 약에게 하는 일. 흡수·분포·대사·배설(ADME)</td></tr>
+      <tr><td>absorption / distribution</td><td>흡수 / 분포</td><td>약이 혈액에 들어감 / 혈액을 타고 조직으로 퍼짐</td></tr>
+      <tr><td>metabolism / excretion</td><td>대사 / 배설</td><td>주로 간에서 바뀜 / 주로 콩팥으로 나감. 둘을 합쳐 제거(elimination)</td></tr>
+      <tr><td>drug delivery system (DDS)</td><td>약물전달시스템</td><td>필요한 양의 약물이 목표 부위에 효율적으로 닿게 제형을 설계하는 기술</td></tr>
+      <tr><td>compliance</td><td>(환자) 순응도</td><td>환자가 처방대로 약을 꾸준히 쓰는 정도</td></tr>
+      <tr><td>controlled release</td><td>조절 방출</td><td>약물을 일정한 속도로 내보내 혈중 농도를 치료 범위에 유지</td></tr>
+      <tr><td>therapeutic window</td><td>치료 범위</td><td>최소 유효 농도와 부작용이 나타나는 농도 사이의 구간</td></tr>
+      <tr><td>lipid nanoparticle (LNP)</td><td>지질나노입자</td><td>이온화지질·인지질·콜레스테롤·PEG로 된 약 100 nm의 RNA 전달체</td></tr>
+      <tr><td>ionizable lipid</td><td>이온화지질</td><td>mRNA를 붙잡고 엔도좀에서 세포질로 내보내는 LNP의 핵심 성분</td></tr>
+      <tr><td>endosome</td><td>엔도좀</td><td>세포내 섭취로 들어온 물질이 담기는 막 주머니</td></tr>
+      <tr><td>nano</td><td>나노</td><td>10⁻⁹. 그리스어 nanos(난쟁이)에서 유래</td></tr>
+      <tr><td>nanomedicine</td><td>나노의약품</td><td>나노 전달 기술로 진단·치료 기능을 함께 실은 약물</td></tr>
+      <tr><td>biomarker</td><td>바이오마커</td><td>질병 세포에 특이적인 표지 물질. 나노의약품의 표적</td></tr>
+      <tr><td>targeting moiety</td><td>표적 부위</td><td>입자 표면에 달아 표적에 붙게 하는 분자 (항체, 리간드 등)</td></tr>
+      <tr><td>PEGylation</td><td>PEG 코팅</td><td>표면을 폴리에틸렌글라이콜로 덮어 혈중에 오래 머물게 함</td></tr>
+      <tr><td>liposome</td><td>리포좀</td><td>인지질 이중층으로 된 속 빈 공. 친수성·소수성 약물을 함께 실음</td></tr>
+      <tr><td>polymeric micelle</td><td>고분자 미셀</td><td>양친매성 고분자가 모여 만든 공. 소수성 핵에 약물</td></tr>
+      <tr><td>dendrimer</td><td>덴드리머</td><td>중심에서 가지가 반복적으로 뻗은 고분자 (PAMAM 등)</td></tr>
+      <tr><td>EPR effect</td><td>EPR 효과 (투과성 증가·머무름 효과)</td><td>새는 종양 혈관과 약한 림프 배출로 나노입자가 종양에 쌓이는 현상</td></tr>
+      <tr><td>Doxil / Abraxane / Genexol-PM</td><td>–</td><td>PEG 리포좀 독소루비신 / 알부민 결합 파클리탁셀 / 고분자 미셀 파클리탁셀</td></tr>
+      <tr><td>AmBisome</td><td>–</td><td>리포좀 암포테리신 B. 진균증 치료제</td></tr>
+      <tr><td>tissue engineering</td><td>조직공학</td><td>생체재료로 손상된 조직을 재건하는 응용 학문</td></tr>
+      <tr><td>regenerative medicine</td><td>재생의학</td><td>세포·조직·장기를 대체·재생해 원래 기능을 복원하는 의학 분야</td></tr>
+      <tr><td>scaffold</td><td>지지체</td><td>세포가 붙어 자랄 수 있게 3D 구조와 물리적 지지를 주는 틀</td></tr>
+      <tr><td>autologous / allogeneic / xenogenic</td><td>자가 / 동종 / 이종</td><td>환자 본인 / 다른 사람 / 다른 동물에서 얻은 세포</td></tr>
+      <tr><td>autocrine / paracrine / endocrine</td><td>자가분비 / 측분비 / 내분비</td><td>같은 세포 / 이웃 세포 / 혈액·림프를 타고 먼 세포에 작용</td></tr>
+      <tr><td>biomaterial</td><td>생체재료</td><td>신체의 일부나 기능을 대체하려고 쓰는 모든 재료</td></tr>
+      <tr><td>biological material</td><td>생물학적 재료</td><td>뼈·피부·동맥처럼 생물이 만든 재료</td></tr>
+      <tr><td>biocompatibility</td><td>생체적합성</td><td>몸에 넣었을 때 해를 주지 않고 받아들여지는 성질</td></tr>
+      <tr><td>bioinert / bioactive / bioresorbable</td><td>생체 불활성 / 생체 활성 / 생체 흡수성</td><td>몸과 반응하지 않음 / 조직과 결합·반응 / 몸 안에서 분해되어 사라짐</td></tr>
+      <tr><td>hydroxyapatite</td><td>하이드록시아파타이트</td><td>뼈의 무기질과 같은 인산칼슘 세라믹</td></tr>
+      <tr><td>intraocular lens (IOL)</td><td>인공 수정체</td><td>백내장으로 흐려진 수정체를 대신하는 렌즈 (PMMA, 아크릴, 하이드로겔)</td></tr>
+      <tr><td>bioink / 3D bioprinting</td><td>바이오잉크 / 3D 바이오프린팅</td><td>세포·생체재료를 섞은 잉크로 조직을 층층이 인쇄하는 기술</td></tr>
+      <tr><td>xenotransplantation</td><td>이종이식</td><td>다른 동물(주로 유전자 변형 돼지)의 장기를 사람에게 이식</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>11주차</b><span class="t">인공장기</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">강의 (1)</span><h2>인공장기는 왜 필요할까? – 장기이식의 역사</h2></div>
+  <p class="part-sub">학습목표: 인공장기의 정의 · 인공장기가 필요한 이유 / 학습내용: 인공장기와 바이오 인공장기의 차이 · 부족한 장기기증 · 장기이식의 역사</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>장기, 인공장기, 바이오 인공장기 <span class="en">Organ · Artificial organ · Bio-artificial organ</span></h3>
+  
+  <p class="eval">인공장기는 기능만 흉내 내는 기계, 바이오 인공장기는 살아 있는 세포·조직까지 담아 몸의 일부를 대체하는 것</p>
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>기증 장기는 턱없이 부족하다 <span class="en">Why we need artificial organs</span></h3>
+  
+  <p class="src">자료: 중앙일보 2018.05.09 「40년 전 드라마 속 '6백만불의 사나이'가 현실로」, 보건복지부 질병관리본부</p>
+  <p class="eval">기증 장기만으로는 대기자의 1/6도 이식받지 못하고 대기 기간은 3년이 넘음 → 장기를 "만드는" 인공장기가 필요함</p>
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>이식의 시작 – 전설에서 피부·각막까지 <span class="en">The first transplantation</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>20세기까지의 두 장벽과 극복 <span class="en">Limitation of transplantation</span></h3>
+  <div class="key"><span class="label">핵심</span>
+    <p style="margin-top:0">20세기까지 장기이식을 막은 두 가지: <b>(1) 부족한 수술 기술</b> · <b>(2) 면역 거부 반응</b></p>
+  </div>
+  
+  <p class="eval">마취·혈관 봉합(카렐)으로 수술 장벽을, 면역억제제(사이클로스포린, 보렐)로 거부 장벽을 넘으며 장기이식이 가능해짐</p>
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>장기별 첫 이식과 우리나라 <span class="en">Specific organ transplantation</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>장기기증의 종류 – 뇌사와 식물인간 <span class="en">Classification of organ donation</span></h3>
+  
+  
+  
+  <p class="eval">뇌사는 뇌간까지 모든 뇌 기능이 멈춰 스스로 숨 쉬지 못하고 회복이 불가능한 상태, 식물인간은 대뇌 일부만 손상되어 스스로 숨 쉬고 회복 가능성도 있는 상태</p>
+  
+  <div class="key"><span class="label">강의 (1) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>장기이식은 신장 → 신장+췌장 → 간 → 폐 → 심장 → 자궁 순으로 발전함</li>
+      <li>20세기까지의 두 장벽: 부족한 수술 기술(→ 카렐의 삼각봉합법), 면역 거부(→ 보렐의 사이클로스포린)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">강의 (2)</span><h2>인공장기는 누가 만들까? – 의공학자</h2></div>
+  <p class="part-sub">학습목표: 의공학자가 하는 일 알아보기 / 학습내용: 의공학자(Biomedical Engineer)의 정의</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>의공학이란 – 네 갈래 분야 <span class="en">Biomedical Engineering</span></h3>
+  <div class="key"><span class="label">정의</span>
+    <p style="margin-top:0"><b>의공학</b>(Biomedical Engineering): 생명공학 기술을 인체를 돌보는 데 적용하는 <b>여러 학문이 합쳐진(multidisciplinary)</b> 공학 분야. 생체재료·인공장기·의료기기 같은 의료용 재료·장치·장비를 만들거나, 생명공학을 의학에 접목해 <b>사람의 건강을 높이는 것</b>을 목표로 연구함</p>
+    <p>융합 학문이라 배울 과목이 많고, <b>기초의학 지식</b>도 필요함</p>
+  </div>
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>인공심장의 발전 <span class="en">Artificial heart</span></h3>
+  
+  <p class="eval">인공심장은 1969년 첫 기계식 펌프에서 배터리로 움직이는 작은 장치로 발전해, 이식받을 때까지 환자가 일상생활을 하게 해 줌</p>
+  
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>인공췌장과 생각으로 움직이는 의수 <span class="en">Artificial pancreas · Prosthetics</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>몸 안의 전자소자 – 생분해 소자와 뇌 이식 칩 <span class="en">Implantable electronics</span></h3>
+  
+  <div class="key"><span class="label">강의 (2) 학습정리 – 의공학자가 만드는 세 종류의 인공장기</span>
+    
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">강의 (3)</span><h2>어떻게 만들까 ① 거르기 – 인공신장</h2></div>
+  <p class="part-sub">학습목표: 신장의 기능과 구조 이해 · 신장 기능을 흉내 내는 방법 / 학습내용: 신장의 주요 기능 · 신장이 고장 났을 때의 치료 · 고장 난 신장을 대체하는 기술</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>신장이 하는 일 <span class="en">Main function of the kidney</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>신장의 구조와 네프론 <span class="en">Kidney structure · Nephron</span></h3>
+  
+  
+  
+  <p class="eval">헨레고리는 내림다리에서 물을, 오름다리에서 염분을 내보내 수질을 깊이 갈수록 짜게(300 → 1200 mOsm) 만들고, 이 기울기 덕분에 집합관에서 물을 다시 흡수해 진한 오줌을 만듦</p>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>신장이 망가지면 – 만성 신장병 5단계 <span class="en">Kidney damage</span></h3>
+  
+  <p class="eval">초기(1~3단계)에는 증상이 없어 모르고 지나가기 쉽고, 15% 아래(5단계)가 되면 투석이나 신장이식이 필요함</p>
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>투석의 원리와 역사 <span class="en">Dialysis</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-5">
+  <h3><span class="num">3-5</span>중공사막의 한계와 실리콘 나노기공막 <span class="en">Filtration – membrane</span></h3>
+  
+  
+  <div class="key"><span class="label">실리콘 인공신장 막의 성능</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li><b>높은 선택 투과성</b>(permselectivity): 중간 크기 분자 <b>80% 이상 제거</b>, 알부민 통과 <b>0.1% 미만</b></li>
+      <li><b>높은 수리 투과성</b>(hydraulic permeability): 최대 <b>600 mL/hr/mmHg/m²</b> → 펌프 없이 혈압만으로도 물이 잘 빠짐</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t3-6">
+  <h3><span class="num">3-6</span>반도체 공정으로 막 만들기 – 포토리소그래피 <span class="en">Photolithography</span></h3>
+  
+  
+  
+  <p class="eval">반도체 칩을 만드는 포토리소그래피로 실리콘에 크기가 똑같은 나노 구멍을 뚫어, 고분자 중공사막보다 정확하고 튼튼한 필터를 만듦</p>
+</section>
+
+<section class="topic" id="t3-7">
+  <h3><span class="num">3-7</span>이식형 인공신장과 신장이식 <span class="en">Implantable artificial kidney (2018)</span></h3>
+  
+  <div class="key"><span class="label">강의 (3) 학습정리</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>신장의 주요 기능(배설·항상성·내분비·대사)을 공부함</li>
+      <li>신장이 고장 나면 투석이나 이식으로 치료함</li>
+      <li>실리콘 기반 기술(나노기공막)로 물질을 거르는 방법을 살펴봄</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">강의 (4)</span><h2>어떻게 만들까 ② 세포 프린팅 – 오가노이드</h2></div>
+  <p class="part-sub">학습목표·학습내용: 세포 프린팅의 과정과 구조</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>잉크젯 프린팅과 잉크의 조건 <span class="en">Ink-jet printing</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>세포 프린팅 과정 <span class="en">Cell printing process</span></h3>
+  
+  
+  <p class="eval">세포를 젤에 섞어 "잉크"로 만들고, 컴퓨터가 정한 위치에 한 층씩 찍어 3차원 조직을 쌓는 것이 세포 프린팅</p>
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>3차원 구조 – 하이드로젤, 지지체, cell-laden <span class="en">3D structure · Scaffold</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>한계와 고려 ① 물질 전달 – 확산과 대류 <span class="en">Current limitations · Mass transport</span></h3>
+  <div class="key"><span class="label">현재의 한계 – 세포가 잘 살지 못함 (poor cell survival)</span>
+    <ul class="pt" style="margin-bottom:0">
+      <li>흐름이 없는 <b>정적 배양</b> 환경</li>
+      <li>산소·영양분·노폐물·대사산물이 <b>확산</b>으로만 움직여 전달이 나쁨</li>
+      <li>세포가 살 수 있는 거리는 <b>100~200 μm</b>뿐 → 두꺼운 조직은 가운데가 죽음</li>
+    </ul>
+  </div>
+  
+  <p style="text-align:center;font-size:19px;margin:6px 0"><b>J<sub>a</sub> = − D<sub>a</sub> · dc<sub>a</sub>/dx + u · c<sub>a</sub></b></p>
+  
+  
+  
+  <p style="text-align:center;font-size:19px;margin:6px 0"><b>Pe = L · u / D</b> = 대류(advection)로 옮기는 속도 ÷ 확산으로 옮기는 속도</p>
+  
+  <p class="eval">확산만으로는 100~200 μm밖에 영양을 못 대므로, 배양액을 흘려(u↑, Pe↑) 대류로 산소·영양분을 깊이까지 보내야 두꺼운 조직을 키울 수 있음</p>
+</section>
+
+<section class="topic" id="t4-5">
+  <h3><span class="num">4-5</span>고려 ② 산소, ③ 세포 성장 속도 <span class="en">Gas exchange · Cell growth rate</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t4-6">
+  <h3><span class="num">4-6</span>몸속 환경 흉내 내기 – 기계·전기·전자기 자극 <span class="en">Physiological biomimicry cues</span></h3>
+  <p>기능하는 조직을 시험관 안(in vitro)에서 만들려면 그 조직이 <b>몸속에서 받는 물리적 환경</b>을 흉내 내야 함. 예: (1) 혈관이 받는 <b>전단응력·정수압</b>, (2) 연골이 받는 <b>압축·비틀림</b></p>
+  
+  <p class="eval">세포는 화학 신호뿐 아니라 힘·전기·자기 같은 물리 자극도 느끼므로, 조직에 맞는 자극을 주는 배양 장치(바이오리액터)가 필요함</p>
+  <div class="key"><span class="label">강의 (4) 학습정리</span>
+    <p style="margin-top:0">임상의·공학자·과학자가 함께 세포가 구조를 이루게 하는 <b>바이오리액터</b> 시스템을 개발 중이며, 목표는 다음 세 가지임</p>
+    <ul class="pt" style="margin-bottom:0">
+      <li>임상에 쓸 기능성 조직 이식물을 만드는 튼튼한 플랫폼</li>
+      <li>조직 발달과 재생에서 나타나는 다양한 생물학적 반응 연구</li>
+      <li>고품질 세포를 대량으로, 표준화되고 재현성 있게 생산하도록 세포 제조 공정 최적화</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 5 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 정정</h2></div>
+  <p class="part-sub">11주차 네 강의에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>artificial organ</td><td>인공장기</td><td>장기 기능을 기계적으로 대신하는 장치</td></tr>
+      <tr><td>bio-artificial organ</td><td>바이오 인공장기</td><td>세포·조직까지 포함해 몸의 일부를 인공적으로 대체</td></tr>
+      <tr><td>immune rejection</td><td>면역 거부 반응</td><td>이식된 장기를 "남"으로 알아보고 공격</td></tr>
+      <tr><td>immunosuppressant</td><td>면역억제제</td><td>6-MP, 아자티오프린, 사이클로스포린</td></tr>
+      <tr><td>triangulation</td><td>삼각봉합법</td><td>카렐의 혈관 봉합 기술 (1912 노벨상)</td></tr>
+      <tr><td>brain death / vegetative state</td><td>뇌사 / 식물인간</td><td>뇌간 포함 전체 뇌 정지·자발 호흡 불가 / 대뇌 일부 손상·자발 호흡 가능</td></tr>
+      <tr><td>biomedical engineering</td><td>의공학</td><td>생명공학을 인체 건강에 적용하는 융합 공학</td></tr>
+      <tr><td>biodegradable / bioresorbable electronics</td><td>생분해 / 생흡수 전자소자</td><td>체액에 녹고 조직에 흡수되어 흔적 없이 사라지는 소자</td></tr>
+      <tr><td>nephron</td><td>네프론</td><td>신장의 기능 단위 (사구체 → 세관 → 집합관)</td></tr>
+      <tr><td>countercurrent exchange</td><td>역류 교환</td><td>헨레고리·곧은혈관이 수질의 염분 기울기를 만들고 유지</td></tr>
+      <tr><td>dialysis · dialysate</td><td>투석 · 투석액</td><td>반투과막을 사이에 두고 피의 노폐물을 투석액으로 확산시킴</td></tr>
+      <tr><td>hollow-fiber membrane</td><td>중공사막</td><td>속이 빈 고분자 섬유 수천 가닥으로 된 투석 필터</td></tr>
+      <tr><td>silicon nanopore membrane</td><td>실리콘 나노기공막</td><td>포토리소그래피로 만든 균일한 직사각형 슬릿 막</td></tr>
+      <tr><td>permselectivity · hydraulic permeability</td><td>선택 투과성 · 수리 투과성</td><td>원하는 것만 통과시키는 정도 · 물이 막을 지나는 정도</td></tr>
+      <tr><td>photolithography · photoresist</td><td>포토리소그래피 · 감광제</td><td>빛과 마스크로 무늬를 새기는 반도체 공정 · 빛에 반응하는 막</td></tr>
+      <tr><td>Ohnesorge (Oh) · Reynolds (Re) number</td><td>오네조르게 수 · 레이놀즈 수</td><td>잉크의 분사 가능성을 나타내는 무차원 수</td></tr>
+      <tr><td>Marangoni flow</td><td>마랑고니 흐름</td><td>표면장력 차이로 생기는 흐름</td></tr>
+      <tr><td>hydrogel · GelMA</td><td>하이드로젤 · 젤라틴 메타크릴레이트</td><td>ECM을 닮은 물 많은 고분자 젤</td></tr>
+      <tr><td>scaffold / scaffold-free</td><td>지지체 / 지지체 없는 방식</td><td>다공성 틀에서 키움 / 세포 모듈을 아래서부터 조립</td></tr>
+      <tr><td>cell-laden</td><td>세포 함유</td><td>세포를 미리 넣은 하이드로젤·지지체</td></tr>
+      <tr><td>Fick's law</td><td>픽의 확산 법칙</td><td>제1법칙(정상 상태, dc/dt=0) · 제2법칙(비정상 상태)</td></tr>
+      <tr><td>Péclet number</td><td>페클레 수</td><td>Pe = L·u/D, 대류 ÷ 확산</td></tr>
+      <tr><td>Monod equation · half-velocity constant</td><td>모노 식 · 반속도 상수</td><td>μ = μmax·C/(Ks+C), Ks는 μ가 절반일 때의 기질 농도</td></tr>
+      <tr><td>CFD</td><td>전산유체역학</td><td>흐름과 산소 전달을 컴퓨터로 예측</td></tr>
+      <tr><td>PEMF</td><td>펄스 전자기장</td><td>조골세포·MSC의 증식과 분화를 촉진하는 전자기 자극</td></tr>
+      <tr><td>bioreactor</td><td>바이오리액터</td><td>세포·조직을 키우며 흐름과 자극을 주는 배양 장치</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+<!-- ===================== PART 6 ===================== -->
+<div class="part" id="p6">
+  <div class="part-head"><span class="no">문제</span><h2>4지선다 예상문제 10</h2></div>
+  <p class="part-sub">정답은 각 문제 아래를 눌러 확인</p>
+</div>
+
+
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>12주차</b><span class="t">팬데믹 면역학과 첨단 바이오 기술</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시 (1)</span><h2>면역계와 SARS-CoV-2, 진단과 증상</h2></div>
+  <p class="part-sub">학습목표: 면역계의 구성 이해 · COVID-19 진단 도구 이해 · SARS-CoV-2의 증상 이해 · SARS-CoV-2 감염의 병태생리 이해</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>면역계란 무엇인가 <span class="en">What is the immune system?</span></h3>
+  <p>면역계(immune system)는 <b>세균·바이러스·기생충·곰팡이</b> 같은 외부 침입자로부터 몸을 지키기 위해 여러 요소가 함께 일하는 <b>큰 네트워크</b>임.</p>
+  
+  
+  <span class="eval">적응면역(후천적 면역)은 선천면역(선천적 면역)과의 상호작용을 통해 면역 활성을 최적화하며, 이것이 백신(vaccination)의 바탕이 됨</span>
+  
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>면역계를 이루는 기관 <span class="en">Organs comprising the immune system</span></h3>
+  
+  <span class="eval">면역계는 한 기관이 아니라 피부·점막 같은 장벽부터 골수·흉선·림프절·비장까지 온몸에 퍼진 협력 체계임</span>
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>SARS-CoV-2 코로나바이러스 <span class="en">SARS-CoV-2 Coronaviruses</span></h3>
+  
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>진단 ① real-time RT-PCR <span class="en">Diagnosis through real-time RT-PCR</span></h3>
+  <p>바이러스의 <b>유전물질(RNA)</b>을 검출하는 방법. RNA를 DNA로 바꾼 뒤, PCR로 그 DNA를 수없이 복제하면서 형광으로 실시간 측정함.</p>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>진단 ② 신속 항원 검사 <span class="en">Rapid diagnostic kit</span></h3>
+  <p>면역학(항원-항체 결합)을 이용한 간이 검사. 콧속 검체를 떨어뜨리면 약 15분 안에 결과가 나옴.</p>
+  
+  
+  <span class="eval">RT-PCR은 유전물질(RNA)을, 신속 검사는 항원(단백질)을 검출함. 신속 검사는 빠르고 간편하지만 민감도가 낮아, 확진은 RT-PCR로 함</span>
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>SARS-CoV-2의 증상 <span class="en">Symptoms of SARS-CoV-2</span></h3>
+  
+  <span class="eval">바이러스 양이 증상 초기에 최고가 되는 점이 SARS-CoV-2가 빠르게 퍼진 이유 중 하나 — 증상이 가볍거나 없을 때 이미 전파력이 높음</span>
+  
+  
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>병리: 과도한 면역반응과 사이토카인 <span class="en">Pathophysiology</span></h3>
+  
+  <div class="key"><span class="label">사이토카인 (cytokine)</span><br>면역계를 지휘하는 <b>작은 크기의 단백질</b> 화학 전령(chemical messenger). 약 <b>200종</b>이 있음. 과도하게 쏟아지면 '사이토카인 폭풍'이 되어 몸을 해침 (3-1과 연결)</div>
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>중증 COVID-19는 감염 자체보다 <b>과도한 면역반응</b> 때문에 생김</li>
+      <li>COVID-19 신속 진단 키트는 <b>면역학</b>에 바탕을 두고 개발됨</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">01차시 (2)</span><h2>감염 기전과 방어, 중증의 원인</h2></div>
+  <p class="part-sub">학습목표: SARS-CoV-2의 감염 기전 이해 · SARS-CoV-2에 맞서는 방어 기전 이해 · 중증 COVID-19의 병리 이해</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>SARS-CoV-2의 감염 기전 <span class="en">Infection of SARS-CoV-2</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>감염을 겨냥한 치료 표적 <span class="en">Therapeutic approaches</span></h3>
+  
+  <span class="eval">감염의 두 열쇠(ACE2 결합, TMPRSS2 절단) 중 하나만 막아도 바이러스가 세포에 들어가기 어려워짐 → 치료제·백신의 설계 원리 (3-3에서 더 자세히)</span>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>방어 ① 인터페론 <span class="en">Interferon blocks viral infection</span></h3>
+  
+  <div class="key"><span class="label">인터페론 (interferon)</span><br>가장 먼저 발견된 사이토카인. <b>Alick Isaacs와 Jean Lindenmann이 1957년</b> '바이러스 간섭(viral interference)' 현상을 연구하다 발견함 — 한 바이러스 감염이 다른 바이러스 감염을 '간섭(interfere)'해 막는 현상에서 이름이 옴</div>
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>방어 ② 정상 면역반응과 중화항체 <span class="en">Normal immune response</span></h3>
+  
+  
+  <div class="key"><span class="label">중화항체 (neutralizing antibody)</span><br>바이러스(virus)의 어원인 라틴어 'virus'는 <b>독(毒)</b>을 뜻함. 그래서 바이러스를 무력화하는 항체를 '독을 <b>중화(neutralization)</b>시킨다'는 뜻으로 <b>중화항체</b>라 부름</div>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>중증 COVID-19의 원인 – 인터페론 지연과 과도한 염증 <span class="en">Delay of interferon &amp; excessive inflammation</span></h3>
+  
+  
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>SARS-CoV-2에 맞서는 정상 면역반응은 <b>선천면역과 적응면역의 조화</b>가 필요함</li>
+      <li>중증 COVID-19의 원인은 <b>'인터페론의 지연'과 '과도한 염증'</b>에 있음</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">02차시 (3)</span><h2>치료 전략과 mRNA 백신</h2></div>
+  <p class="part-sub">학습목표: SARS-CoV-2 치료 전략 이해 · SARS-CoV-2에 맞서는 mRNA 백신의 기전 이해</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>파이롭토시스와 사이토카인 폭풍 <span class="en">Pyroptosis</span></h3>
+  
+  
+  
+  
+  <span class="eval">01차시 1-5의 폐부종·ARDS가 여기서 '왜' 생기는지로 이어짐: 바이러스가 직접 죽이는 것보다 과도한 염증(투과성 증가 → 폐부종)이 더 큰 문제</span>
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>박쥐는 적인가 친구인가 <span class="en">Is a bat a friend or foe?</span></h3>
+  <p>박쥐는 SARS·MERS·SARS-CoV-2의 자연 숙주(1-3)지만, 정작 자신은 이 바이러스들에 잘 견딤. 그 비결을 배우면 치료 전략의 힌트가 됨 (Nature, 2021).</p>
+  
+  <span class="eval">박쥐는 '바이러스는 잘 막으면서 염증은 과하지 않게' 균형을 맞춤 — 2-5의 '인터페론 지연 + 과도한 염증'으로 중증이 되는 사람과 정반대. 이 균형이 치료의 목표</span>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>SARS-CoV-2 치료 접근법 <span class="en">Therapeutic approaches</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>mRNA 백신, 2023 노벨상 <span class="en">SARS-CoV-2 mRNA vaccine</span></h3>
+  
+  
+  <div class="key"><span class="label">02차시 (3) 학습정리</span>
+    <ul class="pt">
+      <li>mRNA 백신 기술은 암을 포함한 여러 질병의 예방·치료에 폭넓은 영향을 주는 획기적 기술로, 우리의 미래를 근본적으로 바꿀 것임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">02차시 (4)</span><h2>B세포 악성종양과 BCR-ABL1</h2></div>
+  <p class="part-sub">학습목표: B세포 악성종양(백혈병)의 병리 이해 · BCR-ABL1 변이에 의한 발생 기전 이해</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>B세포 악성종양이란 <span class="en">What is B-cell malignancy?</span></h3>
+  
+  
+  <span class="eval">4주차 암의 특징(증식 신호 켜짐 + 분화 차단)이 백혈병에서 구체적으로 나타남: '증식은 과하게, 분화는 막힌' 상태</span>
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>임상 결과 – 소아와 성인 ALL <span class="en">Clinical outcome</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>BCR-ABL1 변이와 필라델피아 염색체 <span class="en">Development by BCR-ABL1 mutation</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>BCR-ABL1의 작동 기전 <span class="en">Mechanism of action</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-5">
+  <h3><span class="num">4-5</span>IFITM3와 백혈병 <span class="en">IFITM3 predicts poor outcome</span></h3>
+  
+  <span class="eval">같은 IFITM3가 바이러스 감염에서는 '방패'(2-3), B세포 백혈병에서는 '가속 페달'로 작용하는 양날의 칼 → IFITM3 억제제가 백혈병 치료 후보가 됨</span>
+  <div class="key"><span class="label">02차시 (4) 학습정리</span>
+    <ul class="pt">
+      <li>B세포 악성종양은 <b>BCR-ABL1 같은 변이</b>로 세포가 증식만 하고 분화하지 못해 생김</li>
+      <li>교안 인용 — 재닛 롤리: "의사는 환자를 한 명씩 치료하고, 생물학자는 인류를 한 번에 치료한다"</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 5 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 확인</h2></div>
+  <p class="part-sub">12주차 네 강의에 나온 핵심 용어 (이번 주는 용어사전이 따로 없어 교안 기준으로 정리)</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>immune system</td><td>면역계</td><td>기관·백혈구·단백질로 이루어진 방어 네트워크</td></tr>
+      <tr><td>granulocyte / lymphocyte / monocyte</td><td>과립구 / 림프구 / 단핵구</td><td>호중구·호산구·호염기구 / B·T·NK세포 / 조직에서 대식세포가 됨</td></tr>
+      <tr><td>SARS-CoV-2</td><td>사스코로나바이러스-2</td><td>COVID-19를 일으키는 코로나바이러스. S·M·E·N 단백질과 RNA</td></tr>
+      <tr><td>spike glycoprotein (S)</td><td>스파이크 단백질</td><td>세포 ACE2에 결합하는 열쇠이자 백신의 표적</td></tr>
+      <tr><td>ACE2 / TMPRSS2</td><td>ACE2 수용체 / TMPRSS2</td><td>스파이크가 붙는 숙주 수용체 / 침입을 돕는 단백질 분해효소</td></tr>
+      <tr><td>RBD</td><td>수용체 결합 도메인</td><td>스파이크에서 ACE2에 직접 붙는 부분</td></tr>
+      <tr><td>real-time RT-PCR</td><td>실시간 역전사 중합효소 연쇄반응</td><td>바이러스 RNA를 cDNA로 바꿔 증폭하며 형광으로 검출</td></tr>
+      <tr><td>primer</td><td>프라이머</td><td>복제할 표적의 시작·끝에 붙는 짧은 단일가닥 DNA</td></tr>
+      <tr><td>rapid antigen test</td><td>신속 항원 검사</td><td>항원-항체 결합으로 바이러스 단백질을 검출(T·C선)</td></tr>
+      <tr><td>incubation period</td><td>잠복기</td><td>노출 후 증상까지 기간. 중앙값 4~5일</td></tr>
+      <tr><td>viral load</td><td>바이러스 양</td><td>체내 바이러스의 양. SARS-CoV-2는 증상 초기에 최고</td></tr>
+      <tr><td>pulmonary edema / ARDS</td><td>폐부종 / 급성호흡곤란증후군</td><td>폐에 액체가 참 / 과도한 염증으로 인한 폐 손상·호흡부전</td></tr>
+      <tr><td>cytokine</td><td>사이토카인</td><td>면역을 지휘하는 작은 단백질 전령 (약 200종)</td></tr>
+      <tr><td>interferon (IFN)</td><td>인터페론</td><td>처음 발견된 사이토카인. 항바이러스 상태를 만듦 (1957)</td></tr>
+      <tr><td>IFITM3</td><td>인터페론 유도 막관통 단백질 3</td><td>바이러스 막 융합을 막는 항바이러스 단백질. B세포 백혈병에선 나쁜 예후 표지</td></tr>
+      <tr><td>neutralizing antibody</td><td>중화항체</td><td>바이러스(독)를 무력화(중화)하는 항체</td></tr>
+      <tr><td>pyroptosis</td><td>파이롭토시스</td><td>세포가 터지며 염증을 일으키는 죽음 (카스페이스-1)</td></tr>
+      <tr><td>apoptosis</td><td>세포자멸사</td><td>염증 없이 조용히 정리되는 세포 죽음 (카스페이스-3·7)</td></tr>
+      <tr><td>cytokine storm</td><td>사이토카인 폭풍</td><td>사이토카인이 과도하게 쏟아져 다기관을 손상시키는 상태</td></tr>
+      <tr><td>mRNA vaccine</td><td>mRNA 백신</td><td>스파이크 설계도(mRNA)를 LNP에 실어 전달 (2023 노벨상)</td></tr>
+      <tr><td>B-cell malignancy</td><td>B세포 악성종양</td><td>B세포가 증식만 하고 분화하지 못하는 백혈병</td></tr>
+      <tr><td>ALL / CML</td><td>급성 림프모구 백혈병 / 만성 골수성 백혈병</td><td>BCR-ABL1 변이로 생길 수 있는 백혈병</td></tr>
+      <tr><td>Philadelphia chromosome</td><td>필라델피아 염색체</td><td>t(9;22) 전좌로 생긴 작은 22번 염색체</td></tr>
+      <tr><td>BCR-ABL1</td><td>BCR-ABL1 융합 유전자</td><td>항상 켜진 티로신 인산화효소 → 강력한 암유전자</td></tr>
+      <tr><td>tyrosine kinase</td><td>티로신 인산화효소</td><td>단백질의 티로신에 인산을 붙여 신호를 켜는 효소</td></tr>
+      <tr><td>imatinib</td><td>이매티닙 (글리벡)</td><td>BCR-ABL1을 겨냥한 표적치료제 (4주차)</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>13주차</b><span class="t">줄기세포와 재생의학</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시 (1)</span><h2>줄기세포란 무엇인가 — 정의와 종류</h2></div>
+  <p class="part-sub">학습목표: 줄기세포의 정의와 특징 이해 · 줄기세포의 여러 종류와 각각의 장단점 이해 · 세포 리프로그래밍 기술과 재생의학 활용 설명</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>줄기세포의 정의: 자기재생과 분화 <span class="en">Stem Cells – Definition</span></h3>
+  <p>줄기세포(stem cell)는 <b>두 가지 능력</b>을 함께 가진 세포임.</p>
+  
+  
+  <span class="eval">줄기세포 = '계속 자기를 복제하면서' + '필요하면 다른 세포가 될 수 있는' 세포</span>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>줄기세포 연구의 역사 <span class="en">Stem Cells – Short History</span></h3>
+  
+  <span class="eval">'혈액의 기원' 찾기에서 출발해 → 생쥐 ESC → 사람 ESC → 윤리 논쟁 → iPSC로 이어지는 흐름. 윤리 문제를 과학으로 넘어선 것이 iPSC임</span>
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>분화능에 따른 분류 <span class="en">Potency of stem cells for differentiation</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>와딩턴의 발생 지형 <span class="en">Waddington's developmental landscape</span></h3>
+  
+  <span class="eval">정상 발생에서 분화 잠재력이 점점 좁아지는 것은 <b>자연스러운 제한</b>임 — 이 제한을 거꾸로 돌리려는 시도가 (2)의 리프로그래밍임</span>
+  
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>배아줄기세포(ESC) <span class="en">Embryonic Stem Cells</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>배아줄기세포의 세 가지 활용 <span class="en">Diverse applications of ESCs</span></h3>
+  
+  <div class="mini" style="margin-top:14px">
+    <p>ESC를 분화시켜 조직과 기관이 <b>어떻게 만들어지는지</b>를 배양접시 안에서(in vitro) 연구함. WNT, BMP, FGF, TGFβ 같은 신호를 조절해 외배엽·중배엽·내배엽 계통을 유도함.</p>
+  </div>
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-7">
+  <h3><span class="num">1-7</span>성체줄기세포(ASC) <span class="en">Adult Stem Cells</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t1-8">
+  <h3><span class="num">1-8</span>ESC와 ASC의 임상적 비교 <span class="en">Comparison in clinical perspectives</span></h3>
+  
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>줄기세포는 <b>스스로를 재생</b>하고 <b>기능하는 조직을 다시 만드는</b> 독특한 능력을 가짐</li>
+      <li><b>만능성 줄기세포</b>는 성체의 몸을 이루는 모든 세포로 분화할 수 있음</li>
+      <li><b>성체줄기세포</b>는 조직이나 기관 안에 있으면서 특정 세포로 바뀌어 <b>항상성</b>을 유지함</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">01차시 (2)</span><h2>세포 리프로그래밍과 재생의학</h2></div>
+  <p class="part-sub">학습내용: 세포 리프로그래밍 기술의 발전 · 재생의학에서 리프로그래밍 기술의 응용 가능성</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>면역적합 줄기세포를 얻으려는 노력 <span class="en">Efforts to obtain immuno-compatible stem cells</span></h3>
+  
+  
+  
+  <span class="eval">난자의 세포질에는 다 자란 세포의 시계를 되돌리는 '무언가'가 들어 있다 — 그 '무언가'를 유전자로 특정한 것이 야마나카의 iPSC임</span>
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>배아 없이 되돌리기 — iPSC의 등장 <span class="en">Development of iPSC technology</span></h3>
+  
+  
+  
+  <span class="eval">난자도 배아도 쓰지 않고, <b>다 자란 세포에 유전자 몇 개를 넣는 것만으로</b> 만능성을 되살림</span>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>리프로그래밍 인자는 어떻게 찾았나 <span class="en">How were the reprogramming factors determined?</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>ESC · ASC · iPSC 삼각 비교 <span class="en">ESCs vs. ASCs vs. iPSCs</span></h3>
+  
+  <span class="eval">iPSC는 ESC의 장점을 거의 그대로 가지면서 윤리 문제와 면역 불일치를 동시에 푼 셈 — 다만 안전성(종양·유전체 안정성)은 여전히 과제</span>
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>맞춤의학·정밀의학의 문이 열리다 <span class="en">A new era for personalized and precision medicine</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t2-6">
+  <h3><span class="num">2-6</span>질병 모델링 사례 — X-ALD <span class="en">Disease modeling of rare neurological disease</span></h3>
+  
+  <span class="eval">희귀질환은 환자 수가 적어 연구가 어려움. iPSC는 환자 한 명의 세포만 있어도 <b>무한히 늘려</b> 실험할 수 있게 해 줌</span>
+</section>
+
+<section class="topic" id="t2-7">
+  <h3><span class="num">2-7</span>세포치료 사례 — 파킨슨병 <span class="en">Cell therapy for Parkinson's Disease using ESCs</span></h3>
+  
+  
+  
+  <p class="src">Npj Parkinson's Disease, Cell Stem Cell (in press)</p>
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>우리 몸의 세포는 <b>만능성의 마스터 조절 유전자</b>를 강제로 발현시키면 만능 상태로 되돌릴 수 있음</li>
+      <li>줄기세포는 <b>질병을 연구</b>하고 <b>약물과 세포 기반 치료를 시험</b>하는 데 쓰임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">02차시 (3)</span><h2>리프로그래밍 다시 보기와 유전자 편집</h2></div>
+  <p class="part-sub">학습목표: 세포 리프로그래밍 복습 · 유전자 편집 이해 · 미니장기 오가노이드 둘러보기 · 합성배아 살펴보기 / 이 차시는 앞의 둘을 다룸</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>세포 운명 프로그래밍 복습 <span class="en">Cell fate reprogramming</span></h3>
+  <p>도입 질문: <b>젊음과 삶</b>에서 <b>노화와 죽음</b>으로 가는 길의 한가운데에 <b>세포</b>가 있음. 젊음과 장수를 좇는 줄기세포 연구자의 도전이 이 주차의 배경임.</p>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>리프로그래밍 기술의 세 갈래 <span class="en">Advances in cell fate reprogramming technology</span></h3>
+  
+  
+  <span class="eval">꼭대기까지 올라갔다 내려오지 않고 <b>능선을 가로질러</b> 가면 더 빠르고, 종양 위험도 줄일 수 있다는 발상</span>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>유전자 가위 CRISPR-Cas의 유래 <span class="en">Development of a method for gene editing</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>CRISPR-Cas9은 어떻게 작동하나 <span class="en">How CRISPR-Cas9 system works?</span></h3>
+  
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-5">
+  <h3><span class="num">3-5</span>줄기세포 연구에서 유전자 편집의 쓸모 <span class="en">Advantages of gene editing in stem cell biology</span></h3>
+  
+  <p class="src">교안 그림(암 연구에서의 CRISPR/Cas9): DNA 기반 녹아웃/녹인(종양유전자·종양억제유전자·항암제 내성·대사·암줄기세포 관련 유전자), 라이브러리 스크리닝(CRISPR 녹아웃, dCas9 기반 CRISPRa 활성화·CRISPRi 간섭), RNA 표적(Cas13), 상호작용·시각화(dCas9-GFP)</p>
+</section>
+
+<section class="topic" id="t3-6">
+  <h3><span class="num">3-6</span>생태계 적용 사례 — 유전자 드라이브 <span class="en">Gene Drive</span></h3>
+  
+  
+  <div class="key"><span class="label">02차시 (3) 학습정리</span>
+    <ul class="pt">
+      <li>세포 리프로그래밍 복습</li>
+      <li>유전자 편집: 소개와 그 응용</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">02차시 (4)</span><h2>오가노이드, 합성배아, 그리고 생명윤리</h2></div>
+  <p class="part-sub">학습내용: 오가노이드 소개와 응용 · 합성배아 소개와 응용 · 14일 규칙을 둘러싼 생명윤리</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>미니장기, 오가노이드란 <span class="en">Mini-organ: Organoids</span></h3>
+  
+  
+  
+  <div class="mini" style="margin-top:14px">
+    <p>누가 설계도를 주지 않아도 세포들끼리 <b>스스로 제자리를 찾아</b> 장기와 비슷한 구조를 만듦. 오가노이드가 가능한 핵심 이유임</p>
+  </div>
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>오가노이드를 만드는 법 <span class="en">How to make an organoid</span></h3>
+  
+  <span class="eval">핵심은 <b>평면(2D)이 아니라 입체(3D)</b>로 키운다는 것. 그래야 세포들이 실제 장기처럼 층과 주머니 구조를 만듦</span>
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>오가노이드의 활용 <span class="en">Applications of organoids</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>사람 태아 폐 발생 모델링 <span class="en">Organoid Modelling: Human fetal lung development</span></h3>
+  <p>이 강의를 맡은 연구진(고려대)의 연구 사례임. 사람의 폐가 만들어지는 과정을 오가노이드로 재현해, <b>태아를 건드리지 않고</b> 폐 발생을 연구함.</p>
+  
+  
+</section>
+
+<section class="topic" id="t4-5">
+  <h3><span class="num">4-5</span>합성배아 <span class="en">Synthetic Embryos</span></h3>
+  
+  
+  
+  
+</section>
+
+<section class="topic" id="t4-6">
+  <h3><span class="num">4-6</span>생명윤리 — 14일 규칙 <span class="en">Bioethics: Revisit the 14-day rule</span></h3>
+  
+  
+  
+  
+  <div class="key"><span class="label">02차시 (4) 학습정리</span>
+    <ul class="pt">
+      <li>세포 리프로그래밍 복습</li>
+      <li>유전자 편집: 소개와 응용</li>
+      <li>오가노이드: 소개와 응용</li>
+      <li>합성배아: 소개와 응용</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 5 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리와 교안 표기 확인</h2></div>
+  <p class="part-sub">13주차 네 강의에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>stem cell</td><td>줄기세포</td><td>자기재생과 분화, 두 능력을 함께 가진 세포</td></tr>
+      <tr><td>self-renewal / proliferation</td><td>자기재생 / 증식</td><td>오랜 기간 스스로 분열해 같은 세포를 만듦</td></tr>
+      <tr><td>differentiation</td><td>분화</td><td>특수한 기능을 가진 세포로 바뀜</td></tr>
+      <tr><td>totipotent / pluripotent / multipotent / unipotent</td><td>전능성 / 만능성 / 다분화능 / 단분화능</td><td>태반까지 / 몸의 모든 세포 / 제한된 여러 종류 / 한 종류</td></tr>
+      <tr><td>blastocyst / inner cell mass</td><td>배반포 / 내세포괴</td><td>약 150~200개 세포의 초기 배아 / 그 안쪽 덩어리, ESC의 출처</td></tr>
+      <tr><td>trophoblast / blastocoele</td><td>영양외배엽 / 포배강</td><td>배반포의 바깥층(태반이 됨) / 안쪽 빈 공간</td></tr>
+      <tr><td>ESC (embryonic stem cell)</td><td>배아줄기세포</td><td>배반포 내세포괴에서 온 만능성 줄기세포</td></tr>
+      <tr><td>ASC (adult stem cell)</td><td>성체줄기세포</td><td>몸 안에 자연히 있는 조직특이적 다분화능 줄기세포</td></tr>
+      <tr><td>iPSC (induced pluripotent stem cell)</td><td>유도만능줄기세포</td><td>체세포에 전사인자를 넣어 만든 만능성 줄기세포</td></tr>
+      <tr><td>HSC / MSC</td><td>조혈줄기세포 / 중간엽줄기세포</td><td>혈액세포를 만듦 / 뼈·연골·지방·근육 등으로 분화</td></tr>
+      <tr><td>teratoma</td><td>기형종</td><td>치아·머리카락·뼈 등이 섞인 생식세포 종양. ESC 치료의 위험</td></tr>
+      <tr><td>niche</td><td>니치 (미세환경)</td><td>줄기세포가 자리 잡고 유지되는 특수한 주변 환경</td></tr>
+      <tr><td>Waddington's landscape</td><td>와딩턴의 발생 지형</td><td>발생을 '공이 계곡으로 굴러 내려가는' 비유로 설명 (1957)</td></tr>
+      <tr><td>epigenetic modification</td><td>후성유전적 변형</td><td>DNA 메틸화·히스톤 변형 등. 분화할수록 쌓임</td></tr>
+      <tr><td>SCNT</td><td>체세포핵이식</td><td>핵을 뺀 난자에 체세포 핵을 넣어 리프로그램 (거든)</td></tr>
+      <tr><td>reprogramming</td><td>리프로그래밍 (역분화)</td><td>분화한 세포를 미분화 상태로 되돌림</td></tr>
+      <tr><td>direct conversion</td><td>직접교차분화</td><td>되돌리지 않고 세포 A를 바로 세포 B로</td></tr>
+      <tr><td>OSKM</td><td>야마나카 4인자</td><td>Oct3/4, Sox2, Klf4, c-Myc</td></tr>
+      <tr><td>knockout</td><td>녹아웃</td><td>특정 유전자를 못 쓰게 만들어 기능을 알아내는 방법</td></tr>
+      <tr><td>chimera</td><td>키메라</td><td>두 계통의 세포를 함께 가진 개체</td></tr>
+      <tr><td>CRISPR-Cas</td><td>크리스퍼-카스</td><td>세균의 면역 기억 장치에서 온 유전자 가위 (2020 노벨 화학상)</td></tr>
+      <tr><td>Cas9</td><td>카스9</td><td>DNA 이중가닥을 자르는 엔도뉴클레아제 — 가위</td></tr>
+      <tr><td>gRNA</td><td>가이드 RNA</td><td>약 20 뉴클레오타이드로 자를 자리를 정함 — 내비게이션</td></tr>
+      <tr><td>gene drive</td><td>유전자 드라이브</td><td>변형 유전자가 자손에게 거의 100% 전달되게 만드는 기법</td></tr>
+      <tr><td>organoid</td><td>오가노이드 (미니장기)</td><td>배양접시에서 키운 3차원 세포 집합체</td></tr>
+      <tr><td>self-organizing capacity</td><td>자기조직화능</td><td>세포들이 스스로 제자리를 찾아 구조를 이루는 능력</td></tr>
+      <tr><td>AT1 / AT2</td><td>1형 / 2형 폐포세포</td><td>가스 교환 / 표면활성제 생산</td></tr>
+      <tr><td>synthetic embryo</td><td>합성배아</td><td>정자·난자 없이 줄기세포로 만든 배아 유사 구조</td></tr>
+      <tr><td>primitive streak / gastrulation</td><td>원시선 / 낭배형성</td><td>14일경 나타나며 머리-꼬리 축이 잡히는 시점</td></tr>
+      <tr><td>14-day rule</td><td>14일 규칙</td><td>인간 배아 연구를 발생 첫 2주로 제한하는 기준 (1979 제안, 1984 지지)</td></tr>
+      <tr><td>ISSCR</td><td>국제줄기세포학회</td><td>줄기세포 연구 지침을 정하고 개정을 논의하는 국제 학회</td></tr>
+      <tr><td>X-ALD</td><td>X-연관 부신백질이영양증</td><td>뇌 백질과 부신이 손상되는 희귀 유전질환. iPSC 모델 사례</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>14주차</b><span class="t">식량위기와 식물 생명공학</span></div>
+<div class="rvbody">
+
+
+
+<!-- ===================== PART 1 ===================== -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시 (1)</span><h2>2050년 식량위기와 식물 생명공학의 기초</h2></div>
+  <p class="part-sub">학습목표: 식물 생명공학의 기본 원리 이해 · 식물 생명공학의 패러다임 변화 인식 (Introduction of Plant Biotechnology)</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>생명공학이란 · 생명공학의 8가지 분야 <span class="en">Biotechnology &amp; its categories</span></h3>
+  
+  
+  <span class="eval">생명공학은 인간 건강과 사회를 개선하는 기술로, 농업(Green)·의료(Red)·산업(White) 등 8가지 분야로 나뉨. 식물 생명공학은 Green에 해당</span>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>식물 생명공학과 작물화 <span class="en">Plant biotechnology &amp; domestication</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>2050년 식량위기 – global boiling <span class="en">Food Crisis 2050</span></h3>
+  
+  
+  
+  <span class="eval">인구 증가 · 식량 수요 증가 · 물·토지 부족 · 기후변화가 겹친 2050년 식량위기가 식물 생명공학이 필요한 근본 이유</span>
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>21세기 식물 생명공학의 여섯 축 <span class="en">Plant biotechnology in the 21st century</span></h3>
+  
+  <span class="eval">식물 생명공학의 목표는 단순한 생산성 향상을 넘어, 환경 보전·인간 건강까지 포괄하는 '더 많고(more) 더 좋은(better) 식량'으로 확장됨</span>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>식물 생명공학 주요 연표 <span class="en">Timeline of key events</span></h3>
+  
+  <span class="eval">식물 생명공학은 멘델의 유전학에서 출발해, 형질전환·분자육종을 거쳐 오늘날 유전체 선발·유전자가위(CRISPR)로 발전함</span>
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>식물의 다섯 가지 핵심 특징 <span class="en">Key features of plant for biotechnology</span></h3>
+  <p>식물이 생명공학의 좋은 재료가 되는 이유는 동물에 없는 다섯 가지 특징 때문임.</p>
+  
+  
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>생명공학은 <b>농업의 역사와 함께</b> 시작됨</li>
+      <li>식물 생명공학의 목표는 농업 생산성 향상 → 환경·영양 과제 해결(<b>more and better foods</b>)로 확장됨</li>
+      <li>현대 식물 생명공학은 여러 학문·기술을 아우르는 종합 분야임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 2 ===================== -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">01차시 (2)</span><h2>21세기 식물 생명공학 – GMO와 유전체 편집</h2></div>
+  <p class="part-sub">학습목표: 식물 생명공학의 현재 발전상 이해 · GMO·유전체 편집 등 패러다임 변화 인식</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>Farm to Fork, 네 가지 혁신 <span class="en">From Farm to Fork</span></h3>
+  <p>기후변화(global boiling)로 인한 <b>생물·환경 스트레스</b>에 맞서, 식물 생명공학은 농장(farm)에서 식탁(fork)까지 네 가지 방향으로 작물을 개선함.</p>
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>GMO – 유전자변형생물 <span class="en">Genetically Modified Organisms</span></h3>
+  
+  
+  
+  <span class="eval">목화·사탕무·콩·옥수수는 미국 재배 면적의 90% 이상이 GMO일 만큼, 유전자변형 작물은 이미 농업의 주류가 됨</span>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>유전체 편집과 2020 노벨 화학상 <span class="en">Genome Editing</span></h3>
+  
+  
+  <span class="eval">CRISPR는 작물의 DNA를 정밀하게 편집해, 수확량·영양·질병저항 같은 형질을 빠르게 개량하는 21세기 식물 생명공학의 핵심 도구</span>
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>스트레스 내성과 수확 손실 <span class="en">Stress tolerance</span></h3>
+  <p>주요 작물은 기록상 최대 수확량 중 상당 부분을 <b>생물적 손실(biotic losses)</b>과 <b>비생물적(환경) 손실(abiotic losses)</b>로 잃음. 특히 <b>환경 스트레스로 인한 손실</b>이 훨씬 큼.</p>
+  
+  <span class="eval">작물이 잠재 수확량의 대부분을 '환경 스트레스'로 잃기 때문에, 스트레스 내성을 높이는 것이 식량 증산의 핵심 과제</span>
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>식품·건강·스마트팜, 그리고 그 너머 <span class="en">Food, quality &amp; beyond</span></h3>
+  
+  
+  
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>식물 생명공학은 <b>GMO·유전체 편집</b>을 통해 수확량·품질·스트레스 내성을 높임</li>
+      <li>그 범위는 식품을 넘어 <b>환경 보전과 인간 건강·웰니스</b>로 확장되는 종합 분야임</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 3 ===================== -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">02차시 (1)</span><h2>식물의 방어 시스템과 이차대사산물</h2></div>
+  <p class="part-sub">학습목표: 식물이 이차대사산물로 우리 삶과 건강에 기여하는 방식 이해 · 글루코시놀레이트 방어 기전 이해 · 식물 간 경쟁과 '식물의 언어' 개념 이해 (Plant Secondary Metabolites and Humans)</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>식물의 방어 – 물리적·화학적 방어 <span class="en">Plant Defense System</span></h3>
+  <p>"벌레도 밟으면 꿈틀한다. 식물은 어떨까?" 동물은 외부 스트레스에 <b>동적으로</b> 반응함. 식물은 이동·회피할 수 없지만, 나름의 방어 체계를 갖춤.</p>
+  
+  <span class="eval">식물은 움직이지 못하지만, 가시·왁스 같은 물리적 방어와 카페인·니코틴 같은 화학적 방어로 자신을 지킴</span>
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>상시방어 vs 유도방어 <span class="en">Constitutive vs Induced Defense</span></h3>
+  
+  <span class="eval">상시방어는 늘 켜져 있어 든든하지만 비용이 크고, 유도방어는 필요할 때만 켜져 효율적이지만 초기 반응이 늦음 — 둘의 장단점이 반대</span>
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>1차 대사산물 vs 2차 대사산물 <span class="en">Primary vs Secondary Metabolites</span></h3>
+  
+  
+  <span class="eval">1차 대사산물은 모든 세포의 생존에 꼭 필요한 물질, 2차 대사산물은 방어·적응·경쟁을 위한 '특수 목적' 물질</span>
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>글루코시놀레이트와 미로시나제 <span class="en">Glucosinolates &amp; Myrosinase</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-5">
+  <h3><span class="num">3-5</span>글루코시놀레이트의 항암 효과 <span class="en">Anti-cancer effect</span></h3>
+  
+  
+  
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>식물은 글루코시놀레이트 같은 <b>이차대사산물</b>로 방어 체계를 갖춤 — 천연 제초제(타감작용)·풍미 향상·항암·항균 작용</li>
+      <li>이 이차대사산물을 잘 이해하면 <b>농업 생산·식품 품질·인간 건강</b>을 함께 높일 수 있음</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 4 ===================== -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">02차시 (2)</span><h2>글루코시놀레이트와 인간, 그리고 타감작용</h2></div>
+  <p class="part-sub">학습목표: 글루코시놀레이트의 건강 기능성 이해 · 글루코시놀레이트를 이용한 식물 간 경쟁(타감작용) 이해</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>메틸자스모네이트로 항암 성분 늘리기 <span class="en">Methyl jasmonate spray</span></h3>
+  
+  
+  <span class="eval">메틸자스모네이트는 '해충이 공격했다'는 신호를 흉내 내어, 브로콜리의 항암 글루코시놀레이트를 안전하게 늘리는 방법</span>
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>갑상선종 유발과 카놀라유 <span class="en">Goitrogenic effect &amp; canola oil</span></h3>
+  
+  <div class="key"><span class="label">카놀라유 = CANola</span><br><b>CAN</b>ada <b>O</b>il <b>L</b>ow <b>A</b>cid. 기름 속 <b>에루스산(erucic acid)이 5% 미만</b>이고, 깻묵(meal)의 <b>지방족 글루코시놀레이트가 3 mg/g 미만</b>인 품종을 1978년에 이렇게 이름 붙임<br><small>에루스산: 설치류의 심장·골격근·부신에 지방 축적, 성장 저해 / 글루코시놀레이트: 동물의 성장·체중 증가 감소</small></div>
+  <span class="eval">카놀라유는 해로운 에루스산과 글루코시놀레이트를 낮춘 유채 품종에서 얻은 기름 — 같은 글루코시놀레이트도 종류와 양에 따라 득이 되거나 해가 됨</span>
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>글루코시놀레이트 생합성 경로 <span class="en">Glucosinolate biosynthesis</span></h3>
+  
+  
+  <span class="eval">좋은 성분(설포라판)과 나쁜 성분(고이트린)이 한 경로에서 갈리므로, 경로를 조절하면 유익한 글루코시놀레이트만 늘릴 수 있음</span>
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>타감작용(allelopathy) <span class="en">Allelopathy</span></h3>
+  <div class="key"><span class="label">타감작용 (Allelopathy)</span><br>한 생물(식물·미생물)이 <b>생화학물질(allelochemical)</b>로 다른 생물을 직·간접적으로 자극하거나 억제하는 현상. 많은 <b>침입종</b>의 성공이 타감물질과 관련 있고, 이를 응용해 <b>천연 제초제</b>를 개발할 수 있음</div>
+  
+  <span class="eval">타감작용은 식물이 화학물질로 다른 식물의 생장을 억제하는 '식물 간 화학전' — 침입종의 무기이자 천연 제초제의 원리</span>
+</section>
+
+<section class="topic" id="t4-5">
+  <h3><span class="num">4-5</span>겨자 AITC의 타감·비선택적 작용 <span class="en">Allyl isothiocyanate</span></h3>
+  
+  
+  
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>글루코시놀레이트는 <b>천연 제초제(타감작용)·풍미·항암·항균</b> 등 다양한 기능을 함</li>
+      <li>식물 이차대사산물을 잘 이해하면 <b>농업 생산·식품 품질·인간 건강</b>을 함께 높일 수 있음</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===================== PART 5: 용어 ===================== -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리</h2></div>
+  <p class="part-sub">14주차 두 강의(식물 생명공학 · 식물 이차대사산물과 인간)에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>plant biotechnology</td><td>식물 생명공학</td><td>과학 기법으로 더 좋은 식물을 개발하는 분야(Green biotech)</td></tr>
+      <tr><td>domestication</td><td>작물화</td><td>야생식물을 사람이 쓰기 좋게 길들이는 느린 유전 개량</td></tr>
+      <tr><td>global boiling</td><td>지구 열대화</td><td>온난화를 넘어선 극심한 더위 — 식량위기의 배경</td></tr>
+      <tr><td>totipotency</td><td>전형성능</td><td>한 세포에서 완전한 식물체를 재생하는 능력(조직 배양의 바탕)</td></tr>
+      <tr><td>transformation</td><td>형질전환</td><td>식물 염색체에 유전자를 넣어 새 형질을 부여</td></tr>
+      <tr><td>Agrobacterium / particle gun</td><td>아그로박테리움법 / 입자총법</td><td>세균(Ti 플라스미드)으로 / DNA 입힌 입자를 쏘아 유전자 전달</td></tr>
+      <tr><td>GMO</td><td>유전자변형생물</td><td>다른 생물의 유전자를 넣어 형질을 바꾼 생물(1994 상업화)</td></tr>
+      <tr><td>genome editing / CRISPR</td><td>유전체 편집 / 크리스퍼</td><td>DNA를 정밀 편집(2020 노벨 화학상: 샤르팡티에·다우드나)</td></tr>
+      <tr><td>biotic / abiotic stress</td><td>생물 / 비생물(환경) 스트레스</td><td>해충·병원체 / 가뭄·염분·고온 등 — 작물 수확 손실의 원인</td></tr>
+      <tr><td>phytoremediation</td><td>식물 정화</td><td>식물로 오염 토양·물을 정화(예: 해바라기가 비소 흡수)</td></tr>
+      <tr><td>secondary metabolite</td><td>이차대사산물</td><td>생존 필수는 아니나 방어·적응·경쟁에 쓰이는 물질</td></tr>
+      <tr><td>constitutive / induced defense</td><td>상시방어 / 유도방어</td><td>항상 켜진 방어 / 공격 후 켜지는 방어</td></tr>
+      <tr><td>glucosinolate</td><td>글루코시놀레이트</td><td>십자화과 채소의 방어 물질(120종 이상)</td></tr>
+      <tr><td>myrosinase</td><td>미로시나제</td><td>글루코시놀레이트를 분해해 독성 산물을 만드는 효소</td></tr>
+      <tr><td>sulforaphane</td><td>설포라판</td><td>브로콜리의 글루코라파닌에서 나오는 항암 성분(1992 분리)</td></tr>
+      <tr><td>isothiocyanate (AITC)</td><td>아이소싸이오사이아네이트</td><td>N=C=S 고반응성 가수분해 산물 — 항암·항균·타감</td></tr>
+      <tr><td>Phase 2 enzyme (QR, GST)</td><td>2상 해독 효소</td><td>발암물질을 해독·배출해 암 개시를 막음</td></tr>
+      <tr><td>methyl jasmonate (MeJA)</td><td>메틸자스모네이트</td><td>손상 신호를 흉내 내 글루코시놀레이트를 늘리는 유도제</td></tr>
+      <tr><td>goitrogenic / progoitrin</td><td>갑상선종 유발 / 프로고이트린</td><td>갑상선을 비대하게 만드는 작용 / 그 원인 글루코시놀레이트</td></tr>
+      <tr><td>canola (CANola)</td><td>카놀라</td><td>에루스산·글루코시놀레이트를 낮춘 유채 품종(Canada Oil Low Acid)</td></tr>
+      <tr><td>allelopathy / allelochemical</td><td>타감작용 / 타감물질</td><td>화학물질로 다른 식물을 억제하는 현상 / 그 물질(juglone 등)</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<div class="rvwk"><b>15주차</b><span class="t">휴먼 마이크로바이옴</span></div>
+<div class="rvbody">
+
+
+
+<!-- PART 1 -->
+<div class="part" id="p1">
+  <div class="part-head"><span class="no">01차시 (1)</span><h2>휴먼 마이크로바이옴의 기초와 손상</h2></div>
+  <p class="part-sub">학습목표: 휴먼 마이크로바이옴이란 무엇인가 · 그것이 우리 건강에 왜 중요한가 (The Human Microbiome)</p>
+</div>
+
+<section class="topic" id="t1-1">
+  <h3><span class="num">1-1</span>휴먼 마이크로바이옴이란 <span class="en">The human microbiome</span></h3>
+  
+  <div class="key"><span class="label">숫자로 보는 마이크로바이옴</span><br>약 <b>100조(100T)</b> 마리의 미생물이 사람 몸을 집으로 삼고, 약 <b>1,000종</b>이 있음. 세균뿐 아니라 고세균·단세포 진핵생물·원생생물·곰팡이도 포함되며, 대부분이 장에 거주</div>
+</section>
+
+<section class="topic" id="t1-2">
+  <h3><span class="num">1-2</span>장내 미생물의 서식지 – 대장 <span class="en">The large intestine is their best habitat</span></h3>
+  <p>소화관을 따라 미생물 수(bacterial load)는 크게 달라짐. 위는 강한 산성이라 미생물이 적고, 아래로 갈수록 급격히 늘어 <b>대장(large intestine)</b>이 최적 서식지가 됨.</p>
+  
+  
+</section>
+
+<section class="topic" id="t1-3">
+  <h3><span class="num">1-3</span>마이크로바이옴의 역할과 dysbiosis <span class="en">Role of microbiome &amp; dysbiosis</span></h3>
+  
+  <div class="key"><span class="label">디스바이오시스 (dysbiosis)</span><br>이 복잡한 생태계의 <b>불균형·교란</b>으로, <b>미생물 다양성(microbial diversity)의 상실</b>이 특징. 오늘날 여러 <b>만성질환과 장 감염</b>과 연관되어 있음</div>
+</section>
+
+<section class="topic" id="t1-4">
+  <h3><span class="num">1-4</span>현대 만성질환의 역사 <span class="en">The history of chronic conditions</span></h3>
+  
+  <span class="eval">산업화 이후 알레르기·자가면역·대사·신경질환 등 현대 만성질환이 꾸준히 늘었고, 그 배경에 손상된 장내 마이크로바이옴이 지목됨</span>
+</section>
+
+<section class="topic" id="t1-5">
+  <h3><span class="num">1-5</span>손상된 현대인의 gut microbiome <span class="en">Modern humans have a damaged gut microbiome</span></h3>
+  <div class="key"><span class="label">사라지는 미생물 이론 (Martin Blaser)</span><br>인류가 <b>정글·사바나 → 농촌 → 도시</b>로 산업화·도시화되면서 <b>장내 미생물 다양성은 감소</b>하고 <b>현대 질환은 증가</b>했다는 이론 — "사라지는 미생물(disappearing microbes)"</div>
+  
+</section>
+
+<section class="topic" id="t1-6">
+  <h3><span class="num">1-6</span>손상 요인 ① 항생제·제왕절개 <span class="en">Factors: antibiotics &amp; C-section</span></h3>
+  
+  
+  
+  <div class="key"><span class="label">01차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>우리는 함께 진화해 온 미생물과 <b>공생·상호의존</b> 관계임</li>
+      <li>산업화·도시화가 장내 마이크로바이옴을 해쳐 여러 만성질환 증가에 기여함</li>
+      <li>주요 손상 요인: <b>항생제, 제왕절개, 과도한 위생, 현대식 식단</b></li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 2 -->
+<div class="part" id="p2">
+  <div class="part-head"><span class="no">01차시 (2)</span><h2>손상 요인과 관련 질환</h2></div>
+  <p class="part-sub">학습목표: 손상된 마이크로바이옴이 어떻게 만성질환·감염으로 이어지는가</p>
+</div>
+
+<section class="topic" id="t2-1">
+  <h3><span class="num">2-1</span>손상 요인 ② 과도한 위생 <span class="en">Hygiene</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t2-2">
+  <h3><span class="num">2-2</span>개인 간 세균 공유와 전파 <span class="en">Bacterial sharing &amp; transmission</span></h3>
+  
+  
+  
+  <p class="src">출처: 20개국 9,715개 검체(구강 2,069 + 장 7,646)의 샷건 메타지놈 분석</p>
+</section>
+
+<section class="topic" id="t2-3">
+  <h3><span class="num">2-3</span>손상 요인 ③ 현대식 식단과 leaky gut <span class="en">Diet &amp; leaky gut</span></h3>
+  
+  <div class="key"><span class="label">장 누수 (leaky gut)</span><br>장벽이 느슨해져 <b>소화되지 않은 음식·독소·미생물</b>이 혈류로 새어 들어가는 상태. <b>대부분의 현대 질환은 손상된 장벽 기능에서 시작</b>된다고 봄</div>
+  
+</section>
+
+<section class="topic" id="t2-4">
+  <h3><span class="num">2-4</span>altered gut·leaky gut과 만성질환 <span class="en">Chronic conditions</span></h3>
+  <p>변형된 장내 미생물과 장 누수는 여러 만성질환과 연관됨 — 아토피피부염, 당뇨, 우울증, 식품 알레르기, 염증성 장질환(IBD), 비만 등.</p>
+  
+</section>
+
+<section class="topic" id="t2-5">
+  <h3><span class="num">2-5</span>아토피피부염과 COVID-19 <span class="en">Atopic dermatitis &amp; COVID-19</span></h3>
+  
+  
+  
+  
+  <div class="key"><span class="label">01차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>손상된 장내 미생물·장 누수가 <b>아토피피부염, 그리고 잠재적으로 COVID-19</b>를 비롯한 여러 질환에 영향을 줌</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 3 -->
+<div class="part" id="p3">
+  <div class="part-head"><span class="no">02차시 (1)</span><h2>마이크로바이옴 치료 ① 식이와 프로바이오틱스</h2></div>
+  <p class="part-sub">학습목표: 불균형해진 장내 미생물을 어떻게 관리해 질환을 예방·치료할까 (Microbiome Therapeutics)</p>
+</div>
+
+<section class="topic" id="t3-1">
+  <h3><span class="num">3-1</span>프리바이오틱스와 SCFA <span class="en">Prebiotics &amp; SCFAs</span></h3>
+  
+  
+  
+</section>
+
+<section class="topic" id="t3-2">
+  <h3><span class="num">3-2</span>식이섬유 섭취의 이점과 부족 현실 <span class="en">Benefits &amp; the fiber gap</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t3-3">
+  <h3><span class="num">3-3</span>고섬유 vs 고발효식품 식단 <span class="en">High-fiber vs high-fermented-food diet</span></h3>
+  
+  <div class="key"><span class="label">김치는 발효 슈퍼푸드</span><br>김치 같은 발효식품은 미생물 다양성을 높이고 염증을 줄이는 데 특히 효과적임</div>
+  
+  <div class="key"><span class="label">02차시 (1) 학습정리</span>
+    <ul class="pt">
+      <li>충분한 식이섬유 섭취, 특히 <b>발효식품</b>이 건강한 장내 미생물에 필수</li>
+      <li>마이크로바이옴 치료는 의료 개입·예방 전략을 개선해 의학을 혁신할 잠재력이 있음</li>
+    </ul>
+  </div>
+</section>
+
+<section class="topic" id="t3-4">
+  <h3><span class="num">3-4</span>프로바이오틱스와 요거트 <span class="en">Probiotics &amp; yogurt</span></h3>
+  
+  <span class="eval">식이섬유(프리바이오틱스)와 발효식품·요거트(프로바이오틱스)가 장내 미생물 관리의 기본 — 음식으로 장을 돌보는 것이 마이크로바이옴 치료의 출발점</span>
+</section>
+
+<!-- PART 4 -->
+<div class="part" id="p4">
+  <div class="part-head"><span class="no">02차시 (2)</span><h2>마이크로바이옴 치료 ② LBP·FMT와 미래의학</h2></div>
+  <p class="part-sub">학습목표: 마이크로바이옴 치료가 미래의학에서 어떤 역할을 할까</p>
+</div>
+
+<section class="topic" id="t4-1">
+  <h3><span class="num">4-1</span>프로바이오틱스의 한계 <span class="en">Limits of probiotics</span></h3>
+  
+  <span class="eval">시판 프로바이오틱스는 기대만큼 장에 정착하지 못할 수 있음 → 특정 기능을 설계한 '치료제급' 접근이 필요</span>
+</section>
+
+<section class="topic" id="t4-2">
+  <h3><span class="num">4-2</span>차세대 프로바이오틱스와 LBP <span class="en">NGPs &amp; LBPs</span></h3>
+  
+  
+</section>
+
+<section class="topic" id="t4-3">
+  <h3><span class="num">4-3</span>CDI와 FMT, FDA 승인 치료제 <span class="en">CDI, FMT &amp; FDA-approved therapeutics</span></h3>
+  <div class="key"><span class="label"><i>Clostridioides difficile</i> 감염 (CDI)</span><br>대부분 <b>항생제 복용 중이거나 직후</b>에 발생. 환자의 비정상 대변 미생물은 정상 장 미생물과 다름. <b>분변미생물이식(FMT)</b>이 CDI를 치료할 수 있고 회복이 빠르고 가시적이며, 표준 항생제보다 효과가 높음</div>
+  
+  
+</section>
+
+<section class="topic" id="t4-4">
+  <h3><span class="num">4-4</span>미래의학에서의 역할 <span class="en">The future of medicine</span></h3>
+  
+  
+  
+  <div class="key"><span class="label">02차시 (2) 학습정리</span>
+    <ul class="pt">
+      <li>충분한 식이섬유(특히 발효식품) 섭취가 건강한 장내 미생물에 필수</li>
+      <li><b>LBP</b>가 마이크로바이옴 dysbiosis를 겨냥해 개발 중</li>
+      <li>마이크로바이옴 치료는 <b>의료 개입과 예방 전략</b>을 개선해 의학을 혁신할 것</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PART 5: 용어 -->
+<div class="part" id="p5">
+  <div class="part-head"><span class="no">용어</span><h2>용어 정리</h2></div>
+  <p class="part-sub">15주차 두 강의(휴먼 마이크로바이옴 · 마이크로바이옴 치료)에 나온 핵심 용어</p>
+</div>
+
+<section class="topic">
+  <div class="tbl"><table>
+    <thead><tr><th>영문</th><th>국문</th><th>한 줄 정리</th></tr></thead>
+    <tbody>
+      <tr><td>microbiome</td><td>마이크로바이옴</td><td>몸 안팎 미생물 전체와 그 유전정보</td></tr>
+      <tr><td>holobiont</td><td>홀로바이온트</td><td>숙주와 공생 미생물을 하나로 본 생명체</td></tr>
+      <tr><td>gut microbiome</td><td>장내 마이크로바이옴</td><td>대부분의 미생물이 모여 사는 장의 미생물 생태계</td></tr>
+      <tr><td>dysbiosis</td><td>디스바이오시스</td><td>미생물 다양성 상실 등 불균형 — 만성질환과 연관</td></tr>
+      <tr><td>Faecalibacterium prausnitzii</td><td>-</td><td>부티르산을 만드는 대표 유익균, 감소 시 질환과 연관</td></tr>
+      <tr><td>SCFA</td><td>단쇄지방산</td><td>섬유 발효 산물(아세트산·부티르산·프로피온산)</td></tr>
+      <tr><td>butyrate</td><td>부티르산</td><td>장벽을 지키고 염증을 줄이는 핵심 SCFA</td></tr>
+      <tr><td>leaky gut</td><td>장 누수</td><td>장벽이 느슨해져 독소·미생물이 혈류로 새는 상태</td></tr>
+      <tr><td>hygiene hypothesis</td><td>위생 가설</td><td>지나친 위생이 면역 성숙을 방해해 알레르기를 늘림</td></tr>
+      <tr><td>prebiotics</td><td>프리바이오틱스</td><td>유익균의 먹이가 되는 식이섬유</td></tr>
+      <tr><td>probiotics</td><td>프로바이오틱스</td><td>건강에 이로운 살아있는 미생물(요거트 등)</td></tr>
+      <tr><td>LBP</td><td>생균치료제</td><td>임상·제약 기준으로 만든 '약'급 생균 치료제</td></tr>
+      <tr><td>NGPs</td><td>차세대 프로바이오틱스</td><td>특정 기능을 설계한 균주, 대부분 LBP로 분류</td></tr>
+      <tr><td>FMT</td><td>분변미생물이식</td><td>건강한 장 미생물을 이식 — CDI 치료에 효과적</td></tr>
+      <tr><td>CDI</td><td>C. difficile 감염</td><td>항생제 후 흔한 장 감염, FMT·승인 치료제의 표적</td></tr>
+      <tr><td>Rebyota / VOWST</td><td>-</td><td>FDA 승인 마이크로바이옴 치료제(재발성 CDI)</td></tr>
+      <tr><td>gut-brain axis</td><td>장-뇌 축</td><td>장과 뇌가 서로 영향을 주고받는 연결</td></tr>
+    </tbody>
+  </table></div>
+
+  
+</section>
+
+
+
+
+
+</div>
+
+<footer style="margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-size:11.5px;color:var(--muted)">자료 기준: 「생명과학의 세계」(고려대학교) 2~15주차 교안. 자세한 설명·표·그림은 1차 압축본 또는 원 교안을 볼 것. · bioscience.meiro.kr</footer>
+</div></body></html>
