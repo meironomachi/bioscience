@@ -1,0 +1,148 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생명과학의 세계 · 기출 문제집 (족보)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --g900:#123d26; --g800:#14532d; --g700:#166534; --g600:#15803d; --g500:#22a05a;
+  --g200:#bbe5c8; --g100:#dcf3e3; --g50:#f2faf4;
+  --ink:#1c2420; --muted:#56635b; --line:#d6e2da; --bg:#fbfdfb; --card:#ffffff;
+  --self-bg:#f6f9ec; --self-line:#9bb35a; --self-tag:#5b7a1e;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Gothic A1",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.7;word-break:keep-all;}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 80px}
+.sitebar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);font-size:14px}
+.sitebar .in{max-width:920px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitebar a{color:var(--g700);text-decoration:none;font-weight:700;white-space:nowrap}
+.sitebar a:hover{text-decoration:underline}
+header.hero{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:52px 20px 40px}
+header.hero .wrap{padding-bottom:0}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:3px 12px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+.hero h1{font-size:32px;line-height:1.3;margin:14px 0 8px;font-weight:800}
+.hero p{margin:0;opacity:.92}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.hero .meta span{background:rgba(0,0,0,.18);padding:4px 10px;border-radius:6px}
+.note{background:var(--g50);border:1px solid var(--g200);border-left:5px solid var(--g500);
+  border-radius:10px;padding:14px 18px;margin:26px 0;font-size:14.5px;color:#2d3d33}
+.ctrl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:20px 0 6px}
+.ctrl button{font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;border:1px solid var(--g500);
+  background:var(--card);color:var(--g700);border-radius:999px;padding:6px 16px}
+.ctrl button.on{background:var(--g600);color:#fff;border-color:var(--g600)}
+nav.toc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--g600);
+  border-radius:10px;padding:16px 22px;margin:20px 0}
+nav.toc h2{margin:0 0 8px;font-size:16px;color:var(--g800)}
+nav.toc ol{margin:0;padding-left:20px}
+nav.toc li{margin:3px 0}
+nav.toc a{color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--g600);text-decoration:underline}
+nav.toc .cnt{color:var(--muted);font-size:13px}
+.part{margin-top:46px}
+.part-head{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--g600);padding-bottom:8px}
+.part-head .no{background:var(--g700);color:#fff;font-weight:800;border-radius:8px;padding:4px 12px;font-size:13px;white-space:nowrap}
+.part-head h2{margin:0;font-size:23px;color:var(--g900)}
+.part-sub{color:var(--muted);font-size:13.5px;margin:6px 0 0}
+.part.self .part-head{border-bottom-color:var(--self-line)}
+.part.self .part-head .no{background:var(--self-tag)}
+ol.qs{list-style:none;margin:16px 0 0;padding:0;counter-reset:q}
+ol.qs>li{counter-increment:q;margin:0 0 14px;padding:12px 16px 12px 44px;position:relative;
+  background:var(--card);border:1px solid var(--line);border-radius:10px}
+ol.qs>li::before{content:counter(q);position:absolute;left:12px;top:12px;width:24px;height:24px;
+  background:var(--g600);color:#fff;border-radius:50%;font-size:13px;font-weight:800;
+  display:flex;align-items:center;justify-content:center}
+.part.self ol.qs>li::before{background:var(--self-tag)}
+.qt{font-weight:600;margin:0 0 2px}
+ul.ch{list-style:none;margin:8px 0 2px;padding:0}
+ul.ch li{padding:3px 10px;margin:3px 0;border-radius:6px;font-size:15px;color:#394640}
+ul.ch li.ok{background:var(--g50);border:1px solid var(--g200);font-weight:700;color:var(--g800)}
+ul.ch li .mk{display:inline-block;width:20px;color:var(--muted);font-weight:700}
+ul.ch li.ok .mk{color:var(--g600)}
+.ans{margin:8px 0 0;padding:7px 12px;background:var(--g50);border-left:3px solid var(--g500);
+  border-radius:0 6px 6px 0;font-size:14.5px;color:#234032}
+.ans b{color:var(--g700)}
+.hide-ans .ans{display:none}
+.hide-ans ul.ch li.ok{background:var(--card);border-color:var(--line);font-weight:600;color:#394640}
+.hide-ans ul.ch li.ok .mk{color:var(--muted)}
+footer{margin-top:56px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+@media print{
+  .sitebar,.ctrl{display:none}
+  header.hero{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  nav.toc{break-inside:avoid}
+  ol.qs>li{break-inside:avoid}
+  .part{break-before:auto}
+}
+@media (max-width:680px){.hero h1{font-size:26px}}
+</style>
+</head>
+<body>
+<div class="sitebar"><div class="in"><a href="/">← 생명과학의 세계</a><a href="/quiz/">문제 풀기 →</a></div></div>
+<header class="hero"><div class="wrap">
+  <span class="kicker">기출 · 족보 모음</span>
+  <h1 id="htitle">기출 문제집 (족보)</h1>
+  <p id="hsub"></p>
+  <div class="meta" id="hmeta"></div>
+</div></header>
+<div class="wrap">
+  <div class="note" id="note"></div>
+  <div class="ctrl">
+    <button id="btnToggle" class="on">정답 보기</button>
+    <span style="color:var(--muted);font-size:13px">버튼을 눌러 정답을 가리고 스스로 풀어볼 수 있습니다.</span>
+  </div>
+  <nav class="toc"><h2>목차</h2><ol id="toc"></ol></nav>
+  <main id="main"></main>
+  <footer>생명과학의 세계 · 기출 문제집 — 학생 복기 자료 기반 정리. 정답 표기, 해설 없음.<br>복기 자료 특성상 일부 문항은 선지 일부만 기록되어 있습니다.</footer>
+</div>
+<script src="data.js"></script>
+<script>
+(function(){
+  var D=window.GICHUL; if(!D)return;
+  document.getElementById('htitle').textContent=D.meta.title.replace(/^.*· /,'');
+  document.getElementById('hsub').textContent=D.meta.sub;
+  document.getElementById('note').textContent=D.meta.note;
+  var meta=document.getElementById('hmeta');
+  var totq=D.sections.reduce(function(a,s){return a+s.qs.length},0);
+  [['총 '+D.sections.length+'개 섹션'],['문항 '+totq+'문'],['정답 포함']].forEach(function(m){
+    var sp=document.createElement('span');sp.textContent=m[0];meta.appendChild(sp);});
+  var toc=document.getElementById('toc'),main=document.getElementById('main');
+  var esc=function(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;};
+  D.sections.forEach(function(s,i){
+    var li=document.createElement('li');
+    li.innerHTML='<a href="#'+s.id+'">'+esc(s.title)+'</a> <span class="cnt">('+s.qs.length+'문)</span>';
+    toc.appendChild(li);
+    var sec=document.createElement('section');sec.className='part'+(s.self?' self':'');sec.id=s.id;
+    var h='<div class="part-head"><span class="no">'+esc(s.tag)+'</span><h2>'+esc(s.title)+'</h2></div>';
+    if(s.sub)h+='<p class="part-sub">'+esc(s.sub)+'</p>';
+    h+='<ol class="qs">';
+    s.qs.forEach(function(q){
+      h+='<li><p class="qt">'+esc(q.q)+'</p>';
+      if(q.c){
+        h+='<ul class="ch">';
+        var lab=['①','②','③','④','⑤'];
+        q.c.forEach(function(ch,ci){
+          h+='<li class="'+(ci===q.ci?'ok':'')+'"><span class="mk">'+(lab[ci]||(ci+1))+'</span>'+esc(ch)+'</li>';
+        });
+        h+='</ul>';
+        var ansTxt=q.a?q.a:q.c[q.ci];
+        h+='<p class="ans"><b>정답 ▸</b> '+esc(ansTxt)+'</p>';
+      }else{
+        h+='<p class="ans"><b>정답 ▸</b> '+esc(q.a)+'</p>';
+      }
+      h+='</li>';
+    });
+    h+='</ol>';
+    sec.innerHTML=h;main.appendChild(sec);
+  });
+  var btn=document.getElementById('btnToggle');
+  btn.addEventListener('click',function(){
+    var hidden=document.body.classList.toggle('hide-ans');
+    btn.textContent=hidden?'정답 숨김':'정답 보기';
+    btn.classList.toggle('on',!hidden);
+  });
+})();
+</script>
+</body></html>
