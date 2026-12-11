@@ -1,0 +1,331 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>생명과학의 세계 자료집 (샘플: 2주차)</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{
+  --g900:#123d26; --g800:#14532d; --g700:#166534; --g600:#15803d; --g500:#22a05a;
+  --g200:#bbe5c8; --g100:#dcf3e3; --g50:#f2faf4;
+  --ink:#1c2420; --muted:#56635b; --line:#d6e2da; --bg:#fbfdfb; --card:#ffffff;
+  --sup-bg:#f6f9ec; --sup-line:#9bb35a; --sup-tag:#5b7a1e;
+  --warn:#9a3412; --na:#1d5fbf; --k:#b4232a;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Pretendard","Gothic A1",-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  font-size:16px;line-height:1.72;word-break:keep-all;}
+.wrap{max-width:920px;margin:0 auto;padding:0 20px 80px}
+header.hero{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:56px 20px 44px}
+header.hero .wrap{padding-bottom:0}
+.hero .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);
+  padding:3px 12px;border-radius:999px;font-size:13px;letter-spacing:.04em}
+.hero h1{font-size:34px;line-height:1.3;margin:14px 0 8px;font-weight:800}
+.hero p{margin:0;opacity:.9}
+.hero .meta{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.hero .meta span{background:rgba(0,0,0,.18);padding:4px 10px;border-radius:6px}
+nav.toc{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--g600);
+  border-radius:10px;padding:18px 22px;margin:28px 0}
+nav.toc h2{margin:0 0 8px;font-size:17px;color:var(--g800)}
+nav.toc ol{margin:0;padding-left:20px}
+nav.toc li{margin:2px 0}
+nav.toc a{color:var(--ink);text-decoration:none}
+nav.toc a:hover{color:var(--g600);text-decoration:underline}
+nav.toc ol ol{list-style:none;padding-left:14px;font-size:14.5px;color:var(--muted)}
+nav.toc ol ol a{color:var(--muted)}
+.part{margin-top:56px}
+.part-head{display:flex;align-items:center;gap:12px;border-bottom:3px solid var(--g600);padding-bottom:8px}
+.part-head .no{background:var(--g700);color:#fff;font-weight:800;border-radius:8px;padding:4px 12px;font-size:14px;white-space:nowrap}
+.part-head h2{margin:0;font-size:25px;color:var(--g900)}
+.part-sub{color:var(--muted);font-size:14px;margin:6px 0 0}
+section.topic{margin-top:38px}
+section.topic h3{font-size:20px;margin:0 0 10px;color:var(--g800);display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+section.topic h3 .num{color:var(--g500);font-weight:800;font-size:16px}
+section.topic h3 .en{font-size:13px;color:var(--muted);font-weight:500}
+h4{font-size:16.5px;margin:20px 0 6px;color:var(--g700)}
+ul.pt{margin:6px 0 10px;padding-left:20px}
+ul.pt li{margin:3px 0}
+ul.pt li::marker{color:var(--g600)}
+.eval{display:block;margin:10px 0;padding:8px 12px;background:var(--g50);border-left:3px solid var(--g500);
+  font-size:14.5px;color:#2d3d33}
+.eval::before{content:"정리 ▸ ";font-weight:700;color:var(--g700)}
+b.g, .hl{color:var(--g700);font-weight:700}
+.na{color:var(--na);font-weight:700}.k{color:var(--k);font-weight:700}
+.src{font-size:12.5px;color:var(--muted);margin-top:4px}
+.key{background:var(--card);border:1px solid var(--g200);border-radius:10px;padding:14px 18px;margin:14px 0;
+  box-shadow:0 1px 0 var(--g100)}
+.key .label{display:inline-block;font-size:12px;font-weight:800;color:#fff;background:var(--g600);
+  padding:2px 9px;border-radius:5px;margin-bottom:6px}
+.sup{background:var(--sup-bg);border:1.5px dashed var(--sup-line);border-radius:10px;padding:14px 18px 12px;margin:18px 0;position:relative}
+.sup .tag{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:800;color:#fff;
+  background:var(--sup-tag);padding:2px 10px;border-radius:5px}
+.sup .tag::before{content:"+";font-size:14px}
+.sup h5{margin:8px 0 4px;font-size:15.5px;color:#3b4f14}
+.sup p,.sup li{font-size:14.5px}
+.sup ul{padding-left:18px;margin:6px 0}
+.tbl{width:100%;overflow-x:auto;margin:12px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+thead th{background:var(--g700);color:#fff;font-weight:700;white-space:nowrap}
+tbody tr:nth-child(even) td{background:var(--g50)}
+td.c,th.c{text-align:center}
+tr.sep td{border-top:3px solid var(--g600)}
+figure{margin:16px 0;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0}
+.flow span{background:var(--g50);border:1px solid var(--g200);border-radius:999px;padding:4px 12px;font-size:14px}
+.flow span.on{background:var(--g600);color:#fff;border-color:var(--g600);font-weight:700}
+.flow i{color:var(--g500);font-style:normal;font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:680px){.grid2{grid-template-columns:1fr}.hero h1{font-size:27px}}
+.mini{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px}
+.mini h4{margin-top:0}
+footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-size:13px;color:var(--muted)}
+@media print{
+  header.hero{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .sup,.key,figure,table{break-inside:avoid}
+  nav.toc{display:none}
+}
+.tl{position:relative;margin:14px 0 6px;padding-left:22px;border-left:3px solid var(--g200)}
+.tl .ev{position:relative;margin:0 0 12px}
+.tl .ev::before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--g600);border:3px solid var(--g100)}
+.tl .yr{font-weight:800;color:var(--g700);margin-right:6px}
+.err{background:#fff6f2;border:1.5px solid #f0b9a5;border-radius:10px;padding:12px 18px;margin:16px 0}
+.err .tag{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--warn);padding:2px 10px;border-radius:5px}
+.err ul{padding-left:18px;margin:8px 0 2px}.err li{font-size:14.5px}
+.warn{color:var(--warn);font-weight:700}
+</style>
+<style>
+.sitebar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);
+  border-bottom:1px solid var(--line);font-size:14px}
+.sitebar .in{max-width:920px;margin:0 auto;padding:8px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sitebar a{color:var(--g700);text-decoration:none;font-weight:700;white-space:nowrap}
+.sitebar a:hover{text-decoration:underline}
+.sitebar .wk{color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sitebar a.qz{flex:none;background:var(--g600);color:#fff;border-radius:999px;padding:2px 12px}
+.sitebar a.qz:hover{background:var(--g700);text-decoration:none}
+.pager{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:48px}
+.pager a{display:block;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;
+  color:var(--ink);text-decoration:none}
+.pager a:hover{border-color:var(--g500)}
+.pager small{display:block;color:var(--muted);font-size:12.5px}
+.pager .next{text-align:right;grid-column:2}
+@media (max-width:680px){.pager{grid-template-columns:1fr}.pager .next{grid-column:1}}
+@media print{.sitebar,.pager{display:none}}
+</style>
+<style>.g1{font:700 12px Pretendard,sans-serif;fill:#123d26}.g2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.b1{font:700 12px Pretendard,sans-serif;fill:#123d26}.b2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.d1{font:700 12px Pretendard,sans-serif;fill:#123d26}.d2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>.s1{font:700 12px Pretendard,sans-serif;fill:#123d26}.s2{font:500 11px Pretendard,sans-serif;fill:#56635b}</style>
+<style>
+  body{font-size:13.5px;line-height:1.5}
+  .wrap{max-width:900px;padding:0 18px 40px}
+  table{font-size:11.8px}th,td{padding:3.5px 7px}
+  ul.pt{margin:4px 0 8px}ul.pt li{margin:2px 0}
+  .rvtop{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:40px 20px 30px}
+  .rvtop .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:3px 12px;border-radius:999px;font-size:12.5px}
+  .rvtop h1{font-size:28px;margin:12px 0 6px;font-weight:800}.rvtop p{margin:0;opacity:.92;font-size:14px}
+  .rvwk{margin:34px 0 0;background:var(--g700);color:#fff;border-radius:10px 10px 0 0;padding:11px 18px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;-webkit-print-color-adjust:exact;print-color-adjust:exact;break-after:avoid}
+  .rvwk b{font-size:20px;font-weight:800}.rvwk .t{font-size:15px;font-weight:700}
+  .rvbody{border:1px solid var(--line);border-top:0;border-radius:0 0 10px 10px;padding:6px 18px 16px}
+  .rvbody .part{margin-top:26px}.rvbody .part:first-child{margin-top:12px}
+  .rvbody section.topic{margin-top:18px}
+  .rvbody .part-head h2{font-size:19px}.rvbody section.topic h3{font-size:17px}
+  figure{margin:12px 0}
+  @media print{.rvwk,table,.key,.eval,figure{break-inside:avoid}.rvtop{background:var(--g800)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head><body>
+<div class="rvtop"><div class="wrap"><span class="kicker">생명과학의 세계 · 2026-2학기 · 고려대학교</span>
+<h1>생명과학의 세계 자료집 · 재구성 샘플</h1>
+<p>자료집(정리본) 내용을 우리 교안 디자인 템플릿으로 재구성 · 그림은 우리가 만든 SVG 사용. (2주차 샘플)</p></div></div>
+<div class="wrap">
+<div class="rvwk"><b>2주차</b><span class="t">생명체의 기본단위 세포는 어떻게 소통할까</span></div>
+<div class="rvbody">
+
+<div class="part"><div class="part-head"><span class="no">2주차-1</span><h2>세포의 기본 개념</h2></div></div>
+
+<section class="topic">
+  <h3>생리학과 생명의 구성 단계</h3>
+  <ul class="pt">
+    <li><b class="g">생리학</b> = 살아있는 모든 생명체의 <b>기능</b>을 연구하는 학문 (세포 생리학, 조직 생리학 등)</li>
+    <li>구성 단계: <b>개체 ⊃ 기관계 ⊃ 기관 ⊃ 조직 ⊃ 세포 ⊃ 세포 소기관 ⊃ 거대 분자 ⊃ 분자 ⊃ 원자</b> → 사람은 여러 unit이 통합되어 작동</li>
+  </ul>
+  <h3>세포</h3>
+  <ul class="pt">
+    <li><b class="g">세포</b> = 가장 작은(기본적인) 단위(unit) — ① 몸의 구조 유지 ② 영양분 받아들임 ③ 생명현상 유지 ④ 특정 기능 수행 ⑤ 동일 유전자를 지닌 다른 세포 생성</li>
+    <li>사람의 기관계: 뇌·신경계, 근육·골격계, 심장·혈관계, 폐·호흡기계, 소화기계</li>
+    <li>세포 종류(다양): 뼈세포, 혈구, 표피세포, 피부세포, 심장근·내장근·골격근 세포, 신경세포(뉴런) 등</li>
+  </ul>
+  <h3>세포 구조 – 세포막</h3>
+  <ul class="pt">
+    <li><b class="g">세포막</b>: 세포의 외부/내부를 나눔. <b>2층의 지질층</b>으로 구성</li>
+    <li>지질층 구조: <b>친수성(전해질)–소수성(지방층)–소수성–친수성</b></li>
+    <li>바깥쪽엔 <b>당사슬 有</b>, 안쪽엔 <b>당사슬 無</b> → 안팎 용액의 성질이 다름</li>
+    <li>단백질이 세포 안팎을 <b>연결</b>(지질층은 분리 역할). 단백질 종류에 따라 출입 물질이 다름(<b>특이성</b>)</li>
+  </ul>
+  <span class="eval">세포막은 원하는 물질을, 원하는 양만큼, 세포 안과 밖으로 이동시키는 기능을 수행</span>
+</section>
+
+<section class="topic">
+  <h3>체내의 액체 (Body fluid)</h3>
+  <ul class="pt">
+    <li><b class="g">총 체수분(Total Body Water)</b>: 유아 <b>80%</b> · 성인 남성 <b>60%</b> · 성인 여성 <b>50%</b></li>
+    <li>수분 섭취: 음식물·물(세포 호흡으로도 생성) / 방출: 소변·땀 등</li>
+    <li><b>물의 항상성</b>: 섭취하는 물의 양 = 방출하는 물의 양</li>
+    <li>※ 신장에 이상 → 소변 배출 어려움 → 들어오는 물 &gt; 나가는 물 → 몸이 부어오름</li>
+  </ul>
+  <figure>
+    <svg viewBox="0 0 720 230" role="img" aria-label="체중 대비 체액 구획 비율">
+      <style>.t{font:600 14px Pretendard,sans-serif}.s{font:500 12px Pretendard,sans-serif;fill:#56635b}</style>
+      <text x="10" y="22" class="t" fill="#123d26">체중 100% (성인 남성 기준)</text>
+      <rect x="10" y="36" width="280" height="56" fill="#e3e8e5"/>
+      <text x="150" y="69" text-anchor="middle" class="t" fill="#56635b">고형분 40%</text>
+      <rect x="290" y="36" width="420" height="56" fill="#22a05a"/>
+      <text x="500" y="69" text-anchor="middle" class="t" fill="#fff">체액(TBW) 60%</text>
+
+      <text x="290" y="122" class="t" fill="#123d26">체액 60%의 구성</text>
+      <rect x="290" y="134" width="280" height="56" fill="#166534"/>
+      <text x="430" y="160" text-anchor="middle" class="t" fill="#fff">세포내액 ICF 40%</text>
+      <text x="430" y="178" text-anchor="middle" class="s" fill="#dcf3e3" style="fill:#dcf3e3">TBW의 2/3</text>
+      <rect x="570" y="134" width="105" height="56" fill="#7cc795"/>
+      <text x="622" y="160" text-anchor="middle" class="t" fill="#123d26">간질액 15%</text>
+      <text x="622" y="178" text-anchor="middle" class="s">ECF의 3/4</text>
+      <rect x="675" y="134" width="35" height="56" fill="#bbe5c8"/>
+      <text x="692" y="166" text-anchor="middle" class="t" fill="#123d26">5%</text>
+      <text x="692" y="210" text-anchor="middle" class="s">혈장</text>
+      <line x1="570" y1="200" x2="710" y2="200" stroke="#15803d" stroke-width="2"/>
+      <text x="640" y="222" text-anchor="middle" class="s">세포외액 ECF 20% (TBW의 1/3)</text>
+    </svg>
+    <figcaption>체중 대비 체액 구획. 숫자는 교안(Body Fluid Compartments) 기준</figcaption>
+  </figure>
+  <div class="tbl"><table>
+    <thead><tr><th>구획</th><th class="c">체액 대비</th><th>설명</th></tr></thead>
+    <tbody>
+      <tr><td><b>세포 안의 물 (ICF)</b></td><td class="c">40%</td><td>다양한 유전물질·단백질 함유</td></tr>
+      <tr><td><b>세포 밖의 물 (ECF)</b></td><td class="c">20%</td><td>혈장 5% + 간질액 15%</td></tr>
+      <tr><td>&nbsp;└ 혈장</td><td class="c">5%</td><td>혈액에 포함된 물</td></tr>
+      <tr><td>&nbsp;└ 간질액</td><td class="c">15%</td><td>세포 사이 공간을 채우는 물</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="pt">
+    <li>혈장 ↔ 간질액: 혈장에 단백질이 좀 더 많은 것 외 성분 차 작음 → <b>비교적 자유로운 이동</b></li>
+    <li>세포내액 ↔ 간질액: 세포 내 단백질 많고 성분 차 큼 → <b>비교적 자유롭지 못한 이동</b></li>
+  </ul>
+  <h4>체내 물질과 이온 분포</h4>
+  <ul class="pt">
+    <li>전해질 물질: 무기염, 모든 산·염기 등 / 비전해질 물질: 지방, 단백질 등</li>
+    <li>세포 <b>바깥</b>에 많음: <b>Na, Ca, Cl</b> / 세포 <b>안</b>에 많음: <b>음전하 단백질</b> → 안팎 연결 시 농도 <b>高→低</b> 이동</li>
+    <li>※ 세포 내부·외부의 물은 모두 <b>전기적으로 중성</b></li>
+  </ul>
+</section>
+
+<div class="part"><div class="part-head"><span class="no">2주차-2</span><h2>세포 소통 – 물질 전달</h2></div></div>
+
+<section class="topic">
+  <h3>세포끼리의 물질 전달</h3>
+  <ul class="pt"><li>세포들은 마치 <b>장벽처럼</b> 서로 연결됨 → 연결되어 있지 않으면 그 사이로 병원균 등 침투 가능</li></ul>
+  <div class="tbl"><table>
+    <thead><tr><th>종류</th><th class="c">전기화학적 기울기</th><th class="c">수송 단백질</th><th class="c">에너지 사용</th></tr></thead>
+    <tbody>
+      <tr><td>단순 확산</td><td class="c">downhill</td><td class="c">X</td><td class="c">X</td></tr>
+      <tr><td>촉진 확산</td><td class="c">downhill</td><td class="c">O</td><td class="c">X</td></tr>
+      <tr><td>1차 능동 수송</td><td class="c">uphill</td><td class="c">O</td><td class="c">O (직접)</td></tr>
+      <tr><td>2차 능동 수송</td><td class="c">uphill</td><td class="c">O</td><td class="c">간접적 사용</td></tr>
+    </tbody>
+  </table></div>
+  <span class="eval">전기화학적 기울기: 에너지가 높은 곳 → 낮은 곳 = downhill, 낮은 곳 → 높은 곳 = uphill</span>
+  <ul class="pt"><li>※ 실제 강의엔 Na⁺·K⁺ 표도 있으나 "잊어버려도 된다"고 하심 (원하면 2주차 3번째 ppt 참고)</li></ul>
+</section>
+
+<section class="topic">
+  <h3>수송의 종류</h3>
+  <h4>단순확산 (simple diffusion)</h4>
+  <ul class="pt"><li>농도 높은 쪽 → 낮은 쪽으로 자연스럽게 이동 · ex) 폐에서의 O₂·CO₂ 교환</li></ul>
+  <h4>촉진확산 (facilitated diffusion)</h4>
+  <ul class="pt">
+    <li>높은 쪽 → 낮은 쪽이지만 <b>수송 단백질 필요</b> · ex) 소장에서의 글루코스 흡수</li>
+    <li>근육·지방 세포가 글루코스를 흡수해 에너지 생산 · 갈락토스가 많으면 글루코스 이동을 저해</li>
+    <li><b>당뇨병</b>(글루코스가 세포 안으로 못 들어가고 혈액에 남음): <b>1형</b>=인슐린 생성 X / <b>2형</b>=인슐린은 있으나 세포가 못 읽음</li>
+  </ul>
+  <h4>1차 능동 수송 (primary active transport)</h4>
+  <ul class="pt">
+    <li>농도 낮은 쪽 → 높은 쪽으로 능동 이동 (<b>ATP 직접 사용</b>) · ex) <b>Na⁺-K⁺ 펌프</b></li>
+    <li>※ 강심제: Na⁺-K⁺ 펌프를 선택적으로 저해 → 심장 기능 강화</li>
+  </ul>
+  <figure>
+    <svg viewBox="0 0 720 260" role="img" aria-label="나트륨 칼륨 펌프 모식도">
+      <style>.lb{font:600 14px Pretendard,sans-serif}.sm{font:500 12.5px Pretendard,sans-serif}</style>
+      <rect x="0" y="0" width="720" height="95" fill="#eaf4ee"/>
+      <rect x="0" y="155" width="720" height="105" fill="#fbf4e6"/>
+      <text x="14" y="24" class="lb" fill="#123d26">세포 밖 (세포외액)  Na⁺ 142 · K⁺ 4 mmol/L</text>
+      <text x="14" y="248" class="lb" fill="#7a5a12">세포 안 (세포질)  Na⁺ 10 · K⁺ 160 mmol/L</text>
+      <rect x="0" y="95" width="720" height="60" fill="#d9e6dd"/>
+      <g fill="#b9cfc0">
+        <circle cx="30" cy="104" r="7"/><circle cx="50" cy="104" r="7"/><circle cx="70" cy="104" r="7"/><circle cx="90" cy="104" r="7"/><circle cx="110" cy="104" r="7"/><circle cx="130" cy="104" r="7"/><circle cx="150" cy="104" r="7"/><circle cx="170" cy="104" r="7"/><circle cx="190" cy="104" r="7"/><circle cx="210" cy="104" r="7"/><circle cx="230" cy="104" r="7"/>
+        <circle cx="30" cy="146" r="7"/><circle cx="50" cy="146" r="7"/><circle cx="70" cy="146" r="7"/><circle cx="90" cy="146" r="7"/><circle cx="110" cy="146" r="7"/><circle cx="130" cy="146" r="7"/><circle cx="150" cy="146" r="7"/><circle cx="170" cy="146" r="7"/><circle cx="190" cy="146" r="7"/><circle cx="210" cy="146" r="7"/><circle cx="230" cy="146" r="7"/>
+        <circle cx="490" cy="104" r="7"/><circle cx="510" cy="104" r="7"/><circle cx="530" cy="104" r="7"/><circle cx="550" cy="104" r="7"/><circle cx="570" cy="104" r="7"/><circle cx="590" cy="104" r="7"/><circle cx="610" cy="104" r="7"/><circle cx="630" cy="104" r="7"/><circle cx="650" cy="104" r="7"/><circle cx="670" cy="104" r="7"/><circle cx="690" cy="104" r="7"/>
+        <circle cx="490" cy="146" r="7"/><circle cx="510" cy="146" r="7"/><circle cx="530" cy="146" r="7"/><circle cx="550" cy="146" r="7"/><circle cx="570" cy="146" r="7"/><circle cx="590" cy="146" r="7"/><circle cx="610" cy="146" r="7"/><circle cx="630" cy="146" r="7"/><circle cx="650" cy="146" r="7"/><circle cx="670" cy="146" r="7"/><circle cx="690" cy="146" r="7"/>
+      </g>
+      <rect x="290" y="78" width="140" height="94" rx="22" fill="#166534"/>
+      <text x="360" y="122" text-anchor="middle" class="lb" fill="#fff">Na⁺-K⁺</text>
+      <text x="360" y="140" text-anchor="middle" class="lb" fill="#fff">ATPase</text>
+      <!-- Na out -->
+      <path d="M318 200 L318 60" stroke="#1d5fbf" stroke-width="3" fill="none" marker-end="url(#ab)"/>
+      <text x="250" y="55" class="lb" fill="#1d5fbf">3 Na⁺ 밖으로</text>
+      <!-- K in -->
+      <path d="M402 55 L402 200" stroke="#b4232a" stroke-width="3" fill="none" marker-end="url(#ar)"/>
+      <text x="410" y="55" class="lb" fill="#b4232a">2 K⁺ 안으로</text>
+      <!-- ATP -->
+      <circle cx="250" cy="212" r="22" fill="#f2c94c"/>
+      <text x="250" y="217" text-anchor="middle" class="lb" fill="#5a4300">ATP</text>
+      <path d="M272 206 Q300 196 312 182" stroke="#8a6d00" stroke-width="2" fill="none" marker-end="url(#ay)"/>
+      <text x="470" y="215" class="sm" fill="#7a5a12">ATP → ADP + Pi (끝 인산 결합의 에너지 사용)</text>
+      <defs>
+        <marker id="ab" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#1d5fbf"/></marker>
+        <marker id="ar" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#b4232a"/></marker>
+        <marker id="ay" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#8a6d00"/></marker>
+      </defs>
+    </svg>
+    <figcaption>Na⁺-K⁺-ATPase: 두 이온 모두 농도 기울기를 거슬러 이동 (교안 Pearson 그림을 단순화해 다시 그림)</figcaption>
+  </figure>
+  <h4>2차 능동 수송 (secondary active transport)</h4>
+  <ul class="pt">
+    <li>1차 능동 수송으로 농도가 극단적으로 변했을 때 급격한 확산이 일어나며 <b>다른 물질까지 함께 확산</b> (ATP 간접 사용)</li>
+    <li>ex) Na⁺-K⁺ 펌프로 Na⁺ 농도가 안&lt;&lt;밖이 되면, Na⁺가 확산되며 글루코스(안&lt;밖)를 끌고 들어옴</li>
+    <li>종류: <b>공동수송</b>(다른 물질이 같은 방향) · <b>역수송</b>(반대 방향)</li>
+  </ul>
+</section>
+
+<section class="topic">
+  <h3>세포의 다양한 "문"</h3>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th class="c">문 없음(공기 등)</th><th class="c">단일 방향</th><th class="c">양방향</th></tr></thead>
+    <tbody>
+      <tr><td><b>문</b></td><td class="c">문이 없음</td><td class="c">다양함</td><td class="c">수동문 + 자동문</td></tr>
+      <tr><td><b>전기화학적 기울기</b></td><td class="c">단순확산 (downhill)</td><td class="c">촉진확산 (downhill)</td><td class="c">능동수송 (uphill)</td></tr>
+    </tbody>
+  </table></div>
+  <h3>물질 이동 예시 (수송 유형별)</h3>
+  <div class="tbl"><table>
+    <thead><tr><th></th><th>단순확산</th><th>촉진확산</th><th>1차 능동수송</th><th>2차 능동수송</th></tr></thead>
+    <tbody>
+      <tr><td><b>통과 경로</b></td><td>이온 채널</td><td>수송 단백질</td><td>펌프 (ATP→ADP)</td><td>공동/역수송체 (Na⁺ 기울기)</td></tr>
+      <tr><td><b>대표 물질</b><br>(방향)</td><td>Na⁺·Cl⁻·Ca²⁺ (외→내)<br>K⁺ (내→외)</td><td>글루코스 (외→내)</td><td>Na⁺·H⁺·Ca²⁺ (내→외)<br>K⁺ (외→내)</td><td>아미노산 (외→내)<br>H⁺·Ca²⁺·탄산수소염 (내→외)</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="pt"><li>※ 빨간 화살표(원 교안) = 농도가 낮은 곳 → 높은 곳으로 이동</li></ul>
+</section>
+
+<section class="topic">
+  <h3>특수 이동</h3>
+  <ul class="pt">
+    <li><b class="g">외포 이동(exocytosis)</b>: 세포막 자체가 부풀어 구체를 만들어 그 안에 물질을 담아 내보냄</li>
+    <li><b class="g">내포 이동(endocytosis)</b>: 구체에 담긴 물질이 세포막에 접해 세포 내부로 들어옴 · ex) 암세포 포획 후 세포 내부로 이동시켜 사멸</li>
+    <li><b class="g">엑소좀(exosome)</b>: 줄기세포 등이 단백질·RNA·DNA·아미노산 등을 외포 이동과 유사하게 내보냄</li>
+  </ul>
+</section>
+
+</div>
+
+</div></body></html>
