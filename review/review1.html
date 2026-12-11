@@ -72,10 +72,10 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;text-align:center}
 .err .tag{display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:var(--warn);padding:2px 10px;border-radius:5px}
 .err ul{padding-left:18px;margin:8px 0 2px}.err li{font-size:14.5px}
 .warn{color:var(--warn);font-weight:700}
-body{font-size:13.5px;line-height:1.5}
+body{font-size:15px;line-height:1.72}
 .wrap{max-width:900px;padding:0 18px 40px}
-table{font-size:11.8px}th,td{padding:3.5px 7px}
-ul.pt{margin:4px 0 8px}ul.pt li{margin:2px 0}
+table{font-size:13.5px}th,td{padding:6px 10px}
+ul.pt{margin:8px 0 12px}ul.pt li{margin:5px 0}
 .rvtop{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;padding:44px 20px 32px}
 .rvtop .kicker{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:3px 12px;border-radius:999px;font-size:12.5px}
 .rvtop h1{font-size:28px;margin:12px 0 6px;font-weight:800}.rvtop p{margin:0;opacity:.92;font-size:14px}
@@ -672,6 +672,31 @@ figure{margin:12px 0}
     <li><b>Henry Molaison</b>: 해마(hippocampus) 손상 → 새로운 일화 기억 형성 불가</li>
     <li><b class="g">Hebb's rule</b>: "Fire together, Wire together" — 동시에 활성화된 뉴런은 연결이 강화 → <b>Cell assembly</b> 형성 → 일부 자극만으로 전체가 활성화되어 기억 재생</li>
   </ul>
+  <figure>
+    <svg viewBox="0 0 720 200" role="img" aria-label="Hebb 규칙과 cell assembly">
+      <style>.ht{font:700 13px Pretendard,sans-serif;fill:#123d26}.hs{font:500 12px Pretendard,sans-serif;fill:#56635b}</style>
+      <defs><marker id="ha" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#15803d"/></marker></defs>
+      <text x="90" y="24" text-anchor="middle" class="ht">① 외부 자극</text>
+      <text x="300" y="24" text-anchor="middle" class="ht">② 반복 → 연결 강화</text>
+      <text x="560" y="24" text-anchor="middle" class="ht">③ 일부 자극 → 전체 재생</text>
+      <g fill="#bbe5c8" stroke="#15803d" stroke-width="1.5">
+        <circle cx="50" cy="90" r="14"/><circle cx="110" cy="70" r="14"/><circle cx="90" cy="140" r="14"/>
+      </g>
+      <g stroke="#9bb35a" stroke-width="1.2"><line x1="50" y1="90" x2="110" y2="70"/><line x1="50" y1="90" x2="90" y2="140"/></g>
+      <g fill="#7cc795" stroke="#166534" stroke-width="2">
+        <circle cx="260" cy="90" r="14"/><circle cx="330" cy="70" r="14"/><circle cx="300" cy="150" r="14"/><circle cx="360" cy="130" r="14"/>
+      </g>
+      <g stroke="#166534" stroke-width="3"><line x1="260" y1="90" x2="330" y2="70"/><line x1="260" y1="90" x2="300" y2="150"/><line x1="330" y1="70" x2="360" y2="130"/><line x1="300" y1="150" x2="360" y2="130"/></g>
+      <text x="310" y="185" text-anchor="middle" class="hs">Cell assembly (세포 집단)</text>
+      <g fill="#166534" stroke="#123d26" stroke-width="2">
+        <circle cx="520" cy="90" r="14"/><circle cx="590" cy="70" r="14"/><circle cx="560" cy="150" r="14"/><circle cx="620" cy="130" r="14"/>
+      </g>
+      <g stroke="#123d26" stroke-width="3"><line x1="520" y1="90" x2="590" y2="70"/><line x1="520" y1="90" x2="560" y2="150"/><line x1="590" y1="70" x2="620" y2="130"/><line x1="560" y1="150" x2="620" y2="130"/></g>
+      <path d="M470 90 L516 90" stroke="#b4232a" stroke-width="3" marker-end="url(#ha)" fill="none"/>
+      <text x="470" y="80" text-anchor="middle" class="hs" style="fill:#b4232a">일부 자극</text>
+    </svg>
+    <figcaption>Hebb 규칙: 함께 발화한 뉴런이 연결되어 cell assembly를 형성 → 일부 단서로 전체 기억 재생</figcaption>
+  </figure>
   <h4>잠과 기억 공고화</h4>
   <ul class="pt">
     <li><b>REM 수면</b>: 눈동자가 빠르게 움직임, 뉴런 재활성화로 연결 강화 → <b>단기기억 → 장기기억</b> 공고화 · 공고화할 정보를 선별</li>
@@ -787,52 +812,119 @@ figure{margin:12px 0}
 </section>
 
 </div>
-<div class="rvwk" id="w10"><b>10주차</b><span class="t">나노입자·생체재료와 약물전달 (우리 교안 기반 압축)</span></div>
+<div class="rvwk" id="w10"><b>10주차</b><span class="t">나노입자·생체재료와 약물전달</span></div>
 <div class="rvbody">
 
-<div class="part"><div class="part-head"><span class="no">10주차</span><h2>약물전달시스템·나노의약·조직공학</h2></div></div>
+<div class="part"><div class="part-head"><span class="no">10주차-1</span><h2>약물전달시스템과 나노의약품</h2></div></div>
 
 <section class="topic">
-  <h3>약물전달시스템(DDS)과 나노의약</h3>
+  <h3>약동학(ADME)과 투여 경로</h3>
   <ul class="pt">
-    <li><b class="g">DDS(Drug Delivery System)</b>: 약물을 <b>표적 부위</b>에 적절한 농도·시간으로 전달해 효과↑·부작용↓</li>
-    <li><b class="g">나노의약(Nanomedicine)</b>: 나노(Nanos='난쟁이') 크기 입자 활용 — 약물 <b>캡슐화(encapsulation)</b>로 보호·전달</li>
-    <li><b class="g">EPR 효과</b>(Enhanced Permeability and Retention): 종양 혈관의 투과성↑·배출↓ → 나노입자가 종양에 <b>수동 축적</b></li>
+    <li><b class="g">약동학(pharmacokinetics)</b> = "몸이 약에게 하는 일" — <b>흡수·분포·대사·배설(ADME)</b> (대사+배설 = 제거 Elimination) · 짝 개념 <b>약력학</b> = "약이 몸에게 하는 일"(수용체 결합·반응)</li>
+    <li><b class="g">초회 통과 효과(first-pass effect)</b>: 먹는 약은 장 흡수 후 전신 순환 전 <b>간</b>을 먼저 지나며 상당량 대사·소실 · 정맥주사는 흡수 단계가 없어 손실 없음 → 경구 vs 주사 용량 차이의 이유</li>
+  </ul>
+  <h3>약물 방출 방식과 혈중 농도</h3>
+  <ul class="pt">
+    <li>일반 제형: 혈중 농도가 올랐다 떨어지기를 반복 — <b>최소 유효 농도</b> 미만=효과↓ / <b>최대 허용 농도</b> 초과=부작용</li>
+    <li><b class="g">조절 방출(SR·ER·CR)</b>: 일정 속도로 방출, 치료 범위를 안정 유지 → 복용 횟수↓ · 니코틴 패치·피임 이식제처럼 수일~수년 방출도 · 서방정을 쪼개/씹으면 한꺼번에 방출되어 위험</li>
   </ul>
 </section>
 
 <section class="topic">
-  <h3>조직공학과 생체재료</h3>
+  <h3>'나노'란 무엇인가</h3>
+  <ul class="pt">
+    <li>나노(nano) = 그리스어 '난쟁이(nanos)' · <b>1 nm = 10⁻⁹ m</b>(머리카락 굵기의 ~10만분의 1)</li>
+    <li>비유: 나노 분자를 10⁸배 키우면 사과, 사과를 다시 10⁸배 키우면 지구 → 나노:사과 ≈ 사과:지구</li>
+    <li>흔히 <b>1~100 nm</b>를 나노 크기 — 바이러스·단백질과 비슷해 <b>세포와 직접 상호작용</b>에 유리</li>
+    <li>같은 물질도 나노 크기가 되면 <b>표면적↑</b> → 녹는 정도·반응성·광학 성질 변화 (금 나노입자는 크기에 따라 붉은색~보라색)</li>
+  </ul>
+  <div class="key"><span class="label">나노의약품의 특징</span>
+    <b>표적화(Targeting)</b> — 원하는 조직에 선택 전달 · <b>반응성(Responsiveness)</b> — pH·온도 등 환경에 반응해 약물 방출 · <b>EPR 효과</b>(Enhanced Permeability and Retention): 종양 혈관의 투과성↑·배출↓로 나노입자가 종양에 <b>수동 축적</b></div>
+  <div class="tbl"><table>
+    <thead><tr><th>실제 나노의약품</th><th>내용</th></tr></thead>
+    <tbody>
+      <tr><td><b>Doxil</b></td><td>리포좀에 독소루비신(항암제) 탑재 (약 80~90 nm)</td></tr>
+      <tr><td><b>Abraxane</b></td><td>알부민 결합 파클리탁셀</td></tr>
+      <tr><td><b>Genexol-PM</b></td><td>고분자 미셀 항암제(국내)</td></tr>
+      <tr><td><b>AmBisome</b></td><td>리포좀 항진균제</td></tr>
+    </tbody>
+  </table></div>
+  <ul class="pt"><li>코로나 mRNA 백신의 <b>LNP(지질나노입자, ~100 nm)</b>도 대표적 나노 전달체 (9주차 LNP 참고)</li></ul>
+</section>
+
+<div class="part"><div class="part-head"><span class="no">10주차-2</span><h2>조직공학과 생체재료</h2></div></div>
+
+<section class="topic">
+  <h3>조직공학과 재생의학</h3>
+  <ul class="pt"><li>장기이식의 한계(공여 부족·면역거부)를 넘어 <b>손상 조직·장기를 재생</b>하려는 분야</li></ul>
   <div class="key"><span class="label">조직공학 3요소 (Triad)</span>
-    <b>① 세포(Cells)</b> + <b>② 지지체(Scaffold)</b>(세포가 자랄 3차원 틀) + <b>③ 신호/성장인자(Signals)</b></div>
+    <b>① 세포(Cells)</b> + <b>② 지지체(Scaffold)</b>: 세포가 자랄 3차원 틀 + <b>③ 생체활성 신호(Signals / 성장인자)</b></div>
   <div class="tbl"><table>
     <thead><tr><th>생체재료 요건</th><th>의미</th></tr></thead>
     <tbody>
       <tr><td><b>생체적합성</b>(Biocompatibility)</td><td>이식 시 독성·과도한 면역반응을 일으키지 않음</td></tr>
-      <tr><td><b>생분해성</b>(Biodegradability)</td><td>역할 후 몸에서 분해·흡수되어 제거될 수 있음</td></tr>
+      <tr><td><b>생분해성</b>(Biodegradability)</td><td>역할 후 몸에서 분해·흡수되어 제거됨</td></tr>
     </tbody>
   </table></div>
+  <ul class="pt"><li>생체재료 적용: <b>피부</b>(화상 치료), <b>뼈·고정 장치·인공 렌즈·심장 판막</b> 등</li></ul>
 </section>
 
 </div>
 
-<div class="rvwk" id="w11"><b>11주차</b><span class="t">인공장기 (우리 교안 기반 압축)</span></div>
+<div class="rvwk" id="w11"><b>11주차</b><span class="t">인공장기</span></div>
 <div class="rvbody">
 
-<div class="part"><div class="part-head"><span class="no">11주차</span><h2>인공장기</h2></div></div>
+<div class="part"><div class="part-head"><span class="no">11주차-1</span><h2>인공장기와 장기이식의 역사</h2></div></div>
 
 <section class="topic">
-  <h3>인공장기의 종류</h3>
+  <h3>인공장기의 종류와 필요성</h3>
   <div class="tbl"><table>
     <thead><tr><th>구분</th><th>내용</th></tr></thead>
     <tbody>
-      <tr><td><b>기계적 인공장기</b><br>(Artificial Organ)</td><td>기계·전자 장치로 장기 기능을 대체 (ex. 인공심장·투석기)</td></tr>
-      <tr><td><b>생체인공장기</b><br>(Bioartificial Organ)</td><td>살아있는 <b>세포</b>와 재료를 결합해 장기 기능을 재현</td></tr>
+      <tr><td><b>장기</b></td><td>세포→조직→<b>기관(장기)</b>→기관계→개체 중 조직 바로 위 단계</td></tr>
+      <tr><td><b>기계적 인공장기</b></td><td>기계·전자로 기능 대체 (인공심장·투석기)</td></tr>
+      <tr><td><b>바이오 인공장기</b></td><td>살아있는 <b>세포</b>+재료로 기능 재현</td></tr>
     </tbody>
   </table></div>
   <ul class="pt">
-    <li>장기 기증은 <b>대기자 ≫ 기증자</b>로 공급 부족 → 인공장기·조직공학·줄기세포가 대안</li>
-    <li>이식의 핵심 과제: <b>면역 거부</b> 극복 (환자 자신의 세포/iPSC 활용 시 완화)</li>
+    <li>기증 장기 부족: 한국(2016) 대기 30,286명 → 이식 4,684명(<b>16% 미만</b>) · 신장 대기자 최다 · 하루 약 3명이 대기 중 사망</li>
+  </ul>
+</section>
+
+<section class="topic">
+  <h3>이식의 역사와 두 장벽</h3>
+  <div class="tl">
+    <div class="ev"><span class="yr">4C</span>성 코스마스·다미안: 죽은 사람의 다리를 이식했다는 <b>전설</b>(최초의 이식 이야기)</div>
+    <div class="ev"><span class="yr">1905</span>치름: 첫 전층 <b>각막 이식</b> — 각막엔 혈관이 없어 면역거부가 적어 성공</div>
+    <div class="ev"><span class="yr">1912</span>알렉시 카렐: <b>혈관 봉합(삼각봉합법)</b> → 노벨상 (이식의 전제)</div>
+    <div class="ev"><span class="yr">1940~51</span>긴 수술을 버틸 <b>마취제</b>(근이완제·할로테인) 발전</div>
+    <div class="ev"><span class="yr">1959~60s</span>면역억제제: 6-MP → 아자티오프린(로이 칸, 개 신장이식)</div>
+    <div class="ev"><span class="yr">1983</span>장 보렐: <b>사이클로스포린</b> 개발 → 거부반응 예방 혁신</div>
+  </div>
+  <div class="key"><span class="label">두 장벽</span>
+    ① <b>수술 기술</b>(혈관 봉합·마취) ② <b>면역 거부</b>: 남의 장기 표면 <b>MHC(사람=HLA)</b>를 받는 사람 T세포가 '남'으로 인식·공격 · 자가 이식(자기 피부)은 거부 없음</div>
+  <ul class="pt">
+    <li>억제제 기전: 6-MP·아자티오프린=퓨린 합성 차단(림프구 증식 억제) / <b>사이클로스포린</b>=T세포의 칼시뉴린 차단 → IL-2 생성 억제 → <b>T세포 활성화만 선택 억제</b>(효과↑)</li>
+    <li>장기기증: <b>뇌사</b>(장기기증 가능) vs 식물인간(불가) 구분</li>
+  </ul>
+</section>
+
+<div class="part"><div class="part-head"><span class="no">11주차-2</span><h2>인공신장과 세포 프린팅</h2></div></div>
+
+<section class="topic">
+  <h3>인공신장과 투석</h3>
+  <ul class="pt">
+    <li>신장: 노폐물 배설·수분/전해질 균형 · <b>네프론</b>이 기능 단위 · 만성신장병 <b>5단계</b></li>
+    <li><b class="g">투석</b>: 반투막을 사이에 두고 <b>확산</b>으로 노폐물 제거 · <b>중공사막</b>의 한계 → <b>실리콘 나노기공막</b>(반도체 <b>포토리소그래피</b> 공정으로 균일한 기공 제작) → 이식형 인공신장 연구</li>
+  </ul>
+</section>
+
+<section class="topic">
+  <h3>세포 프린팅(바이오프린팅)</h3>
+  <ul class="pt">
+    <li>잉크젯 원리로 <b>세포를 쌓아</b> 조직 제작 · 잉크 조건: 세포 생존 보장·적절한 점도·굳는 성질</li>
+    <li>3차원 구조: <b>하이드로젤</b>에 세포를 섞은 <b>cell-laden</b> 형태, 지지체와 함께 출력</li>
+    <li>한계: ① <b>물질 전달</b>(확산·대류로 영양·산소 공급) ② <b>산소 부족</b> ③ 세포 성장 속도 · 몸속 환경 흉내(기계·전기·전자기 자극)</li>
   </ul>
 </section>
 
@@ -903,6 +995,40 @@ figure{margin:12px 0}
     <li><b>스파이크 백신</b>이 가장 필요: 스파이크 항체는 ACE2 결합 자체를 차단 가능 · SARS-CoV2는 돌연변이 속도가 느려 백신 사용에 유리</li>
     <li>박쥐가 중증에 안 걸리는 이유: 높은 체온으로 복제 느림 + 염증 매개 사이토카인이 적음</li>
   </ul>
+</section>
+
+<section class="topic">
+  <h3>후천적 면역반응의 전개</h3>
+  <ul class="pt">
+    <li><b class="g">항원제시(APC)</b>: 대식세포·수지상세포·B세포가 항원을 잡아 <b>MHC</b> 받침대에 전시 → T세포가 인식</li>
+    <li>T세포 분화: <b>세포독성 T세포</b>(감염 세포 사멸) · <b>도움 T세포</b>(B세포를 직접 돕거나 사이토카인으로 간접 지원)</li>
+    <li>일부 T·B세포는 <b>기억세포</b>로 발달 → 재감염 시 더 빠르게 항체 생성 (백신의 원리)</li>
+  </ul>
+  <figure>
+    <svg viewBox="0 0 720 220" role="img" aria-label="코로나 백신 작용 순서">
+      <style>.ft{font:700 13px Pretendard,sans-serif;fill:#123d26}.fs{font:500 12px Pretendard,sans-serif;fill:#2d3d33}</style>
+      <defs><marker id="fa" markerWidth="9" markerHeight="9" refX="4.5" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#15803d"/></marker></defs>
+      <g>
+        <rect x="14" y="40" width="150" height="56" rx="10" fill="#dcf3e3" stroke="#15803d"/>
+        <text x="89" y="64" text-anchor="middle" class="ft">① 백신 접종</text>
+        <text x="89" y="82" text-anchor="middle" class="fs">RNA를 기름방울(LNP)에</text>
+        <rect x="200" y="40" width="150" height="56" rx="10" fill="#dcf3e3" stroke="#15803d"/>
+        <text x="275" y="64" text-anchor="middle" class="ft">② 세포 진입·발현</text>
+        <text x="275" y="82" text-anchor="middle" class="fs">스파이크 단백질 생성</text>
+        <rect x="386" y="40" width="150" height="56" rx="10" fill="#dcf3e3" stroke="#15803d"/>
+        <text x="461" y="64" text-anchor="middle" class="ft">③ 항원 제시</text>
+        <text x="461" y="82" text-anchor="middle" class="fs">수지상세포가 인식</text>
+        <rect x="560" y="40" width="146" height="56" rx="10" fill="#166534"/>
+        <text x="633" y="64" text-anchor="middle" class="ft" fill="#fff">④ 항체·기억</text>
+        <text x="633" y="82" text-anchor="middle" class="fs" style="fill:#dcf3e3">B·T세포 활성화</text>
+        <line x1="164" y1="68" x2="198" y2="68" stroke="#15803d" stroke-width="2.5" marker-end="url(#fa)"/>
+        <line x1="350" y1="68" x2="384" y2="68" stroke="#15803d" stroke-width="2.5" marker-end="url(#fa)"/>
+        <line x1="536" y1="68" x2="558" y2="68" stroke="#15803d" stroke-width="2.5" marker-end="url(#fa)"/>
+        <text x="360" y="150" text-anchor="middle" class="fs">스파이크 단백질 항체 → 다음 감염 시 ACE2 결합 자체를 차단</text>
+      </g>
+    </svg>
+    <figcaption>mRNA 백신의 작용 순서 (스파이크 단백질을 항원으로 제시)</figcaption>
+  </figure>
   <div class="sup"><span class="tag">심화</span>
     <h5>B세포 혈액암과 BCR-ABL</h5>
     <ul>
@@ -958,6 +1084,26 @@ figure{margin:12px 0}
   <ul class="pt"><li>배반포: <b>영양막세포(trophoblast)</b>→태막 / <b>내세포덩어리(inner cell mass)</b>→태아·줄기세포 추출원</li></ul>
   <div class="key"><span class="label">역분화와 iPSC</span>
     <b>John Gurdon</b> 개구리 핵치환: ① DNA에 모든 유전정보 존재 ② 난자 세포질에 수정란 상태로 되돌리는 무언가 존재 → <b>리프로그래밍</b> 가능성 · <b>Yamanaka</b>가 체세포를 수정란 유사 상태로(iPSC) → <b>면역거부 없음 + 윤리 문제 해결</b></div>
+  <div class="sup"><span class="tag">심화</span>
+    <h5>쥐 배아 줄기세포로 유전자 기능 연구</h5>
+    <ul>
+      <li>갈색 쥐의 배아 줄기세포를 회색 쥐에 주입 → <b>얼룩 쥐(키메라)</b>: 배아 줄기세포가 온전한 개체 발달에 기여</li>
+      <li>갈색 쥐 유전자에 돌연변이를 넣고 주입 → 교배로 멘델 비율에 따라 <b>양쪽 모두 돌연변이</b>인 쥐 탄생 → 그 유전자의 기능을 조사</li>
+    </ul>
+  </div>
+  <div class="sup"><span class="tag">심화</span>
+    <h5>Yamanaka는 어떻게 iPSC를 찾았나</h5>
+    <ul>
+      <li>쥐 피부세포에 "배아 줄기세포처럼 변하면 파란빛을 내도록" 유전자 조작</li>
+      <li>리프로그래밍 후보 유전자들을 각각 다른 바이러스로 주입 → 빛나는 세포를 찾아 <b>핵심 4종 유전자</b>를 선별</li>
+    </ul>
+  </div>
+  <h3>성체 줄기세포와 조직 재생</h3>
+  <ul class="pt">
+    <li>성체 줄기세포: 해당 조직으로만 분화(<b>다분화능</b>) · 이식 시 암 발생·면역거부 적음 / 분리·증식 어려움</li>
+    <li><b class="g">중간엽 줄기세포(MSC)</b>: 뼈·지방·연골·근육으로 분화, 유전자 치료의 전달 매개체로도 활용 · 지방·탯줄에서 비교적 쉽게 분리</li>
+    <li>조직 재생 예: <b>소장 상피</b> — <b>Crypt base</b>의 줄기세포가 위로 올라가며 탈락한 세포를 대체</li>
+  </ul>
 </section>
 
 </div>
