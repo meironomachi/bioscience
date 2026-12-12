@@ -162,7 +162,7 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
 <!-- 주차 선택 (연습) -->
 <section class="part" id="pickView" hidden>
   <div class="exambar">
-    <div><b>모의시험</b><p>여러 단원을 골라, 연습 문제와 겹치지 않는 별도 문제로 시험을 봅니다. 중간 정답 없이 끝에 한 번에 채점합니다.</p></div>
+    <div><b>모의시험</b><p>여러 단원을 골라, 연습 문제와 겹치지 않는 별도 문제로 시험을 봅니다. 답을 바꾸거나 이전 문제로 돌아갈 수 있고, 끝에 한 번에 채점합니다.</p></div>
     <a href="?exam=1">모의시험 보기 →</a>
   </div>
   <div class="part-head"><span class="no">연습</span><h2>주차를 고르세요</h2></div>
@@ -221,9 +221,10 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
     <div class="choices" id="choices"></div>
     <div class="feedback" id="feedback" hidden></div>
     <div class="actions">
-      <span class="keys">키보드: 숫자 1~4 · O/X · Enter 다음</span>
+      <span class="keys">키보드: 숫자 1~4 · O/X · ←/→ 이동 · Enter 다음</span>
       <span>
         <button class="btn ghost" id="quitBtn">그만 풀기</button>
+        <button class="btn ghost" id="prevBtn" hidden>← 이전 문제</button>
         <button class="btn" id="nextBtn" disabled>다음 문제</button>
       </span>
     </div>
@@ -414,7 +415,6 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
 
   function renderQ(){
     var item = pool[idx], q = item.src;
-    answered = false;
     $("progText").textContent = (idx + 1) + " / " + pool.length;
     $("progBar").style.width = (idx / pool.length * 100) + "%";
     $("progScore").textContent = examMode ? "모의시험" : "정답 " + right;
@@ -430,43 +430,74 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
     }).join("");
     Array.prototype.forEach.call(box.children, function(b){ b.onclick = function(){ answer(Number(b.dataset.k)); }; });
     $("feedback").hidden = true;
-    $("nextBtn").disabled = true;
-    $("nextBtn").textContent = idx === pool.length - 1 ? (examMode ? "제출하고 채점" : "결과 보기") : "다음 문제";
+    if (examMode) {
+      // 모의시험: 답 변경·이전 이동 가능, 채점은 마지막에
+      answered = (item.pick != null);
+      if (item.pick != null) box.children[item.pick].classList.add("pick");
+      $("prevBtn").hidden = false;
+      $("prevBtn").disabled = (idx === 0);
+      $("nextBtn").disabled = false; // 건너뛰기 허용
+      $("nextBtn").textContent = idx === pool.length - 1 ? "제출하고 채점" : "다음 문제";
+    } else {
+      answered = false;
+      $("prevBtn").hidden = true;
+      $("nextBtn").disabled = true;
+      $("nextBtn").textContent = idx === pool.length - 1 ? "결과 보기" : "다음 문제";
+    }
     box.children[0].focus({preventScroll:true});
   }
 
   function answer(k){
+    var item = pool[idx];
+    if (examMode) {
+      // 답 기록·변경만, 채점은 제출 시
+      item.pick = k;
+      answered = true;
+      Array.prototype.forEach.call($("choices").children, function(b, j){ b.classList.toggle("pick", j === k); });
+      $("nextBtn").disabled = false;
+      return;
+    }
     if (answered) return;
     answered = true;
-    var item = pool[idx], ok = item.opts[k].ok;
+    var ok = item.opts[k].ok;
     var ansT = item.opts.filter(function(o){ return o.ok; })[0].t;
     if (ok) right++;
     else wrongs.push({src:item.src, wk:item.wk, mine:item.opts[k].t, ans:ansT});
     item.result = {picked:item.opts[k].t, ok:ok, ans:ansT};
-    if (examMode) {
-      Array.prototype.forEach.call($("choices").children, function(b, j){
-        b.disabled = true;
-        if (j === k) b.classList.add("pick");
-      });
-    } else {
-      Array.prototype.forEach.call($("choices").children, function(b, j){
-        b.disabled = true;
-        if (item.opts[j].ok) b.classList.add("right");
-        else if (j === k) b.classList.add("wrong");
-      });
-      var fb = $("feedback");
-      fb.className = "feedback " + (ok ? "ok" : "no");
-      fb.innerHTML = "<b>" + (ok ? "정답" : "오답") + "</b>" + esc(item.src.e);
-      fb.hidden = false;
-      $("progScore").textContent = "정답 " + right;
-    }
+    Array.prototype.forEach.call($("choices").children, function(b, j){
+      b.disabled = true;
+      if (item.opts[j].ok) b.classList.add("right");
+      else if (j === k) b.classList.add("wrong");
+    });
+    var fb = $("feedback");
+    fb.className = "feedback " + (ok ? "ok" : "no");
+    fb.innerHTML = "<b>" + (ok ? "정답" : "오답") + "</b>" + esc(item.src.e);
+    fb.hidden = false;
+    $("progScore").textContent = "정답 " + right;
     $("progBar").style.width = ((idx + 1) / pool.length * 100) + "%";
     $("nextBtn").disabled = false;
     $("nextBtn").focus({preventScroll:true});
   }
 
-  $("nextBtn").onclick = function(){ if (!answered) return; idx++; if (idx < pool.length) renderQ(); else finish(); };
+  $("prevBtn").onclick = function(){ if (idx > 0) { idx--; renderQ(); } };
+  $("nextBtn").onclick = function(){
+    if (examMode) {
+      if (idx < pool.length - 1) { idx++; renderQ(); }
+      else {
+        var un = pool.filter(function(it){ return it.pick == null; }).length;
+        if (un && !confirm("아직 " + un + "문제를 풀지 않았습니다. 그래도 제출하고 채점할까요?")) return;
+        finish();
+      }
+      return;
+    }
+    if (!answered) return;
+    idx++; if (idx < pool.length) renderQ(); else finish();
+  };
   $("quitBtn").onclick = function(){
+    if (examMode) {
+      if (!confirm("그만 풀고 지금까지 선택한 답으로 채점할까요? (고르지 않은 문제는 오답 처리)")) return;
+      finish(); return;
+    }
     if (!confirm("그만 풀고 지금까지 푼 문제로 채점할까요?")) return;
     pool = pool.slice(0, idx + (answered ? 1 : 0));
     if (pool.length) finish(); else history.back();
@@ -475,6 +506,14 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
   document.addEventListener("keydown", function(e){
     if ($("quizView").hidden || e.ctrlKey || e.metaKey || e.altKey) return;
     var item = pool[idx], key = e.key.toLowerCase();
+    if (examMode) {
+      if (item.ox && (key === "o" || key === "x")) { answer(key === "o" ? 0 : 1); e.preventDefault(); }
+      else if (!item.ox && /^[1-4]$/.test(key)) { answer(Number(key) - 1); e.preventDefault(); }
+      else if (key === "arrowleft") { $("prevBtn").click(); e.preventDefault(); }
+      else if (key === "arrowright") { if (idx < pool.length - 1) { idx++; renderQ(); } e.preventDefault(); }
+      else if (key === "enter" && document.activeElement !== $("quitBtn") && document.activeElement !== $("prevBtn")) { $("nextBtn").click(); e.preventDefault(); }
+      return;
+    }
     if (!answered) {
       if (item.ox && (key === "o" || key === "x")) { answer(key === "o" ? 0 : 1); e.preventDefault(); }
       else if (!item.ox && /^[1-4]$/.test(key)) { answer(Number(key) - 1); e.preventDefault(); }
@@ -482,6 +521,20 @@ footer{margin-top:60px;border-top:1px solid var(--line);padding-top:16px;font-si
   });
 
   function finish(){
+    if (examMode) {
+      right = 0; wrongs = [];
+      pool.forEach(function(item){
+        var ansT = item.opts.filter(function(o){ return o.ok; })[0].t;
+        if (item.pick != null) {
+          var ok = item.opts[item.pick].ok;
+          item.result = {picked:item.opts[item.pick].t, ok:ok, ans:ansT};
+          if (ok) right++; else wrongs.push({src:item.src, wk:item.wk, mine:item.opts[item.pick].t, ans:ansT});
+        } else {
+          item.result = {picked:"(미응답)", ok:false, ans:ansT};
+          wrongs.push({src:item.src, wk:item.wk, mine:"(미응답)", ans:ansT});
+        }
+      });
+    }
     var total = pool.length, pct = Math.round(right / total * 100);
     $("scoreBig").innerHTML = right + ' <small>/ ' + total + '</small>';
     $("scoreMsg").textContent = "정답률 " + pct + "% · " + curLabel + " · " + (pct >= 90 ? "아주 잘했어요!" : pct >= 70 ? "좋아요. 틀린 문제를 한 번 더 보세요." : "교안을 다시 읽고 틀린 문제를 풀어 보세요.");
