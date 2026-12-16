@@ -78,7 +78,7 @@ header.hero.exam{background:linear-gradient(135deg,#7c3d12,#b4701f)}
 .review .e{font-size:13.5px;color:var(--muted);margin-top:3px}
 .hidden{display:none}
 </style></head><body>
-<div class="sitebar"><a href="/">← 생명과학의 세계</a><a href="#" id="homeLink">홈</a><span style="color:#9aa8a0;font-size:11.5px">빌드 2026-12-16 16:27 UTC</span></div>
+<div class="sitebar"><a href="/">← 생명과학의 세계</a><a href="#" id="homeLink">홈</a><span style="color:#9aa8a0;font-size:11.5px">빌드 2026-12-16 16:31 UTC</span></div>
 
 <!-- 홈 -->
 <section id="home">
@@ -134,10 +134,29 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
  var $=function(id){return document.getElementById(id);};
  var esc=function(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;};
  var LS='gichul565_scores_v1';
- function loadScores(){try{return JSON.parse(localStorage.getItem(LS)||'{}');}catch(e){return {};}}
+ function num(x){ return typeof x==='number' && !isNaN(x); }
+ function loadScores(){
+   var s; try{ s=JSON.parse(localStorage.getItem(LS)||'{}'); }catch(e){ s={}; }
+   if(!s||typeof s!=='object') s={};
+   // 마이그레이션: 주차 레코드를 {c,t}로 통일(옛 {best,last,n} 또는 손상 null 복구)
+   var changed=false;
+   Object.keys(s).forEach(function(k){
+     if(!/^\d+$/.test(k)) return;            // 주차 키(2~15)만
+     var r=s[k];
+     if(!r||typeof r!=='object'){ delete s[k]; changed=true; return; }
+     if(num(r.c)&&num(r.t)&&r.t>0) return;    // 이미 정상
+     if(num(r.last)){                         // 옛/손상 → last와 n으로 추정 복원
+       var t=(num(r.n)&&r.n>0?r.n:1)*10;
+       s[k]={c:Math.max(0,Math.min(t,Math.round(r.last/100*t))), t:t};
+       changed=true;
+     } else { delete s[k]; changed=true; }
+   });
+   if(changed){ try{localStorage.setItem(LS,JSON.stringify(s));}catch(e){} }
+   return s;
+ }
  function saveScores(s){try{localStorage.setItem(LS,JSON.stringify(s));}catch(e){}}
- function accWeek(s,wk,ok){ if(wk==null||wk==='전범위')return; var r=s[wk]; if(!r||typeof r.t!=='number')r={c:0,t:0}; r.t++; if(ok)r.c++; s[wk]=r; }
- function wkPct(r){ if(!r)return null; if(typeof r.t==='number'&&r.t) return Math.round(r.c/r.t*100); if(typeof r.last==='number') return r.last; return null; }
+ function accWeek(s,wk,ok){ if(wk==null||wk==='전범위')return; var r=s[wk]; if(!r||!num(r.c)||!num(r.t)){ r={c:0,t:0}; } r.t++; if(ok)r.c++; s[wk]=r; }
+ function wkPct(r){ if(!r)return null; if(num(r.t)&&r.t>0&&num(r.c)) return Math.round(r.c/r.t*100); if(num(r.last)) return r.last; return null; }
  function markDone(s,key){ s._done=s._done||{}; s._done[key]=1; }
  function isDone(s,key){ return !!(s._done && s._done[key]); }
  function chunk(a,n){var r=[];for(var i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r;}
