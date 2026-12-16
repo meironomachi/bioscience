@@ -33,6 +33,8 @@ header.hero.exam{background:linear-gradient(135deg,#7c3d12,#b4701f)}
 .btn.solid{background:var(--g600);color:#fff}
 .btn.ex{border-color:var(--ex);color:var(--ex)}.btn.ex.solid{background:var(--ex);color:#fff}
 .btn.sm{padding:4px 9px;font-size:12.5px}
+.btn.done{background:var(--g100);border-color:var(--g500);color:var(--g800)}
+.btn.done::after{content:" ✓";font-weight:800}
 .btn.wide{width:100%;padding:11px;font-size:15px}
 .btn:disabled{opacity:.45;cursor:default}
 .row{display:flex;gap:8px;flex-wrap:wrap}
@@ -134,8 +136,10 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
  var LS='gichul565_scores_v1';
  function loadScores(){try{return JSON.parse(localStorage.getItem(LS)||'{}');}catch(e){return {};}}
  function saveScores(s){try{localStorage.setItem(LS,JSON.stringify(s));}catch(e){}}
- function accWeek(s,wk,ok){ if(wk==null||wk==='전범위')return; var r=s[wk]||{c:0,t:0}; r.t++; if(ok)r.c++; s[wk]=r; }
- function wkPct(r){ return (r&&r.t)? Math.round(r.c/r.t*100):null; }
+ function accWeek(s,wk,ok){ if(wk==null||wk==='전범위')return; var r=s[wk]; if(!r||typeof r.t!=='number')r={c:0,t:0}; r.t++; if(ok)r.c++; s[wk]=r; }
+ function wkPct(r){ if(!r)return null; if(typeof r.t==='number'&&r.t) return Math.round(r.c/r.t*100); if(typeof r.last==='number') return r.last; return null; }
+ function markDone(s,key){ s._done=s._done||{}; s._done[key]=1; }
+ function isDone(s,key){ return !!(s._done && s._done[key]); }
  function chunk(a,n){var r=[];for(var i=0;i<a.length;i+=n)r.push(a.slice(i,i+n));return r;}
  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
  function cls(pct){return pct<60?'lo':pct<80?'mid':'hi';}
@@ -152,22 +156,23 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
    $('dash').innerHTML=dh;
    var done=B.p1.filter(function(w){return wkPct(s[w.wk])!=null;});
    var weak=done.filter(function(w){return wkPct(s[w.wk])<70;}).map(function(w){return w.wk+'주차';});
-   var tc=0,tt=0; B.p1.forEach(function(w){var r=s[w.wk]; if(r){tc+=r.c;tt+=r.t;}});
+   var tc=0,tt=0; B.p1.forEach(function(w){var r=s[w.wk]; if(r&&r.t){tc+=r.c;tt+=r.t;}});
    var avg=tt?Math.round(tc/tt*100):0;
    $('dhint').innerHTML = done.length? ('누적 정답률 '+avg+'% · '+(weak.length?('<b style="color:var(--bad)">보강 추천: '+weak.join(', ')+'</b>'):'약한 주차 없음, 좋아요!')+' <span style="color:var(--muted)">· 모의고사 문제도 해당 주차에 반영됩니다</span>') : '아직 기록이 없어요. 한 세트 풀면 여기에 주차별 정답률이 쌓입니다. (모의고사 문제도 반영)';
    var wh='';
    B.p1.forEach(function(w){
      var p=wkPct(s[w.wk]), pc=(p!=null)?('<span class="pct '+cls(p)+'">'+p+'%</span>'):'<span class="pct" style="color:#c6cfc9">–</span>';
-     var nsets=Math.ceil(w.qs.length/10), sb='';
-     for(var i=0;i<nsets;i++) sb+='<button class="btn sm" data-wk="'+w.wk+'" data-set="'+i+'">SET'+(i+1)+'</button>';
-     sb+='<button class="btn sm solid" data-wk="'+w.wk+'" data-set="all">전체 '+w.qs.length+'</button>';
+     var nsets=Math.ceil(w.qs.length/10), sb='', alldone=true;
+     for(var i=0;i<nsets;i++){ var dn=isDone(s,w.wk+'-'+i); if(!dn)alldone=false; sb+='<button class="btn sm'+(dn?' done':'')+'" data-wk="'+w.wk+'" data-set="'+i+'">SET'+(i+1)+'</button>'; }
+     sb+='<button class="btn sm '+(alldone?'done':'solid')+'" data-wk="'+w.wk+'" data-set="all">전체 '+w.qs.length+'</button>';
      wh+='<div class="wkrow"><span class="wn">'+w.wk+'주차</span><span class="wt">'+esc(w.title)+'</span>'+pc+'<span class="row">'+sb+'</span></div>';
    });
    $('wklist').innerHTML=wh;
    var mh='';
    B.p2.forEach(function(st){
      var r=s['m'+st.set], pc=(r&&r.last!=null)?('<span class="pct '+cls(r.last)+'">'+r.last+'%</span>'):'<span class="pct" style="color:#c6cfc9">–</span>';
-     mh+='<div class="wkrow"><span class="wn">SET '+st.set+'</span><span class="wt">전범위 모의고사 · 35문</span>'+pc+'<span class="row"><button class="btn ex solid sm" data-mock="'+st.set+'">풀기</button></span></div>';
+     var mdn=isDone(s,'m'+st.set);
+     mh+='<div class="wkrow"><span class="wn">SET '+st.set+'</span><span class="wt">전범위 모의고사 · 35문</span>'+pc+'<span class="row"><button class="btn sm '+(mdn?'done':'ex solid')+'" data-mock="'+st.set+'">'+(mdn?'다시':'풀기')+'</button></span></div>';
    });
    $('mocklist').innerHTML=mh;
    show('home');
@@ -190,12 +195,13 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
  function startWeek(wk,set){
    var w=weekObj(wk); var sets=chunk(w.qs,10);
    var qs = set==='all'? w.qs.slice() : sets[+set];
-   var label = wk+'주차 · '+(set==='all'?'전체 30문':'SET '+(+set+1));
-   start(qs.map(function(q){return{src:q,wk:wk};}), 'practice', label, wk, w.title);
+   var label = wk+'주차 · '+(set==='all'?('전체 '+w.qs.length+'문'):'SET '+(+set+1));
+   var setKey = set==='all'? ('all-'+wk) : (wk+'-'+set);
+   start(qs.map(function(q){return{src:q,wk:wk};}), 'practice', label, wk, w.title, setKey);
  }
  function startMock(mk){
    var st=B.p2.filter(function(s){return s.set===mk;})[0];
-   start(st.qs.map(function(q){return{src:q,wk:q.wk};}), 'exam', '모의고사 SET '+mk, 'm'+mk, '전범위 모의고사');
+   start(st.qs.map(function(q){return{src:q,wk:q.wk};}), 'exam', '모의고사 SET '+mk, 'm'+mk, '전범위 모의고사', 'm'+mk);
  }
  function startWeak(){
    var s=loadScores();
@@ -207,11 +213,11 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
  }
 
  // ---------- 퀴즈 ----------
- var queue,idx,mode,label,trackKey,subTitle,answered;
- function start(list,m,lab,key,sub){
+ var queue,idx,mode,label,trackKey,subTitle,answered,setKeyCur;
+ function start(list,m,lab,key,sub,setKey){
    queue=list.map(function(it){ var q=it.src; var order=shuffle(q.c.map(function(t,i){return i;}));
      return {src:q, wk:it.wk, opts:order.map(function(i){return q.c[i];}), ans:order.indexOf(q.a), pick:null}; });
-   mode=m; label=lab; trackKey=key; subTitle=sub||''; idx=0; answered=false;
+   mode=m; label=lab; trackKey=key; subTitle=sub||''; setKeyCur=setKey||null; idx=0; answered=false;
    $('progBar').parentElement.parentElement.classList.toggle('exam',mode==='exam');
    $('qMeta').classList.toggle('exam',mode==='exam');
    renderQ(); show('quiz');
@@ -287,6 +293,7 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
    queue.forEach(function(it){ var ok=it.pick!=null&&it.pick===it.ans; if(ok)right++; else wrong.push(it); accWeek(s,it.wk,ok); });
    var pct=Math.round(right/total*100);
    if(trackKey && trackKey.charAt(0)==='m'){ var mr=s[trackKey]||{}; mr.last=pct; s[trackKey]=mr; }
+   if(setKeyCur){ if(setKeyCur.indexOf('all-')===0){ var awk=setKeyCur.slice(4), aw=weekObj(awk); var an=Math.ceil(aw.qs.length/10); for(var ai=0;ai<an;ai++)markDone(s,awk+'-'+ai); } else markDone(s,setKeyCur); }
    saveScores(s);
    $('resHero').className='hero'+(mode==='exam'?' exam':'');
    $('resLabel').textContent=label;
