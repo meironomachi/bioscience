@@ -76,6 +76,22 @@ header.hero.exam{background:linear-gradient(135deg,#7c3d12,#b4701f)}
 .review .a{color:var(--g700);font-weight:700}
 .review .mine{color:var(--bad);font-weight:700}
 .review .e{font-size:13.5px;color:var(--muted);margin-top:3px}
+/* 결과창 평점 계산 */
+.gcalc h2{color:var(--ex)}
+.gc-cfg{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13.5px;color:var(--muted);margin:2px 0 14px}
+.gc-cfg input{width:60px;font-family:inherit;font-size:14px;font-weight:700;text-align:center;padding:5px;border:1px solid var(--line);border-radius:7px;background:#fff;color:var(--ink)}
+.gc-sum{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin:4px 0 12px}
+.gc-sum .c{border:1px solid var(--line);border-radius:9px;padding:8px 6px;text-align:center}
+.gc-sum .c .l{font-size:11.5px;color:var(--muted)}
+.gc-sum .c .v{font-size:18px;font-weight:800;margin-top:2px}
+.gc-sum .c.tot{background:var(--ex-bg);border-color:var(--ex)}.gc-sum .c.tot .v{color:var(--ex)}
+.gc-grades{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gc-g{border:1px solid var(--line);border-radius:10px;padding:10px 8px;text-align:center}
+.gc-g .cap{font-size:11px;color:var(--muted);font-weight:700}
+.gc-g .cut{font-size:10.5px;color:var(--muted)}
+.gc-g .gr{font-size:30px;font-weight:800;margin-top:4px}
+.gc-g .gr.hi{color:var(--g700)}.gc-g .gr.mid{color:var(--warn)}.gc-g .gr.lo{color:var(--bad)}
+.gc-note{background:var(--g50);border-left:3px solid var(--warn);border-radius:0 8px 8px 0;padding:8px 11px;font-size:12.5px;color:var(--muted);margin-top:10px}
 .hidden{display:none}
 </style></head><body>
 <div class="sitebar"><a href="/">← 생명과학의 세계</a><a href="#" id="homeLink">홈</a><span style="color:#9aa8a0;font-size:11.5px">빌드 2026-12-17 (인명문제 정리)</span></div>
@@ -122,6 +138,21 @@ header.hero.exam{background:linear-gradient(135deg,#7c3d12,#b4701f)}
 <header class="hero" id="resHero"><span class="k" id="resLabel"></span><h1>결과</h1></header>
 <div class="card"><div class="score" id="scoreBox"></div>
 <div class="row" id="resBtns" style="justify-content:center"></div></div>
+<div class="card gcalc hidden" id="gcalc">
+<h2>📊 예상 평점 (이 점수 기준)</h2>
+<p class="muted" style="margin:-6px 0 8px">이번 35문 모의고사를 기말 시험(35문 × 2점 = 70점)으로 보고, 출석과 합산해 계산합니다.</p>
+<div class="gc-cfg">출석 <input id="gcAtt" type="number" step="0.5" min="0"> / <input id="gcMax" type="number" step="0.5" min="1"> → 환산 <input id="gcScale" type="number" step="1" min="0"> 점</div>
+<div class="gc-sum">
+<div class="c"><div class="l">출석(환산)</div><div class="v" id="gcAttPt">–</div></div>
+<div class="c"><div class="l">시험(×2)</div><div class="v" id="gcEx">–</div></div>
+<div class="c tot"><div class="l">총점 / 100</div><div class="v" id="gcTot">–</div></div>
+</div>
+<div class="gc-grades">
+<div class="gc-g"><div class="cap">커트라인 A</div><div class="cut">95·90·85·80</div><div class="gr" id="gcGA">–</div></div>
+<div class="gc-g"><div class="cap">커트라인 B</div><div class="cut">90·85·80·75</div><div class="gr" id="gcGB">–</div></div>
+</div>
+<div class="gc-note" id="gcNote"></div>
+</div>
 <div class="card review"><h2 id="revTitle">다시 보기</h2><ul id="revList" style="margin:0;padding:0"></ul></div>
 </section>
 
@@ -306,6 +337,24 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
    else if(key==='enter'){ $('nextBtn').click(); e.preventDefault(); }
  });
 
+ var CUTA=[95,90,85,80],CUTB=[90,85,80,75],GL=['A+','A0','B+','B0'],lastRight=0;
+ function gcLoad(){try{return JSON.parse(localStorage.getItem('gradecfg')||'{}');}catch(e){return{};}}
+ function gradeOf(t,cut){for(var i=0;i<cut.length;i++)if(t>=cut[i])return GL[i];return '커트 미만';}
+ function gcCls(g){return (g==='A+'||g==='A0')?'hi':(g==='B+'||g==='B0')?'mid':'lo';}
+ function f2(x){return (Math.round(x*100)/100).toFixed(2);}
+ function renderGradeCalc(right){ if(right!=null)lastRight=right;
+   var att=parseFloat($('gcAtt').value)||0, max=parseFloat($('gcMax').value)||1, scale=parseFloat($('gcScale').value)||0;
+   var attPt=att/max*scale, ex=lastRight*2, tot=attPt+ex, maxTot=attPt+70;
+   $('gcAttPt').textContent=f2(attPt); $('gcEx').textContent=ex; $('gcTot').textContent=f2(tot);
+   var gA=gradeOf(tot,CUTA), gB=gradeOf(tot,CUTB);
+   $('gcGA').textContent=gA; $('gcGA').className='gr '+gcCls(gA);
+   $('gcGB').textContent=gB; $('gcGB').className='gr '+gcCls(gB);
+   var nt=(maxTot<95)?('커트 A에선 만점이어도 최대 '+f2(maxTot)+'점이라 A+ 불가'):('만점 시 '+f2(maxTot)+'점');
+   $('gcNote').textContent='ⓘ 출석 '+att+'/'+max+' → '+f2(attPt)+'점 · 시험 '+lastRight+'×2='+ex+'점 · '+nt;
+   try{localStorage.setItem('gradecfg',JSON.stringify({att:att,max:max,scale:scale}));}catch(e){}
+ }
+ (function(){var g=gcLoad();$('gcAtt').value=(g.att!=null?g.att:43);$('gcMax').value=(g.max!=null?g.max:52);$('gcScale').value=(g.scale!=null?g.scale:30);
+  ['gcAtt','gcMax','gcScale'].forEach(function(id){var el=$(id);if(el)el.addEventListener('input',function(){renderGradeCalc(null);});});})();
  function finish(){
    var total=queue.length, right=0, wrong=[];
    var s=loadScores();
@@ -318,6 +367,7 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
    $('resLabel').textContent=label;
    $('scoreBox').className='score'+(mode==='exam'?' ex':'');
    $('scoreBox').innerHTML='<div class="big">'+right+' <small>/ '+total+'</small></div><div class="muted">정답률 '+pct+'%'+(trackKey?' · 기록 저장됨':'')+'</div>';
+   if(mode==='exam'&&total===35){$('gcalc').classList.remove('hidden');renderGradeCalc(right);}else{$('gcalc').classList.add('hidden');}
    var btns='<button class="btn solid" id="againBtn">다시 풀기</button>';
    if(wrong.length)btns+='<button class="btn" id="wrongBtn">틀린 것만 다시</button>';
    btns+='<button class="btn" id="goHome">홈으로</button>';
