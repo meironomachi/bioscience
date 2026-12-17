@@ -1,0 +1,226 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache">
+<title>생명과학의 세계 · 기출(족보) 풀기</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{--g900:#123d26;--g800:#14532d;--g700:#166534;--g600:#15803d;--g500:#22a05a;--g200:#bbe5c8;--g100:#dcf3e3;--g50:#f2faf4;--ink:#1c2420;--muted:#56635b;--line:#d6e2da;--bad:#b4232a;--bad-bg:#fdecec;--ex:#7c3d12;--ex-bg:#fbf1e7;--gold:#b7791f;--warn:#c2410c}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:860px;padding:0 20px 70px;color:var(--ink);font-family:Pretendard,'Noto Sans KR',sans-serif;font-size:16px;line-height:1.7;word-break:keep-all;background:#fbfdfb}
+.sitebar{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);margin:0 -20px 0;padding:9px 20px;display:flex;justify-content:space-between;align-items:center;font-size:14px}
+.sitebar a{color:var(--g700);text-decoration:none;font-weight:700}
+header.hero{background:linear-gradient(135deg,var(--g800),var(--g600));color:#fff;border-radius:0 0 14px 14px;margin:0 -20px 0;padding:30px 24px 26px}
+header.hero.exam{background:linear-gradient(135deg,#7c3d12,#b4701f)}
+.hero .k{display:inline-block;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);border-radius:99px;padding:3px 12px;font-size:12.5px}
+.hero h1{font-size:25px;margin:11px 0 5px;font-weight:800}
+.hero p{margin:0;opacity:.93;font-size:14px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px 20px;margin:18px 0}
+.card h2{margin:0 0 12px;font-size:17px;color:var(--g800)}
+.dash{display:grid;grid-template-columns:repeat(auto-fill,minmax(88px,1fr));gap:8px}
+.dcell{border:1px solid var(--line);border-radius:9px;padding:9px 6px;text-align:center;background:#fff}
+.dcell .w{font-size:12.5px;color:var(--muted);font-weight:700}
+.dcell .p{font-size:19px;font-weight:800;margin-top:2px}
+.dcell.none .p{color:#c6cfc9;font-size:15px}
+.dcell.lo{background:#fef0ef;border-color:#f3c3bd}.dcell.lo .p{color:var(--bad)}
+.dcell.mid{background:#fff8ec;border-color:#f0dcb0}.dcell.mid .p{color:var(--warn)}
+.dcell.hi{background:var(--g50);border-color:var(--g200)}.dcell.hi .p{color:var(--g700)}
+.dhint{font-size:13px;color:var(--muted);margin-top:10px}
+.wklist{display:flex;flex-direction:column;gap:9px}
+.wkrow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:#fff}
+.wkrow .wn{font-weight:800;color:var(--g700);min-width:48px}
+.wkrow .wt{flex:1;min-width:120px;font-size:14.5px}
+.wkrow .pct{font-size:13px;font-weight:800;min-width:42px;text-align:right}
+.wkrow .pct.lo{color:var(--bad)}.wkrow .pct.mid{color:var(--warn)}.wkrow .pct.hi{color:var(--g700)}
+.btn{font-family:inherit;font-weight:700;cursor:pointer;border-radius:8px;border:1px solid var(--g600);background:#fff;color:var(--g700);padding:6px 12px;font-size:13.5px}
+.btn.solid{background:var(--g600);color:#fff}
+.btn.ex{border-color:var(--ex);color:var(--ex)}.btn.ex.solid{background:var(--ex);color:#fff}
+.btn.sm{padding:4px 9px;font-size:12.5px}
+.btn.done{background:var(--g100);border-color:var(--g500);color:var(--g800)}
+.btn.done::after{content:" ✓";font-weight:800}
+.btn.wide{width:100%;padding:11px;font-size:15px}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.muted{color:var(--muted);font-size:13px}
+/* quiz */
+.progress{display:flex;align-items:center;gap:10px;margin:16px 0 6px;font-size:13px;color:var(--muted)}
+.bar{flex:1;height:8px;background:var(--g100);border-radius:99px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:var(--g600);transition:width .2s}
+.progress.exam .bar i{background:var(--ex)}
+.qcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:4px 0}
+.qmeta{display:flex;gap:7px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:8px}
+.qmeta .wkt{background:var(--g700);color:#fff;border-radius:5px;padding:1px 8px;font-weight:700}
+.qmeta.exam .wkt{background:var(--ex)}
+.qtext{font-size:18px;font-weight:600;margin:0 0 14px;line-height:1.55}
+.choices{display:flex;flex-direction:column;gap:9px}
+.choice{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;background:#fff;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer;font-family:inherit;font-size:15.5px;color:var(--ink)}
+.choice:hover:not(:disabled){border-color:var(--g500);background:var(--g50)}
+.choice .n{flex:none;width:24px;height:24px;border-radius:50%;background:var(--g50);border:1px solid var(--g200);color:var(--g700);font-weight:800;font-size:13px;text-align:center;line-height:23px}
+.choice:disabled{cursor:default}
+.choice.pick{border-color:var(--ex);background:var(--ex-bg)}.choice.pick .n{background:var(--ex);color:#fff;border-color:var(--ex)}
+.choice.right{border-color:var(--g600);background:var(--g50)}.choice.right .n{background:var(--g600);color:#fff;border-color:var(--g600)}
+.choice.wrong{border-color:var(--bad);background:var(--bad-bg)}.choice.wrong .n{background:var(--bad);color:#fff;border-color:var(--bad)}
+.feedback{margin:12px 0 0;padding:11px 15px;border-radius:10px;font-size:14.5px;display:none}
+.feedback.show{display:block}
+.feedback.ok{background:var(--g50);border:1px solid var(--g200)}
+.feedback.no{background:var(--bad-bg);border:1px solid #f0c2bd}
+.feedback b{display:block;margin-bottom:2px}
+.actions{display:flex;justify-content:space-between;align-items:center;margin-top:16px;gap:10px;flex-wrap:wrap}
+.keys{font-size:12px;color:var(--muted)}
+/* result */
+.score{text-align:center;padding:12px 0}
+.score .big{font-size:40px;font-weight:800;color:var(--g700)}
+.score .big small{font-size:20px;color:var(--muted);font-weight:600}
+.score.ex .big{color:var(--ex)}
+.review{margin-top:16px}
+.review li{list-style:none;border:1px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0}
+.review li.ok{border-color:var(--g200);background:var(--g50)}
+.review .q{font-weight:600}
+.review .a{color:var(--g700);font-weight:700}
+.review .mine{color:var(--bad);font-weight:700}
+.review .e{font-size:13.5px;color:var(--muted);margin-top:3px}
+.hidden{display:none}
+</style></style></head><body>
+<div class="sitebar"><a href="/">← 생명과학의 세계</a><span><a href="index.html">족보 보기</a> · <a href="#" id="homeLink">홈</a></span></div>
+
+<section id="home">
+<header class="hero exam"><span class="k">기출 문제 풀기 · 복기 기반 225문</span>
+<h1>생명과학의 세계 · 기출(족보) 풀기</h1>
+<p>24-1 기말 · 24-2 중간/기말 · 25-1 · 25-2 · 26-1 복기 + 자체 예상. 선지가 없던 복기 문항은 4지선다로 구성했습니다.</p></header>
+
+<div class="card"><h2>📊 시험별 정답률</h2>
+<div class="dash" id="dash"></div>
+<div class="dhint" id="dhint">시험(세트)을 풀면 정답률이 기록됩니다. 다시 풀면 누적됩니다.</div>
+<div class="row" style="margin-top:12px"><button class="btn ex solid" id="allBtn">전체 섞어 풀기 (225문)</button><button class="btn ex" id="wrongBtn">틀린 문제 다시 풀기</button><button class="btn sm" id="resetBtn">기록 초기화</button></div>
+</div>
+
+<div class="card"><h2>시험별 문제</h2>
+<p class="muted" style="margin-top:-4px">한 문제씩 풀고 즉시 정답을 확인합니다. 끝나면 점수와 틀린 문제를 모아 보여줍니다.</p>
+<div class="wklist" id="seclist"></div>
+</div>
+</section>
+
+<section id="quiz" class="hidden">
+<div class="progress exam"><span id="progText"></span><div class="bar"><i id="progBar"></i></div><span id="progScore"></span></div>
+<div class="qcard">
+<div class="qmeta exam" id="qMeta"></div>
+<p class="qtext" id="qText"></p>
+<div class="choices" id="choices"></div>
+<div class="feedback" id="feedback"></div>
+<div class="actions">
+<span class="keys">키보드: 1~4 선택 · ←/→ 이동 · Enter 다음</span>
+<span class="row"><button class="btn sm" id="quitBtn">그만</button><button class="btn sm" id="prevBtn" style="display:none">← 이전</button><button class="btn ex solid sm" id="nextBtn" disabled>다음 →</button></span>
+</div></div>
+</section>
+
+<section id="result" class="hidden">
+<header class="hero exam" id="resHero"><span class="k" id="resLabel"></span><h1>결과</h1></header>
+<div class="card"><div class="score ex" id="scoreBox"></div>
+<div class="row" id="resBtns" style="justify-content:center"></div></div>
+<div class="card review"><h2 id="revTitle">틀린 문제 다시 보기</h2><ul id="revList" style="margin:0;padding:0"></ul></div>
+</section>
+
+<script>window.BANK={"sections":[{"id":"s24m","tag":"24-2","title":"24-2 중간고사","sub":"객관식 25문 · 정답 (O) 복기","qs":[{"q":"인플루엔자 A 바이러스의 주요 숙주는?","c":["인간","야생 물새","돼지","닭"],"a":1},{"q":"암세포가 다른 기관으로 이동하는 현상은?","c":["증식","증후","감염","전이"],"a":3},{"q":"RNA 바이러스에 대한 설명으로 옳은 것은?","c":["단백질만 존재","리보솜만 포함","DNA로 유전 정보 저장","RNA로 유전 정보 저장"],"a":3},{"q":"촉진 확산에 대한 설명 중 옳은 것은?","c":["채널 단백질을 통한 수동 이동","단순 확산과 동일","핵 내에서 발생","에너지 사용"],"a":0},{"q":"EMT란?","c":["DNA 복제","백혈구 생성","단백질 합성","상피세포가 중간엽 특성 획득"],"a":3},{"q":"진핵세포에 있는 구조로 옳은 것은?","c":["염색질 없음","핵","세포막","리보솜만 존재"],"a":1},{"q":"세포막에 대한 설명으로 틀린 것은?","c":["세포막은 선택적 투과성","세포막은 물질 투과를 조절","어떤 물질도 세포막을 통과하지 못함","유기 분자 이동 가능"],"a":2},{"q":"이차 능동수송이란?","c":["모두 수동 수송","두 분자가 함께 이동, 하나는 농도기울기 반대","에너지 소모 없는 수송","단순 확산"],"a":1},{"q":"파블로프의 개 실험에서 나타나는 학습 형태는?","c":["조작적 조건화","고전적 조건화","관찰 학습","문제 해결 학습"],"a":1},{"q":"감수분열 결과에 대한 설명은?","c":["4개의 반수체 생성","2개의 세포만 생성","유전자 수 증가","이배체 세포 생성"],"a":0},{"q":"항상성(homeostasis)은?","c":["DNA 복제 과정","환경 변화에 대한 자율 조절","세포 자살 유도","세포 구조 유지"],"a":1},{"q":"뉴라민분해효소(뉴라미니다아제)의 기능은?","c":["백혈구 생산","항체 분해","바이러스 유입 억제","바이러스 방출 촉진"],"a":3},{"q":"비자기(non-self) 인식 방식은?","c":["분자 패턴 인식","리보솜 검사","항체 생성 억제","자가유전자 분석"],"a":0},{"q":"mast cell과 eosinophil의 기능은?","c":["항체 제거","세포 자멸 유도","매개체 분비로 면역 반응 유도","DNA 합성"],"a":2},{"q":"아토피란?","c":["유전적 질환","자가면역 반응","환경 독소 축적","항원 접촉 없이 과민반응 발생"],"a":3},{"q":"사이토카인/케모카인의 역할은?","c":["면역 세포 간 신호 전달","소화 효소 조절","단백질 합성","호르몬 생산"],"a":0},{"q":"화학적 발암물질이 아닌 것은?","c":["다환 방향족 탄화수소","벤젠","담배","방사선"],"a":3},{"q":"항원의 정의는?","c":["항체 형성을 유도하는 물질","단백질 분해효소","혈액 응고 인자","유전 물질"],"a":0},{"q":"B세포의 기능은?","c":["호르몬 분비","세포막 생성","바이러스 탐지","항체 생산"],"a":3},{"q":"감염 대응 시 면역계의 초기 반응은?","c":["백혈구 파괴","T세포 억제","사이토카인 방출","항체 억제"],"a":2},{"q":"mRNA의 기능은?","c":["단백질을 직접 생성","ATP 생성","핵 외로 DNA 전달","DNA 정보를 리보솜으로 전달"],"a":3},{"q":"전이는 무엇인가?","c":["면역 반응 유도","세포 수축","암세포의 다른 부위로 이동 및 정착","종양 내 증식"],"a":2},{"q":"세포막에 대한 설명으로 옳은 것은?","c":["비투과성","이온만 투과","자유확산만 허용","선택적 투과"],"a":3},{"q":"감정 중 사회적 감정에 해당하는 것은?","c":["기쁨","수면욕","분노","죄책감"],"a":3},{"q":"Claude Bernard가 제안한 개념은? (내부 환경의 항상성)","c":["자연선택","항원-항체 반응","삼투압 평형","항상성(내부 환경의 일정성)"],"a":3}]},{"id":"s24f","tag":"24-2","title":"24-2 기말고사","sub":"객관식 25문 · 정답 (O) 복기","qs":[{"q":"시각 정보를 처리하는 뇌 영역은?","c":["전두엽","후두엽","두정엽","측두엽"],"a":1},{"q":"프리바이오틱스와 관련 없는 것은?","c":["유산균","장내 유익균 증가","대장 기능 향상","섬유질"],"a":0},{"q":"중증 COVID-19 증상이 아닌 것은?","c":["염증 반응","사이토카인 폭풍","혈관투과성 감소","ARDS"],"a":2},{"q":"macrophage(대식세포)의 기능은?","c":["산소 운반","호르몬 분비","림프구 전달","침입자 탐지 및 림프구 전달"],"a":3},{"q":"apoptosis란?","c":["세포의 계획된 자멸","암세포 증식","DNA 복제","염증 반응"],"a":0},{"q":"섬유 부족 시 생기지 않는 현상은?","c":["대장 기능 저하","배변장애","혈당 상승","유익균 증가"],"a":3},{"q":"진핵세포의 특징은?","c":["핵 존재","단백질만 있음","핵막 없음","염색체 없음"],"a":0},{"q":"인터페론의 역할은?","c":["산소 운반","단백질 합성 촉진","항바이러스 단백질","호르몬 분비"],"a":2},{"q":"유전체 전체 정보를 의미하는 용어는?","c":["염색질","핵산","mRNA","게놈"],"a":3},{"q":"기억 심상(engram)이란?","c":["기억의 구조 단위","감정 기억","대뇌피질","단기기억"],"a":0},{"q":"텔로미어의 기능은?","c":["리보솜 이동","세포수명 조절","단백질 분해","항원 인식"],"a":1},{"q":"myokine이란?","c":["뇌 단백질","감각 단백질","항염증 물질","운동 중 분비되는 생리 조절 단백질"],"a":3},{"q":"백신 작용 순서 중 옳은 것은?","c":["바이러스 침입 - 항체 생성 - 접종 - 면역 형성","접종 - B세포 자극 - 항체 생성 - 바이러스 제거","항원 인식 - 백신 제거 - 면역 억제 - 항체 생성","면역 형성 - 감염 - 세포 죽음 - 항원 생성"],"a":1},{"q":"Cas9이 인식하는 RNA는?","c":["가이드 RNA","miRNA","mRNA","tRNA"],"a":0},{"q":"유도만능줄기세포의 특징은?","c":["유전 정보 없음","역분화 과정을 통해 생성","세포 분화 불가","자연 생성됨"],"a":1},{"q":"SARS-CoV2 구성 성분이 아닌 것은?","c":["TMPRSS2 단백질","스파이크 단백질","N 단백질","E 단백질"],"a":0},{"q":"베타차단제의 기능은?","c":["세포 분열 유도","혈압과 심박수 감소","위산 억제","혈당 조절"],"a":1},{"q":"코로나19 예방 원리 중 항원-항체 반응 결과는?","c":["효소 억제","세포 자멸","세포 파괴","바이러스 중화"],"a":3},{"q":"코로나 염증반응 과정 중 (초기 면역반응에) 해당하지 않는 것은?","c":["사이토카인 생성","면역세포 활성화","염증 유도","중화 항체 생성"],"a":3},{"q":"GABA의 역할은?","c":["흥분성 전달물질","억제성 신경전달물질","DNA 합성","구조 단백질"],"a":1},{"q":"기억고정화(consolidation)란?","c":["유전자 복제","호르몬 생성","기억을 장기기억으로 전환","단기기억 유지"],"a":2},{"q":"MCI는 어떤 상태인가?","c":["치매 초기 확정","경도인지장애로 일상생활 가능","정신질환","알츠하이머 확진"],"a":1},{"q":"장내미생물군이란?","c":["소화효소","대장 세균군과 그 유전자","백혈구","위산"],"a":1},{"q":"항원-항체 반응으로 인한 전신 알레르기 반응은?","c":["자가면역","아토피","아나필락시스","습진"],"a":2},{"q":"코로나19 초기 면역 반응 중 틀린 것은?","c":["바이러스 RNA 유출 촉진","염증 반응 유도","면역세포 활성","인터페론 생성"],"a":0}]},{"id":"s241f","tag":"24-1","title":"24-1 기말고사","sub":"50문 · 용어·개념 정의형 · 정답 표기","qs":[{"q":"특정 유전자를 완전히 제거하거나 비활성화하는 것은?","c":["유전자 재조합","유전자 녹인(knock-in)","유전자 녹아웃(knockout)","유전자 녹다운(knockdown)"],"a":2},{"q":"다음 중 다른 것들과 기본 성질이 다른 줄기세포는?","c":["조혈모세포","중간엽줄기세포","유도만능줄기세포(iPSC)","신경줄기세포"],"a":2},{"q":"조직의 만성염증·분해 환경을 유발해 주위 조직·세포를 손상시키고 재생능력을 떨어뜨리는, 노화세포가 분비하는 단백질은?","c":["텔로머레이스","인터페론","성장인자","노화세포분비표현형(SASP)"],"a":3},{"q":"위장관에 존재하는 미생물·세균·바이러스·원생동물·곰팡이와 이들의 집합적 유전 물질의 총체는?","c":["프로바이오틱스","바이러스 외피","프리바이오틱스","장내미생물군(마이크로바이옴)"],"a":3},{"q":"Cas9 엔도뉴클레아제가 결합해 숙주의 상보적 DNA 서열을 인식하는 데 쓰이는 RNA는?","c":["mRNA","tRNA","siRNA","가이드 RNA"],"a":3},{"q":"산업화·도시화의 결과로 생긴 휴먼 마이크로바이옴의 변화는?","c":["종 다양성 증가","변화 없음","유익균 증가","종 다양성 감소"],"a":3},{"q":"SARS-CoV2 mRNA 백신에 대한 설명으로 틀린 것은?","c":["지질나노입자(LNP)로 전달된다","스파이크 단백질을 항원으로 만든다","접종 후 24시간 이내에 면역을 획득한다","수 주에 걸쳐 중화항체가 형성된다"],"a":2},{"q":"\"손상 또는 오류 노화 이론\"에 알맞은 설명은?","c":["노화는 유전자에 의해 정해진 프로그램이다","환경은 노화와 무관하다","노화는 텔로미어 길이로만 결정된다","유전정보가 같아도 노출 환경에 따라 노화 속도가 달라진다"],"a":3},{"q":"대식세포(Macrophage)의 설명은?","c":["항체를 직접 생산한다","모든 조직에 분포, 세균을 소화하고 항원정보를 림프구에 전달","혈액을 응고시킨다","산소를 운반한다"],"a":1},{"q":"telomere(말단소체)의 설명은?","c":["염색체 끝의 반복 DNA, 말단을 보호하는 구조","단백질 합성 장소","세포막 수송 통로","발현을 조절하는 단백질"],"a":0},{"q":"주요 세 가지 식물 2차 대사산물이 아닌 것은?","c":["터펜(terpene)","페놀릭","진세노사이드","알칼로이드"],"a":2},{"q":"페네틸 이소시아네이트(PEITC)의 설명은?","c":["인삼의 사포닌 성분","십자화과 글루코나스투르틴 분해로 생성된 항암 이소티오시아네이트","담배의 알칼로이드","감귤류 플라보노이드"],"a":1},{"q":"SARS-CoV2 감염에 의한 과도한 염증반응 기작 중 틀린 것은?","c":["혈관 투과성 증가","사이토카인 과다 분비","면역세포 과잉 침윤","바이러스 중화작용"],"a":3},{"q":"전두엽(frontal lobe)의 설명은?","c":["대뇌 앞부분, 운동·운동언어중추, 사고·판단 담당","체성감각을 처리","시각 정보를 처리","청각·언어를 인지"],"a":0},{"q":"테니스 선수가 몸을 조화롭게 움직이고 공까지 거리·각도를 조절해 정확히 치는 데 핵심적인 뇌 영역은?","c":["소뇌(cerebellum)","전두엽","해마","연수"],"a":0},{"q":"primary motor cortex에서 muscle까지 motor pathway를 이루는 뇌 구조물 순서는?","c":["Internal capsule–Corona radiata–Pyramid–Cerebral peduncle–Basis pontis","Cerebral peduncle–Pyramid–Corona radiata–Basis pontis–Internal capsule","Pyramid–Basis pontis–Cerebral peduncle–Internal capsule–Corona radiata","Corona radiata–Internal capsule–Cerebral peduncle–Basis pontis–Pyramid"],"a":3},{"q":"stem cell(줄기세포)의 설명은?","c":["핵이 없는 세포","항체를 만드는 세포","분화가 끝나 더 나뉘지 못하는 세포","배아·성체에 존재하며 여러 세포로 분화하는 미분화 세포"],"a":3},{"q":"감마 아미노부티르산(GABA)의 설명은?","c":["중추신경계의 억제성 신경전달물질","흥분성 신경전달물질","항체","호르몬"],"a":0},{"q":"아데노신 3인산(ATP)의 설명은?","c":["단백질 분해효소","유전정보 저장 물질","모든 세포 내에 존재, 가수분해로 에너지를 방출","세포막의 주성분"],"a":2},{"q":"장내미생물이식(FMT)의 설명은?","c":["줄기세포를 장에 이식","유산균 음료를 섭취","정상인의 분변을 이식해 건강한 장내세균을 주입","항생제를 투여"],"a":2},{"q":"\"야마나카 전사인자\"에 맞지 않는 설명은?","c":["Oct3/4","Sox2","Klf4","WRN"],"a":3},{"q":"진핵세포(Eukaryotic cell)의 설명은?","c":["핵막이 없는 세포","리보솜만 있는 세포","핵막으로 둘러싸인 핵을 가지고 DNA가 세포질과 분리된 세포","DNA가 없는 세포"],"a":2},{"q":"신경계 특수 수용체를 차단해 아드레날린 작용을 비활성화하고 심박수·혈압을 낮추는 약물은?","c":["스타틴","항히스타민제","베타차단제","인슐린"],"a":2},{"q":"콜레스테롤(cholesterol)의 설명은?","c":["유전물질","에너지를 저장하는 다당류","단백질 분해효소","뇌·신경·혈액에 많은 스테로이드, 과다 시 동맥경화 유발"],"a":3},{"q":"지질막으로 싸인 직경 20~400nm의 작은 구형 구조체로 세포 내외 물질 이동·전달을 담당하는 것은?","c":["핵","소포(vesicle)","리보솜","미토콘드리아"],"a":1},{"q":"SARS-CoV2 감염에 대응하는 초기 면역반응으로 틀린 것은?","c":["바이러스 RNA가 세포질로 빠져나오는 경로를 촉진한다","NK세포가 활성화된다","인터페론을 분비한다","TLR이 바이러스를 인식한다"],"a":0},{"q":"시각 정보가 처리되어 what/where pathway가 시작되는 뇌 영역은?","c":["측두엽","후두엽(occipital lobe)","전두엽","두정엽"],"a":1},{"q":"식이섬유 섭취가 충분하지 않을 때 생기는 일이 아닌 것은?","c":["배변장애","대장 기능 저하","혈당 상승","유익균 증가"],"a":3},{"q":"예정된 프로그램에 의해 세포가 스스로 죽는 현상은?","c":["유사분열","apoptosis(세포자멸사)","염증반응","괴사(necrosis)"],"a":1},{"q":"백신(코로나19 예방)의 원리를 순서대로 나열하면?","c":["바이러스 침입 → 접종 → 항체 생성 → B세포 자극 → 제거","접종 → B세포 자극 → 중화항체 생성 → 바이러스 침입 → 항체가 제거","B세포 자극 → 접종 → 침입 → 항체 생성 → 제거","접종 → 바이러스 침입 → 제거 → 항체 생성 → B세포 자극"],"a":1},{"q":"중증 Covid-19 질환의 증상이 아닌 것은?","c":["사이토카인 폭풍","급성호흡곤란증후군(ARDS)","혈관투과성 증가","혈관투과성 감소"],"a":3},{"q":"갑상샘 저하증(hypothyroidism)의 설명은?","c":["면역이 과민해지는 병","호르몬 과다로 대사가 항진되는 병","갑상샘 호르몬 부족으로 대사가 저하되는 병","혈당이 급상승하는 병"],"a":2},{"q":"같은 연령대보다 인지·기억이 떨어지나 일상생활은 가능해 아직 치매는 아닌 상태는?","c":["경도인지장애(MCI)","섬망","알츠하이머 치매","파킨슨병"],"a":0},{"q":"세포가 증식할수록 짧아져 세포분열을 멈추게 하는, 염색체 말단의 반복 DNA 서열은?","c":["텔로머레이스","히스톤","센트로미어","텔로미어"],"a":3},{"q":"John Gurdon의 클로닝 실험이 의미하는 바로 옳은 것은?","c":["모든 체세포는 수정란과 동일한 유전정보를 가진다","체세포는 분화 능력이 전혀 없다","체세포마다 유전정보가 다르다","핵은 유전정보를 담지 않는다"],"a":0},{"q":"SARS-CoV2 코로나 바이러스의 구성 요소가 아닌 것은?","c":["TMPRSS2(숙주의 단백질 분해효소)","RNA 유전체","외피 지질막","스파이크 단백질"],"a":0},{"q":"세포막의 액체 무질서 이중층 내에서 자유롭게 떠다니며 클러스터를 이뤄 질서 있는 플랫폼을 형성하기도 하는 단백질·지질 집합체는?","c":["리보솜","핵공","지질 뗏목(lipid raft)","세포벽"],"a":2},{"q":"프리바이오틱스와 관련 없는 것은?","c":["식이섬유","난소화성 성분","유산균","장내 유익균의 먹이"],"a":2},{"q":"생체 활성 분자를 운반해 수용자 세포에 전달하는 세포 유래 막 소포(엑소좀·미세소포·세포사멸체)는?","c":["미토콘드리아","골지체","리보솜","세포외소포(EV)"],"a":3},{"q":"프리바이오틱스(Prebiotics)의 설명은?","c":["항생물질","소화되지 않으나 장내 유익균 성장을 선택적으로 자극하는 성분","소화효소","장에 정착하는 살아있는 유익균"],"a":1},{"q":"하루 최대 8번 양치·물건을 반드시 바로잡는 강박 행동을 보인 53세 전두측두치매 환자의 증상과 관련된 뇌 영역은?","c":["후두엽","소뇌","해마","안와부 전두엽(orbitofrontal cortex)"],"a":3},{"q":"지방 세포(Adipocyte)의 설명은?","c":["신경 신호를 전달하는 세포","항체를 생산하는 세포","산소를 운반하는 세포","에너지를 지방으로 저장·방출하는 세포"],"a":3},{"q":"바이러스 감염 세포에서 생산되어 주변 세포의 항바이러스 방어를 높이는 신호 단백질은?","c":["히스타민","인슐린","인터페론","콜라겐"],"a":2},{"q":"운동 시 근육 세포에서 분비되어 다른 조직·대사에 신호를 전달하는 작은 단백질/분자는?","c":["마이오카인(myokine)","아디포카인","인터페론","케라틴"],"a":0},{"q":"파킨슨병과 그 치료에 관한 설명 중 틀린 것은?","c":["L-DOPA로 증상을 완화한다","떨림·경직이 특징이다","약물·외상·뇌졸중 등 다른 원인으로는 파킨슨 증상이 생길 수 없다","도파민 신경세포 사멸로 발생한다"],"a":2},{"q":"색으로 분류되는 생명공학 분야 중 식물생명공학을 대표하는 것은?","c":["레드 바이오테크놀로지","그린 바이오테크놀로지","블루 바이오테크놀로지","화이트 바이오테크놀로지"],"a":1},{"q":"14-day rule에 대해 알맞지 않은 것은?","c":["세계 모든 국가가 배아 연구를 14일까지 허용한다","국가별로 법·가이드라인이 다르다","초기 배아 연구를 수정 후 14일로 제한한다","원시선 출현 시점이 기준이다"],"a":0},{"q":"인체 내 마이크로바이옴의 여러 서식처 중 가장 중요한 곳은?","c":["구강","대장(large intestine)","피부","소장"],"a":1},{"q":"불균일 전기장에서 유전체 입자가 유도 쌍극자를 띠어 발생하는 힘으로 입자를 이동시키는 방법은?","c":["전기영동","유전영동(dielectrophoresis)","단순확산","삼투"],"a":1},{"q":"세포외액과 세포질을 물리적으로 구분하는 얇은 박막으로, 세포의 가장 기본 구성요소인 것은?","c":["핵막","리보솜","세포벽","지질막(세포막)"],"a":3}]},{"id":"s251f","tag":"25-1","title":"25-1 기말고사","sub":"객관식 35문 · 정답 복기","qs":[{"q":"한타바이러스가 우리나라에서 처음 발견된 동물은?","c":["사향고양이","박쥐","등줄쥐","집쥐"],"a":2},{"q":"파블로프의 개 실험에서 나타나는 학습 형태는?","c":["고전적 조건화","조작적 조건화","시행착오학습","관찰학습"],"a":0},{"q":"바이오테크놀로지 중 식물생명공학의 상징색은?","c":["파랑(블루)","빨강(레드)","노랑(옐로)","녹색(그린)"],"a":3},{"q":"잠의 기능이 아닌 것은?","c":["뇌세포 분화","뇌 노폐물 청소","면역 증진","성장호르몬 분비"],"a":0},{"q":"식물을 이용해 땅의 오염도를 낮추는 방법은?","c":["파이토레미디에이션","바이오레미디에이션(미생물 이용)","담수화","퇴비화"],"a":0},{"q":"유방암 치료 방법으로 제시된 것은?","c":["단식","휴식","민간요법","수술"],"a":3},{"q":"biotechnology의 목적은?","c":["무기 개발","이윤 극대화만을 위함","인간과 환경을 위한 개발","인구 억제"],"a":2},{"q":"인슐린 분비 장소는?","c":["갑상샘","신장","췌장","간"],"a":2},{"q":"언어를 인지하는 뇌 영역은?","c":["측두엽","전두엽","두정엽","후두엽"],"a":0},{"q":"아나필락시스를 유발하는 알레르기 물질은?","c":["산소","음식·꽃가루·곤충 등","포도당","물"],"a":1},{"q":"신경세포의 특징으로 옳지 않은 것은?","c":["시냅스로 신호를 전달한다","축삭·수상돌기를 가진다","전기적 신호를 전달하지 않는다","활동전위를 전달한다"],"a":2},{"q":"체액에 대한 설명으로 옳지 않은 것은?","c":["세포 내·외액으로 나뉜다","물질 운반을 담당한다","체액은 순수한 물이다","전해질을 포함한다"],"a":2},{"q":"DNA가 RNA를 합성하는 과정은?","c":["번역","전사(transcription)","복제","역전사"],"a":1},{"q":"프리바이오틱스의 특징으로 옳지 않은 것은?","c":["유익균의 먹이가 된다","소화되지 않는다","유산균과 관련된다","식이섬유다"],"a":2},{"q":"시각 정보를 처음 인지해 what·where pathway가 시작되는 뇌 영역은?","c":["전두엽","측두엽","후두엽","두정엽"],"a":2},{"q":"PD-1, PD-L1, T세포와 관련된 치료는?","c":["화학요법","방사선치료","면역 치료(면역관문억제)","호르몬치료"],"a":2},{"q":"세포가 증식할수록 짧아져 세포분열을 멈추게 하는 염색체 말단의 반복 DNA는?","c":["센트로미어","텔로미어","텔로머레이스","히스톤"],"a":1},{"q":"농도 차이에 따라 수송체 없이 막을 통과하는 현상은?","c":["능동수송","단순확산","세포내이입","촉진확산"],"a":1},{"q":"동맥경화를 일으키는 원인으로 가장 적절한 것은?","c":["단백질 부족","과도한 수분","지질·콜레스테롤","비타민C"],"a":2},{"q":"바이러스를 세포 내로 들어가게 해주는 물질은?","c":["리보솜","NA(뉴라미니다아제)","HA(헤마글루티닌)","인터페론"],"a":2},{"q":"모든 생명체의 기본 구성요소는?","c":["단백질","원자","DNA","세포"],"a":3},{"q":"인류와 함께 발전했고 소화·대사에 필수적인 것은?","c":["바이러스","미토콘드리아","휴먼 마이크로바이옴","효소"],"a":2},{"q":"특정 유전자를 완전히 제거하거나 비활성화하는 것은?","c":["유전자 녹아웃","유전자 녹다운","유전자 재조합","유전자 녹인"],"a":0},{"q":"CRISPR에서 Cas9을 표적 DNA로 안내하는 RNA는?","c":["tRNA","가이드 RNA","rRNA","mRNA"],"a":1},{"q":"암세포가 영양분이 부족할 때 하는 것은?","c":["휴면","세포자멸","분화","혈관신생(angiogenesis)"],"a":3},{"q":"혐오의 기본 뿌리 감정은?","c":["공포","슬픔","분노","역겨움"],"a":3},{"q":"일관성에 맞지 않는 상황으로 제시된 것은?","c":["늘 성실하던 친구가 여전히 성실하다","일관된 성격을 보인다","꾸준히 운동해 건강해졌다","어릴 적 폭력적이던 아빠가 지금은 온화하다"],"a":3},{"q":"마이크로바이옴 감소·건강 불균형의 원인으로 틀린 것은?","c":["동물성 지방·단백질 섭취","항생제 남용","제왕절개","과도한 위생"],"a":0},{"q":"유도만능줄기세포에 대해 옳지 않은 설명은?","c":["야마나카 인자는 2가지이다","체세포를 역분화시킨다","면역거부가 적다","4개 전사인자를 사용한다"],"a":0},{"q":"암세포가 림프관 등을 통해 다른 기관으로 이동하는 현상은?","c":["분화","전이","염증","증식"],"a":1},{"q":"중증 COVID-19 증상으로 옳지 않은 것은?","c":["사이토카인 폭풍","ARDS","혈관투과성 증가","혈관투과성 감소"],"a":3},{"q":"인간 유전체 전체의 정보를 의미하는 용어는?","c":["핵산","전사체","게놈","염색질"],"a":2},{"q":"대사 과정에서 생기는 반응성이 큰 산소 종은?","c":["활성산소(ROS)","일산화질소","오존","이산화탄소"],"a":0},{"q":"뉴런이 활성화되며 기억을 강화하는 수면 단계는?","c":["비렘(깊은) 수면","REM 수면","각성 상태","전신 마취"],"a":1},{"q":"코로나 바이러스의 주된 감염 경로는?","c":["비말 감염","토양","모기","수혈"],"a":0}]},{"id":"s252","tag":"25-2","title":"25-2 기말 (복기)","sub":"객관식 35문 · 정답 복기 (대부분 24-2·25-1 기출에서 출제)","qs":[{"q":"SARS-CoV2 mRNA 백신에 대한 설명으로 틀린 것은?","c":["수 주에 걸쳐 항체가 형성된다","접종 후 24시간 이내에 면역을 획득한다","LNP로 전달된다","스파이크를 항원으로 제시한다"],"a":1},{"q":"자기 복제능·분화능을 가진 미분화 세포는?","c":["체세포","줄기세포","적혈구","암세포"],"a":1},{"q":"특정 유전자를 완전히 제거하거나 비활성화하는 것은?","c":["유전자 녹인","유전자 녹아웃","유전자 편집","유전자 녹다운"],"a":1},{"q":"가이드 RNA의 기능으로 옳은 것은?","c":["Cas9을 표적 DNA로 데려가는 것","단백질을 합성하는 것","mRNA를 운반하는 것","DNA를 복제하는 것"],"a":0},{"q":"시각 정보가 최초로 처리되고 what·where pathway가 시작되는 뇌 영역은?","c":["두정엽","측두엽","전두엽","후두엽"],"a":3},{"q":"주요 세 가지 식물 2차 대사산물이 아닌 것은?","c":["알칼로이드","터펜","진세노사이드","페놀릭"],"a":2},{"q":"프리바이오틱스에 관한 설명 중 옳지 않은 것은?","c":["프로바이오틱스와 반드시 같이 섭취해야 한다","소화되지 않는다","유익균의 먹이가 된다","식이섬유다"],"a":0},{"q":"(A)에 들어갈 용어 — 염색체 말단의 반복 DNA, 증식할수록 짧아짐.","c":["텔로머레이스","히스톤","텔로미어","센트로미어"],"a":2},{"q":"색으로 표현되는 생명공학 중 식물생명공학을 대표하는 것은?","c":["그린 바이오테크놀로지","블루 바이오테크놀로지","화이트 바이오테크놀로지","레드 바이오테크놀로지"],"a":0},{"q":"잠의 기능으로 틀린 것은?","c":["뇌 노폐물을 청소한다","뇌세포를 분화시킨다","면역을 증진한다","기억을 강화한다"],"a":1},{"q":"뉴런이 활성화되며 기억을 강화하는 것은?","c":["각성","마취","비렘 수면","REM 수면"],"a":3},{"q":"코로나 바이러스의 주된 감염 경로는?","c":["비말 감염","수혈","토양","모기"],"a":0},{"q":"인슐린이 분비되는 장소는?","c":["신장","부신","췌장","간"],"a":2},{"q":"체액에 관한 설명으로 옳지 않은 것은?","c":["세포 내·외로 나뉜다","전해질 농도가 조절된다","세포 외액과 내액의 성분이 같다","물질 운반을 한다"],"a":2},{"q":"면역 체계가 '비자기'·이물질을 구별하는 방법은?","c":["유전자를 직접 읽는다","감염원과 관련된 분자패턴(PAMP)을 탐지한다","모든 세포를 공격한다","무작위로 반응한다"],"a":1},{"q":"생식세포가 분열해 각 염색체 복사본이 하나뿐인 4개의 반수체가 되는 분열은?","c":["체세포분열(유사분열)","출아","감수분열","이분법"],"a":2},{"q":"피가 굳을 때 혈병에서 분리되는 투명한 액체는?","c":["혈장","림프","혈청","혈소판"],"a":2},{"q":"아나필락시스 중 히스타민 방출의 원인은?","c":["비만세포의 폭발적 탈과립화","대식세포 포식","B세포 증식","적혈구 파괴"],"a":0},{"q":"화학 방어 기작이 아닌 것은?","c":["피톤치드","왁스층","알칼로이드","터펜"],"a":1},{"q":"동맥경화를 일으키는 원인으로 가장 적절한 것은?","c":["과도한 수분","지질과 콜레스테롤","단백질 결핍","비타민 과다"],"a":1},{"q":"좌뇌·우뇌 기능으로 틀린 것은?","c":["좌뇌 - 계산","우뇌 - 공간·감정","좌뇌 - 언어","좌뇌 - 집중력"],"a":3},{"q":"대사 과정에서 활성화된 반응성 산소 종은?","c":["오존","활성산소","질소","이산화탄소"],"a":1},{"q":"인류와 함께 발전했고 소화·대사에 필수적인 것은?","c":["바이러스","효소","미토콘드리아","인간 마이크로바이옴"],"a":3},{"q":"자기 복제가 가능하고 무제한 증식이 가능한 성질은?","c":["분화능","노화","휴면","식물의 전능성(totipotency)"],"a":3},{"q":"변온동물과 달리 항온동물이 가진 진화적 이점은?","c":["에너지 소비가 적다","외부 온도에 체온이 따라간다","추운 날씨에서도 생존이 가능하다","겨울잠이 필수다"],"a":2},{"q":"특정 세포를 표적 공격한 뒤 면역 세포를 활성화해 면역 기능을 개선하는 치료는?","c":["면역치료","방사선치료","화학요법","수술"],"a":0},{"q":"다윈이 갈라파고스 관찰로 제시한, 생존·번식에 유리한 특성이 다음 세대로 전달된다는 이론은?","c":["자연선택","격변설","돌연변이설","용불용설"],"a":0},{"q":"눈을 감고도 자기 몸의 움직임을 파악하는 감각은?","c":["고유감각(proprioception)","후각","촉각","시각"],"a":0},{"q":"오른손잡이가 왼쪽 뇌를 다쳤을 때 나타나는 현상으로 옳지 않은 것은?","c":["옷을 입는 능력이 떨어진다","오른쪽이 마비된다","언어 장애(실어증)가 생긴다","계산 능력이 떨어진다"],"a":0},{"q":"유도만능줄기세포의 효과로 옳지 않은 것은?","c":["이식 시 종양 문제가 발생하지 않는다","면역거부가 적다","역분화로 제작한다","환자 맞춤 세포를 만든다"],"a":0},{"q":"범용백신의 특징으로 옳지 않은 것은?","c":["변이에 폭넓게 대응한다","모든 질병을 하나의 백신으로 치료한다","여러 변종을 한 번에 예방한다","보존된 항원을 표적한다"],"a":1},{"q":"건강수명과 관련된 설명으로 옳은 것은?","c":["단순히 오래 사는 것","질병을 앓는 기간","평균 수명과 같은 것","질병 기간이 짧고 건강하게 오래 사는 것"],"a":3},{"q":"Basal Ganglia 손상으로 파킨슨병이 생길 때 문제가 되는, 최근 화제의 물질은?","c":["세로토닌","도파민","아세틸콜린","GABA"],"a":1},{"q":"알츠하이머와 관련된 뇌 부분은?","c":["소뇌","후두엽","해마","연수"],"a":2},{"q":"인플루엔자 바이러스가 숙주세포 침투를 돕는 단백질은?","c":["리보솜","뉴라미니다아제(NA)","인터페론","헤마글루티닌(HA)"],"a":3}]},{"id":"s261","tag":"26-1","title":"26-1 복기본","sub":"35문 · 학생 복기(개념 위주, 선지 일부만 기록)","qs":[{"q":"대량 병렬 염기서열 분석 기술에 대한 설명은?","c":["PCR","NGS(차세대 염기서열분석)","생어 시퀀싱","전기영동"],"a":1},{"q":"종료코돈이 조기에 나타나는 돌연변이 mRNA는?","c":["침묵(사일런트) 변이","미스센스 변이","중복","넌센스 변이"],"a":3},{"q":"유전체에서 한 염기가 다른 단일 유전 염기 차이는?","c":["단일염기다형성(SNP)","전좌","삽입·결실(indel)","중복"],"a":0},{"q":"PD-L1, CTLA-4 등이 작용하는 면역 조절 지점은?","c":["사이토카인","면역관문(immune checkpoint)","보체계","항체가"],"a":1},{"q":"생체가 내부 환경을 일정하게 유지하는 성질은?","c":["삼투압","항원성","항상성","대사율"],"a":2},{"q":"ASO와 siRNA의 구조적 차이는?","c":["단일가닥(ASO) / 이중가닥(siRNA)","둘 다 단일가닥","둘 다 이중가닥","ASO 이중 / siRNA 단일"],"a":0},{"q":"알츠하이머를 유발하는 응집 단백질은?","c":["베타 아밀로이드","콜라겐","알파시누클레인","프리온"],"a":0},{"q":"면역억제제로 개발된 물질은?","c":["사이클로스포린","인슐린","페니실린","아스피린"],"a":0},{"q":"코로나 PCR 검사에 포함되지 않는 것은?","c":["항체","프라이머","dNTP","DNA 중합효소"],"a":0},{"q":"코로나 바이러스의 구성요소가 아닌 것은?","c":["스파이크 단백질","TMPRSS2(단백질 분해효소)","RNA 유전체","외피 지질막"],"a":1},{"q":"코로나 증상으로 틀린 것은?","c":["혈관 투과성 감소","혈관 투과성 증가","사이토카인 폭풍","ARDS"],"a":0},{"q":"리포좀의 구조 설명으로 옳은 것은?","c":["단일층 지질로 구성","친수성 내부, 소수성 꼬리의 인지질 이중층","단백질로만 구성","소수성 내부·친수성 꼬리만"],"a":1},{"q":"암세포가 면역을 피하는 환경적 특성은?","c":["염증 촉진","면역회피(immune evasion)","분화","세포자멸"],"a":1},{"q":"반복 숙달된 운동처럼 몸이 기억하는 기억 유형은?","c":["일화 기억","작업 기억","절차적 기억","의미 기억"],"a":2},{"q":"식물과 동물의 면역 차이로 옳은 것은?","c":["동물만 병원균을 기억하는 능력이 있다","둘 다 기억한다","식물만 면역이 있다","둘 다 기억하지 못한다"],"a":0},{"q":"없던 기억이 만들어지는 오기억(false memory) 관련 설명은?","c":["절대 만들어지지 않는다","기억은 항상 정확하다","수동적으로도 형성될 수 있다","의식적으로만 생긴다"],"a":2},{"q":"NGS의 종류가 아닌 것은?","c":["단백질 시퀀싱","RNA 시퀀싱","엑솜 시퀀싱","전장유전체(WGS) 시퀀싱"],"a":0},{"q":"연골무형성증의 유전 양식은?","c":["반성(X) 유전","미토콘드리아 유전","상염색체 열성 유전","상염색체 우성 유전"],"a":3},{"q":"공기에 닿으면 죽는 미생물은?","c":["광합성세균","호기성균","통성혐기성균","혐기성균"],"a":3},{"q":"세포 밖으로 분비되는 막 소포(EV)는?","c":["세포외소포(EV)","리보솜","핵","리소좀"],"a":0},{"q":"미생물 불균형과 관련된 피부 질환은?","c":["백반증","흑색종","아토피","주근깨"],"a":2},{"q":"근육 떨림 없이 열을 발생시키는 조직은?","c":["갈색지방세포","백색지방세포","간","골격근"],"a":0},{"q":"항상성에 대한 설명으로 옳은 것은?","c":["신장이 고장 나면 몸이 붓는다","항상성은 불변성이다","체온은 항상 변한다","혈당은 조절되지 않는다"],"a":0},{"q":"수동수송이 아닌 것은?","c":["단순확산","Na⁺/K⁺ 펌프","삼투","촉진확산"],"a":1},{"q":"장내 미생물을 망가뜨리는 것이 아닌 것은?","c":["항생제 남용","현미·보리 먹기","가공식품 위주 식사","과도한 위생"],"a":1},{"q":"선천면역과 적응면역의 차이는?","c":["선천면역이 더 느리다","적응면역이 비특이적이다","선천면역은 기억 못 하고 적응면역은 기억한다","둘 다 기억한다"],"a":2},{"q":"조직공학 스캐폴드(지지체)의 특징이 아닌 것은?","c":["다공성 구조","생분해성","강력한 면역원성","생체적합성"],"a":2},{"q":"장기 기증 현황 설명으로 옳은 것은?","c":["대기자가 거의 없다","수요와 공급이 균형을 이룬다","기증자 수가 대기자 수보다 훨씬 적다","기증자가 대기자보다 많다"],"a":2},{"q":"암세포가 다른 부위로 이동·정착하는 현상은?","c":["염증","증식","분화","전이"],"a":3},{"q":"논코딩 RNA의 특징은?","c":["단백질을 코딩하진 않지만 전사·조절을 돕는다","유전정보가 전혀 없다","단백질을 직접 만든다","DNA를 복제한다"],"a":0},{"q":"외부 유전자 삽입 없이 유전자를 고치는 기술은?","c":["교배","유전자 삽입(형질전환)","복제","유전자 교정(gene editing)"],"a":3},{"q":"전이암의 명명 특징은?","c":["원발암 기준으로 '전이성 대장암'처럼 부른다","전혀 새 이름을 붙인다","명명하지 않는다","전이된 장기 기준으로 부른다"],"a":0},{"q":"인체에 무해하나 면역반응을 일으키는 물질은?","c":["알레르겐","사이토카인","병원균","항체"],"a":0},{"q":"뇌에 칩을 심는 기술(BCI)의 설명으로 옳은 것은?","c":["치매 치료에 도움이 될 수 있다","뇌를 손상시키기만 한다","효과가 전혀 없다","기억을 완전히 삭제한다"],"a":0},{"q":"조직공학에서 줄기세포의 장점은?","c":["분화·복제가 잘 된다","면역거부가 심하다","분화 능력이 없다","증식이 안 된다"],"a":0}]},{"id":"sown","tag":"자체","title":"자체 예상문제 — 중간 범위","sub":"교안 2~7주차 기반 · 자체 제작 (실제 기출 아님)","qs":[{"q":"세포가 외부 신호를 받아들여 반응으로 전환하는 과정을 무엇이라 하는가?","c":["세포분열","능동수송","삼투","신호 전달(signal transduction)"],"a":3},{"q":"ATP를 소모해 농도 기울기를 거슬러 물질을 옮기는 수송 방식은?","c":["단순확산","삼투","촉진확산","능동수송"],"a":3},{"q":"세포가 큰 입자를 막으로 감싸 안으로 들여오는 과정은?","c":["외포작용(exocytosis)","내포작용(endocytosis)","확산","능동수송"],"a":1},{"q":"유전적 변이를 만드는 주요 원인 두 가지는?","c":["호흡, 소화","삼투, 확산","돌연변이, 감수분열 중 재조합(교차)","복제, 번역"],"a":2},{"q":"정상 세포가 암세포로 바뀌는 데 관여하는, 세포 성장을 촉진하는 돌연변이 유전자는?","c":["종양억제유전자","종양유전자(oncogene)","하우스키핑 유전자","텔로미어"],"a":1},{"q":"암의 특징(hallmarks) 중 혈관을 새로 만들어 영양을 공급받는 능력은?","c":["세포자멸","혈관신생(angiogenesis)","분화","전이"],"a":1},{"q":"병원체의 침입을 즉각적·비특이적으로 막는 면역은?","c":["적응면역","선천면역","세포성 면역","체액성 면역"],"a":1},{"q":"특정 항원을 기억해 재침입 시 빠르게 반응하는 면역은?","c":["물리적 방어","선천면역","적응(획득)면역","염증반응"],"a":2},{"q":"알레르기 반응에서 히스타민을 분비하는 대표 세포는?","c":["적혈구","T세포","비만세포(mast cell)","혈소판"],"a":2},{"q":"항체를 생산하는 면역세포는?","c":["T세포","B세포(형질세포)","대식세포","NK세포"],"a":1},{"q":"생체가 체온·혈당 등 내부 환경을 일정하게 유지하려는 성질은?","c":["항원성","삼투압","대사","항상성"],"a":3},{"q":"음성 되먹임(negative feedback)의 대표적 예 한 가지는?","c":["혈액 응고 연쇄","모유 분비 반사","출산 시 옥시토신 분비","혈당 조절(인슐린/글루카곤)"],"a":3},{"q":"단기기억이 장기기억으로 전환·안정화되는 과정은?","c":["부호화","망각","인출","기억 고정화(consolidation)"],"a":3},{"q":"알츠하이머와 밀접한, 기억 형성을 담당하는 뇌 영역은?","c":["후두엽","연수","소뇌","해마"],"a":3},{"q":"DNA의 유전정보를 mRNA로 옮겨 적는 과정은?","c":["전사","역전사","번역","복제"],"a":0},{"q":"mRNA의 정보를 바탕으로 리보솜에서 단백질을 만드는 과정은?","c":["복제","번역","전사","스플라이싱"],"a":1},{"q":"바이러스가 자신의 유전정보를 저장하는 물질에 따라 나뉘는 두 종류는?","c":["큰 것, 작은 것","DNA 바이러스, RNA 바이러스","세균, 곰팡이","동물, 식물"],"a":1},{"q":"인플루엔자 바이러스 표면에서 숙주세포 결합을 담당하는 단백질은?","c":["뉴라미니다아제(NA)","스파이크 단백질","헤마글루티닌(HA)","캡시드"],"a":2},{"q":"감수분열 결과 생성되는 세포의 염색체 수와 개수는?","c":["반수체(n) 2개","이배체(2n) 4개","이배체(2n) 2개","반수체(n) 4개"],"a":3},{"q":"면역세포 간 신호를 전달하는 작은 단백질의 총칭은?","c":["항체","효소","호르몬","사이토카인"],"a":3}]}]};</script>
+<script>
+(function(){
+var B=window.BANK, LS='gichul_solve_v1';
+function $(id){return document.getElementById(id);}
+function show(v){['home','quiz','result'].forEach(function(x){$(x).classList.toggle('hidden',x!==v);});window.scrollTo(0,0);}
+function load(){try{return JSON.parse(localStorage.getItem(LS))||{};}catch(e){return{};}}
+function save(s){try{localStorage.setItem(LS,JSON.stringify(s));}catch(e){}}
+function secById(id){return B.sections.filter(function(s){return s.id===id;})[0];}
+function acc(s,id){var r=s[id];return (r&&r.t)?Math.round(r.c/r.t*100):null;}
+function cls(p){return p==null?'none':p<60?'lo':p<80?'mid':'hi';}
+function sh(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+function wrongArr(s){var o=[],W=s._wrong||{};Object.keys(W).forEach(function(k){if(W[k]){var p=k.split('|'),sec=secById(p[0]);if(sec&&sec.qs[+p[1]])o.push({secId:p[0],qi:+p[1]});}});return o;}
+
+function renderHome(){
+  var s=load();
+  var dash=$('dash');dash.innerHTML='';
+  B.sections.forEach(function(sec){var p=acc(s,sec.id);var d=document.createElement('div');d.className='dcell '+cls(p);
+    d.innerHTML='<div class="w">'+sec.tag+'</div><div class="p">'+(p==null?'–':p+'%')+'</div>';dash.appendChild(d);});
+  var list=$('seclist');list.innerHTML='';
+  B.sections.forEach(function(sec){
+    var p=acc(s,sec.id), done=s._done&&s._done[sec.id];
+    var row=document.createElement('div');row.className='wkrow';
+    row.innerHTML='<span class="wn">'+sec.tag+'</span><span class="wt">'+sec.title+' · '+sec.qs.length+'문<br><span class="muted">'+sec.sub+'</span></span><span class="pct '+cls(p)+'">'+(p==null?'–':p+'%')+'</span>';
+    var btn=document.createElement('button');btn.className='btn ex sm'+(done?' done':' solid');btn.textContent=done?'다시':'풀기';
+    btn.onclick=function(){startSection(sec);};
+    row.appendChild(btn);list.appendChild(row);
+  });
+  var w=wrongArr(s);$('wrongBtn').textContent='틀린 문제 다시 풀기 ('+w.length+'문)';$('wrongBtn').disabled=!w.length;
+}
+
+var queue,idx,mode,trackId,label;
+function mk(secId,qi){return {secId:secId,qi:qi,q:secById(secId).qs[qi],pick:null};}
+function startSection(sec){queue=sec.qs.map(function(q,i){return mk(sec.id,i);});mode='section';trackId=sec.id;label=sec.title;begin();}
+function startWrong(){var s=load();var w=wrongArr(s);if(!w.length)return;queue=sh(w).map(function(x){return mk(x.secId,x.qi);});mode='wrong';trackId=null;label='틀린 문제 복습';begin();}
+function startAll(){var all=[];B.sections.forEach(function(sec){sec.qs.forEach(function(q,i){all.push(mk(sec.id,i));});});queue=sh(all);mode='all';trackId=null;label='전체 섞어 풀기';begin();}
+function begin(){idx=0;renderQ();show('quiz');}
+
+function renderQ(){
+  var it=queue[idx], q=it.q;
+  $('progText').textContent=label+' · '+(idx+1)+'/'+queue.length;
+  var done=queue.filter(function(x){return x.pick!=null;}).length;
+  var cor=queue.filter(function(x){return x.pick!=null&&x.pick===x.q.a;}).length;
+  $('progScore').textContent=done?('맞힘 '+cor+'/'+done):'';
+  $('progBar').style.width=((idx+1)/queue.length*100)+'%';
+  var sec=secById(it.secId);
+  $('qMeta').innerHTML='<span class="wkt">'+sec.tag+'</span><span>'+sec.title+'</span>';
+  $('qText').textContent=q.q;
+  var ch=$('choices');ch.innerHTML='';
+  q.c.forEach(function(opt,i){
+    var b=document.createElement('button');b.className='choice';b.innerHTML='<span class="n">'+(i+1)+'</span><span>'+opt+'</span>';
+    if(it.pick!=null){b.disabled=true;if(i===q.a)b.classList.add('right');if(i===it.pick&&it.pick!==q.a)b.classList.add('wrong');}
+    b.onclick=function(){choose(i);};
+    ch.appendChild(b);
+  });
+  var fb=$('feedback');
+  if(it.pick!=null){var ok=it.pick===q.a;fb.className='feedback show '+(ok?'ok':'no');
+    fb.innerHTML='<b>'+(ok?'정답입니다 ✓':'오답입니다 ✗')+'</b>정답: '+q.c[q.a];}
+  else{fb.className='feedback';fb.innerHTML='';}
+  $('prevBtn').style.display=idx>0?'':'none';
+  $('nextBtn').disabled=(it.pick==null);
+  $('nextBtn').textContent=(idx===queue.length-1)?'결과 보기':'다음 →';
+}
+function choose(i){
+  var it=queue[idx];if(it.pick!=null)return;it.pick=i;
+  var s=load();s._wrong=s._wrong||{};s._wrong[it.secId+'|'+it.qi]=(i===it.q.a)?0:1;save(s);
+  renderQ();
+}
+function next(){if(queue[idx].pick==null)return;if(idx<queue.length-1){idx++;renderQ();}else finish();}
+function prev(){if(idx>0){idx--;renderQ();}}
+function finish(){
+  var cor=queue.filter(function(x){return x.pick===x.q.a;}).length, tot=queue.length;
+  var s=load();
+  if(mode==='section'&&trackId){var r=s[trackId]||{c:0,t:0};r.c+=cor;r.t+=tot;s[trackId]=r;s._done=s._done||{};s._done[trackId]=1;}
+  save(s);
+  $('resLabel').textContent=label;
+  var pct=Math.round(cor/tot*100);
+  $('scoreBox').innerHTML='<div class="big">'+pct+'%<small> ('+cor+'/'+tot+')</small></div>';
+  var rb=$('resBtns');rb.innerHTML='';
+  var again=document.createElement('button');again.className='btn ex solid';again.textContent='다시 풀기';again.onclick=function(){begin();};rb.appendChild(again);
+  var home=document.createElement('button');home.className='btn ex';home.textContent='홈으로';home.onclick=goHome;rb.appendChild(home);
+  var wrong=queue.filter(function(x){return x.pick!==x.q.a;});
+  $('revTitle').textContent=wrong.length?('틀린 문제 다시 보기 ('+wrong.length+')'):'전부 맞혔습니다! 🎉';
+  var ul=$('revList');ul.innerHTML='';
+  wrong.forEach(function(x){var li=document.createElement('li');
+    li.innerHTML='<div class="q">'+x.q.q+'</div><div class="a">정답: '+x.q.c[x.q.a]+'</div>'+(x.pick!=null?'<div class="mine">내 답: '+x.q.c[x.pick]+'</div>':'');
+    ul.appendChild(li);});
+  show('result');
+}
+function goHome(){renderHome();show('home');}
+
+$('nextBtn').onclick=next;$('prevBtn').onclick=prev;$('quitBtn').onclick=goHome;
+$('homeLink').onclick=function(e){e.preventDefault();goHome();};
+$('allBtn').onclick=startAll;$('wrongBtn').onclick=startWrong;
+$('resetBtn').onclick=function(){if(confirm('모든 기록을 지울까요?')){save({});renderHome();}};
+document.addEventListener('keydown',function(e){
+  if($('quiz').classList.contains('hidden'))return;var it=queue[idx];
+  var k=e.key.toLowerCase();
+  if(['1','2','3','4'].indexOf(k)>=0){var n=+k-1;if(it.pick==null&&it.q.c[n]!=null)choose(n);e.preventDefault();}
+  else if(k==='enter'){if(it.pick!=null)next();e.preventDefault();}
+  else if(k==='arrowleft'){prev();e.preventDefault();}
+  else if(k==='arrowright'){if(it.pick!=null&&idx<queue.length-1){idx++;renderQ();}e.preventDefault();}
+});
+renderHome();show('home');
+})();
+</script>
+</body></html>
