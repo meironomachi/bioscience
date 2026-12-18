@@ -162,13 +162,13 @@ function gcCls(g){return (g==='A+'||g==='A0')?'hi':(g==='B+'||g==='B0')?'mid':'l
 function f2(x){return (Math.round(x*100)/100).toFixed(2);}
 function renderGradeCalc(right,total){ if(right!=null){lastRight=right;lastTot=total||35;}
   var att=parseFloat($('gcAtt').value)||0, max=parseFloat($('gcMax').value)||1, scale=parseFloat($('gcScale').value)||0;
-  var attPt=att/max*scale, ex=lastTot?(lastRight/lastTot*70):0, tot=attPt+ex, maxTot=attPt+70;
-  $('gcAttPt').textContent=f2(attPt); $('gcEx').textContent=f2(ex); $('gcTot').textContent=f2(tot);
-  var gA=gradeOf(tot,CUTA), gB=gradeOf(tot,CUTB);
+  var attPt=att/max*scale, ex=lastTot?(lastRight/lastTot*70):0, tot=attPt+ex, maxTot=attPt+70, rnd=Math.round(tot), maxR=Math.round(maxTot);
+  $('gcAttPt').textContent=f2(attPt); $('gcEx').textContent=f2(ex); $('gcTot').textContent=rnd;
+  var gA=gradeOf(rnd,CUTA), gB=gradeOf(rnd,CUTB);
   $('gcGA').textContent=gA; $('gcGA').className='gr '+gcCls(gA);
   $('gcGB').textContent=gB; $('gcGB').className='gr '+gcCls(gB);
-  var nt=(maxTot<95)?('커트 A에선 만점이어도 최대 '+f2(maxTot)+'점이라 A+ 불가'):('만점 시 '+f2(maxTot)+'점');
-  $('gcNote').textContent='ⓘ 출석 '+att+'/'+max+' → '+f2(attPt)+'점 · 시험 '+lastRight+'/'+lastTot+' → 70점 환산 '+f2(ex)+'점 · '+nt;
+  var nt=(maxR<95)?('커트 A에선 만점이어도 최대 '+maxR+'점이라 A+ 불가'):('만점 시 '+maxR+'점 → A+ 가능');
+  $('gcNote').textContent='ⓘ 출석 '+att+'/'+max+' → '+f2(attPt)+'점 · 시험 '+lastRight+'/'+lastTot+' → 70점 환산 '+f2(ex)+'점 · 총점 '+f2(tot)+' → 반올림 '+rnd+'점 · '+nt;
   try{localStorage.setItem('gradecfg',JSON.stringify({att:att,max:max,scale:scale}));}catch(e){}
 }
 function vis(sec){return excludeOOS?sec.qs.filter(function(q){return !q.oos;}):sec.qs;}

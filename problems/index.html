@@ -344,13 +344,13 @@ window.BANK={"p1":[{"wk":"2","title":"세포와 세포 소통","qs":[{"q":"살�
  function f2(x){return (Math.round(x*100)/100).toFixed(2);}
  function renderGradeCalc(right){ if(right!=null)lastRight=right;
    var att=parseFloat($('gcAtt').value)||0, max=parseFloat($('gcMax').value)||1, scale=parseFloat($('gcScale').value)||0;
-   var attPt=att/max*scale, ex=lastRight*2, tot=attPt+ex, maxTot=attPt+70;
-   $('gcAttPt').textContent=f2(attPt); $('gcEx').textContent=ex; $('gcTot').textContent=f2(tot);
-   var gA=gradeOf(tot,CUTA), gB=gradeOf(tot,CUTB);
+   var attPt=att/max*scale, ex=lastRight*2, tot=attPt+ex, maxTot=attPt+70, rnd=Math.round(tot), maxR=Math.round(maxTot);
+   $('gcAttPt').textContent=f2(attPt); $('gcEx').textContent=ex; $('gcTot').textContent=rnd;
+   var gA=gradeOf(rnd,CUTA), gB=gradeOf(rnd,CUTB);
    $('gcGA').textContent=gA; $('gcGA').className='gr '+gcCls(gA);
    $('gcGB').textContent=gB; $('gcGB').className='gr '+gcCls(gB);
-   var nt=(maxTot<95)?('커트 A에선 만점이어도 최대 '+f2(maxTot)+'점이라 A+ 불가'):('만점 시 '+f2(maxTot)+'점');
-   $('gcNote').textContent='ⓘ 출석 '+att+'/'+max+' → '+f2(attPt)+'점 · 시험 '+lastRight+'×2='+ex+'점 · '+nt;
+   var nt=(maxR<95)?('커트 A에선 만점이어도 최대 '+maxR+'점이라 A+ 불가'):('만점 시 '+maxR+'점 → A+ 가능');
+   $('gcNote').textContent='ⓘ 출석 '+att+'/'+max+' → '+f2(attPt)+'점 · 시험 '+lastRight+'×2='+ex+'점 · 총점 '+f2(tot)+' → 반올림 '+rnd+'점 · '+nt;
    try{localStorage.setItem('gradecfg',JSON.stringify({att:att,max:max,scale:scale}));}catch(e){}
  }
  (function(){var g=gcLoad();$('gcAtt').value=(g.att!=null?g.att:43);$('gcMax').value=(g.max!=null?g.max:52);$('gcScale').value=(g.scale!=null?g.scale:30);
